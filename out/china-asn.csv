@@ -257,7 +257,7 @@ asn,name,reason,dc_tier
 17430,Great Wall Broadband,rir-registered:CN,
 17431,Beijing Telecom Development Co.BJ 95795 Dept,rir-registered:CN,
 17432,"China Electronic System Technology Co., Ltd",rir-registered:CN,
-17433,Hytron Network Services Limited,rir-registered:HK,
+17433,Hytron Network Services Limited,rir-registered:HK,review
 17442,Internet Service Provider in China,rir-registered:CN,
 17444,HKBN Enterprise Solutions Limited,rir-registered:HK,
 17449,Macroview Telecom Limited,rir-registered:HK,
@@ -785,7 +785,7 @@ asn,name,reason,dc_tier
 49904,Xiaodong Qi,rir-registered:CN,
 49996,Address Limited,rir-registered:HK,
 50132,IO Limited,rir-registered:HK,downstream
-50159,Next Limited,rir-registered:HK,
+50159,GreenEdge B.V.,bgptools-cc:HK,
 50308,Address Limited,rir-registered:HK,
 50922,SHI Li Li,rir-registered:CN,downstream
 51089,SnapStack Limited,rir-registered:HK,review
@@ -2886,11 +2886,9 @@ asn,name,reason,dc_tier
 140926,251 Research Redive,rir-registered:HK,
 140938,mnihyc Network Global,rir-registered:HK,
 140943,"Shanghai Bilibili Technology Co., Ltd.",rir-registered:CN,
-140944,ChangXin Group China Corporation Limited,rir-registered:HK,
 140951,IPTP Networks,rir-registered:HK,
 140961,ZX Internet Exchange,rir-registered:CN,
 140979,China Unicom Shanghai FuTe IDC network,rir-registered:CN,core
-140990,IS Services Limited,rir-registered:HK,
 140996,"JIN CHENGBAO TECHNOLOGY CO.,LIMITED",rir-registered:HK,
 141001,Flinty Network,rir-registered:HK,
 141005,"Shandong Provincial Department of Education,",rir-registered:CN,
@@ -3025,7 +3023,7 @@ asn,name,reason,dc_tier
 142583,Prometheus Capital,rir-registered:CN,
 142586,Zhuhai Xiyun Cloud Technology Co Ltd,rir-registered:CN,
 142608,China Telecom,rir-registered:CN,
-142611,"Shanghai Tujuan Information Technology Co., Ltd.",rir-registered:CN,
+142635,Beijing Daxing International Airport,rir-registered:CN,
 142637,STAR FAX GROUP PTE LTD,rir-registered:HK,
 142642,Atonal System,rir-registered:CN,
 142643,BRAVO M LIMITED,rir-registered:HK,review
@@ -7704,6 +7702,7 @@ asn,name,reason,dc_tier
 155102,Argsment Limited,rir-registered:CN,
 155103,"Hunan Moming Network Technology Co., Ltd.",rir-registered:CN,
 155109,CNIX Limited,rir-registered:HK,
+155115,"SUBAO NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
 197176,Chen Yulin,rir-registered:CN,
 197196,PANSTAR CLOUD LIMITED,rir-registered:HK,china-adjacent
 197200,Key Proxy Limited,rir-registered:HK,
@@ -7714,7 +7713,6 @@ asn,name,reason,dc_tier
 197407,CHINA UNICOM (EUROPE) OPERATIONS LIMITED,chinese-group-name,review
 197626,XU ZIYAO,rir-registered:CN,
 198025,Yucheng Zhu,rir-registered:CN,
-198078,Hangzhou Silicon-based Agile Technology Limited,rir-registered:CN,
 198135,YONG LI,rir-registered:CN,
 198155,SyNull Limited,rir-registered:HK,
 198266,Yunrui Gu,rir-registered:CN,
@@ -7740,11 +7738,8 @@ asn,name,reason,dc_tier
 199392,SHIZHENG NIE,rir-registered:CN,downstream
 199406,Jin Han Shen trading as Yinyun Network Technology Studio,rir-registered:CN,
 199506,Baidu (Hong Kong) Limited,rir-registered:HK,
-199683,Wales Wang,rir-registered:HK,
-199691,Zhile Gong,rir-registered:CN,
 199707,"HONGKONG XING TONG HUI TECHNOLOGY CO., LIMITED",rir-registered:HK,
 199779,HONGKONG FIAREFAST TECH LIMITED,rir-registered:HK,
-199817,TANG NAIYUAN,bgptools-cc:CN,
 199832,QUN LIN,rir-registered:CN,
 199932,Tianle Shi,rir-registered:CN,
 199967,Think Huge Ltd,rir-registered:HK,
@@ -7772,7 +7767,7 @@ asn,name,reason,dc_tier
 201674,Wen ZhangYu,rir-registered:CN,
 201705,Xinrun Li,rir-registered:CN,
 201724,HCS LIMITED,rir-registered:HK,
-201763,U FAI CHAN,rir-registered:MO,downstream
+201763,U FAI CHAN,rir-registered:MO,
 201770,Ji Tianyu Trading as Chengdu Chenghua District Suanwei Space Information Technology Studio,rir-registered:CN,
 201892,CLEAR WHITE TECHNOLOGIES LIMITED,rir-registered:HK,
 201944,Haoran Liu,rir-registered:CN,
@@ -8005,6 +8000,10 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+218007,HONGKONG MILLINGTON TECHNOLOGY LIMITED,rir-registered:HK,
+218011,Wang Yucheng,rir-registered:CN,
+218014,DREAMAD TECHNOLOGY LIMITED,rir-registered:HK,
+218042,JOYSOL TECHNOLOGY LIMITED,rir-registered:HK,
 218110,KING HEI KWOK,rir-registered:CN,
 218130,"HONG KONG ORIENTAL SCIENCE AND TECHNOLOGY CO., LIMITED",rir-registered:HK,
 218158,Leihua Chen,rir-registered:HK,
@@ -8017,7 +8016,7 @@ asn,name,reason,dc_tier
 218202,APPMAKERS LIMITED,rir-registered:HK,
 218203,BLUE SPACEX LIMITED,rir-registered:HK,
 218209,Plato Master Technology Limited,rir-registered:HK,
-218304,"HONG KONG NEW CLOUD NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
+218304,"NEW CLOUD NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
 218359,FUDLJU Technology Limited,rir-registered:HK,
 218380,Yanjun Xu,rir-registered:CN,
 218381,SHICHAO TANG,rir-registered:CN,
@@ -8057,7 +8056,7 @@ asn,name,reason,dc_tier
 218910,ASHORE LIMITED,rir-registered:HK,
 218911,ORION LIMITED,rir-registered:HK,
 218915,OpenSky Cloud Infrastructure Limited,rir-registered:HK,downstream
-218919,NETWORK EXPRESS TECHNOLOGY LIMITED,rir-registered:HK,
+218919,NETWORK EXPRESS TECHNOLOGY LIMITED,rir-registered:HK,downstream
 218943,PrimeEdge Technology Innovations Limited,rir-registered:HK,
 218955,LOCKLINE NETWORKS LIMITED,rir-registered:HK,
 218968,NovaLink Integrated Networks Limited,rir-registered:HK,
@@ -8082,7 +8081,7 @@ asn,name,reason,dc_tier
 219208,MAOQUN QIU,rir-registered:CN,
 219210,ZiMo Wang,rir-registered:CN,
 219263,ALLCLOUD LIMITED,rir-registered:HK,
-219264,GLOBEX TRADING CO. LIMITED,rir-registered:HK,
+219264,"Globex Integrated Technologies Co., Limited",rir-registered:HK,
 219270,Dexuan Zhou,rir-registered:CN,
 219278,"Beijing Ruihao Kai Yuan Technology Co., Ltd",rir-registered:CN,
 219283,Haohao Zhang,rir-registered:CN,
