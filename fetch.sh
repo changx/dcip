@@ -31,11 +31,24 @@ fi
 rel=$(curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/ | grep -o '[0-9]\{8\}.as-rel2.txt.bz2' | sort -u | tail -1)
 curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/$rel | bunzip2 > as-rel2.txt
 
-ym=$(date -u +%Y/%m)
+# RouteViews: newest snapshot of the current UTC month, else of the previous month
+# (the new month's directory is missing for the first day or two).
+ym_now=${RV_YM:-$(date -u +%Y/%m)}
+ym_prev=$(date -u -d "${ym_now/\//-}-01 -1 month" +%Y/%m)
 for v in 2:rv2:routeviews-prefix2as 6:rv6:routeviews6-prefix2as; do
   IFS=: read n tag dir <<<"$v"
-  f=$(curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/routing/$dir/$ym/ | grep -o "routeviews-$tag-[0-9-]*.pfx2as.gz" | sort -u | tail -1)
-  curl -sSf --retry 3 --retry-delay 30 --retry-all-errors -o "rv${n/2/4}.pfx2as.gz" $C/routing/$dir/$ym/$f
+  out="rv${n/2/4}.pfx2as.gz"; got=
+  for ym in "$ym_now" "$ym_prev"; do
+    f=$({ curl -sSf --retry 3 --retry-delay 30 $C/routing/$dir/$ym/ 2>/dev/null || true; } \
+        | grep -o "routeviews-$tag-[0-9-]*.pfx2as.gz" | sort -u | tail -1 || true)
+    [ -n "$f" ] || continue
+    if curl -sSf --retry 3 --retry-delay 30 --retry-all-errors -o "$out.tmp" $C/routing/$dir/$ym/$f && gzip -t "$out.tmp"; then
+      mv "$out.tmp" "$out"; got=$ym/$f; break
+    fi
+  done
+  rm -f "$out.tmp"
+  [ -n "$got" ] || { echo "RouteViews $dir: no valid snapshot in $ym_now or $ym_prev" >&2; exit 1; }
+  echo "RouteViews $dir: $got"
 done
 
 if [ -d lists_vpn/.git ]; then git -C lists_vpn pull -q --ff-only
