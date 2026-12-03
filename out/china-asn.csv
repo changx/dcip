@@ -924,7 +924,7 @@ asn,name,reason,dc_tier
 57175,Tianhai InfoTech Limited,rir-registered:HK,
 57330,"Sichuan Giraffe Technology Co., Ltd.",rir-registered:CN,
 57523,Chang Way Technologies Co. Limited,rir-registered:HK,
-58026,"Xiamen Jiufu Network Co., Ltd.",rir-registered:CN,
+58026,"Xiamen Jiufu Network Co., Ltd.",rir-registered:CN,downstream
 58336,"Chengde TsingYao Network Technology Service Co., Ltd.",rir-registered:CN,
 58410,"CNISP-Union Technology (Beijing) Co., Ltd",rir-registered:CN,
 58411,Gateway Technology Development Limited,rir-registered:HK,review
@@ -2948,6 +2948,7 @@ asn,name,reason,dc_tier
 142014,MARVEL LINK LIMITED,rir-registered:HK,
 142019,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,core
 142020,HONGKONG FA HE YONG TECHNOLOGY,rir-registered:HK,
+142024,HGC Global Communications Limited,rir-registered:HK,
 142032,"VAPELINE TECHNOLOGY(HK).,LIMITED",rir-registered:HK,
 142040,"Hong Kong Cloud Times Network Technology Co.,Limited",rir-registered:HK,
 142067,China Education and Research Network (CERNET),rir-registered:CN,
@@ -7722,7 +7723,7 @@ asn,name,reason,dc_tier
 198331,Kuang Bisheng,rir-registered:CN,
 198377,Zylabs Tech Limited,rir-registered:HK,
 198475,SAPPOC MEDIA LIMITED,rir-registered:HK,
-198505,ADBINK LTD,rir-registered:HK,downstream
+198505,ADBINK LTD,rir-registered:HK,
 198510,XTDEF-Limited,rir-registered:HK,review
 198516,Yi Huang,rir-registered:CN,
 198527,Haolin Li,rir-registered:CN,
@@ -7768,7 +7769,7 @@ asn,name,reason,dc_tier
 201674,Wen ZhangYu,rir-registered:CN,
 201705,Xinrun Li,rir-registered:CN,
 201724,HCS LIMITED,rir-registered:HK,
-201763,U FAI CHAN,rir-registered:MO,
+201763,U FAI CHAN,bgptools-cc:MO,
 201770,Ji Tianyu Trading as Chengdu Chenghua District Suanwei Space Information Technology Studio,rir-registered:CN,
 201892,CLEAR WHITE TECHNOLOGIES LIMITED,rir-registered:HK,
 201944,Haoran Liu,rir-registered:CN,
@@ -8001,6 +8002,8 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217919,Altiva Networks Ltd,rir-registered:HK,
+217946,JIANG Zhouyuan,rir-registered:CN,
 217954,Xin Hu,rir-registered:CN,
 218007,HONGKONG MILLINGTON TECHNOLOGY LIMITED,rir-registered:HK,
 218011,Wang Yucheng,rir-registered:CN,
