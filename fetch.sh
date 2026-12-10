@@ -28,8 +28,18 @@ else
   echo "PeeringDB download failed and no pdb_net.json newer than 7 days" >&2; exit 1
 fi
 
-rel=$(curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/ | grep -o '[0-9]\{8\}.as-rel2.txt.bz2' | sort -u | tail -1)
+# CAIDA serial-2: the newest month is the relationship graph. The two months before it are kept as
+# as-rel2-<date>.txt; china.py adds only their China carrier links, because CAIDA misses some of
+# those links in a given month (2026-12: AS906-AS23764 and AS35916-AS58453 vanished).
+rels=$(curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/ | grep -o '[0-9]\{8\}.as-rel2.txt.bz2' | sort -u | tail -3)
+rel=$(tail -1 <<<"$rels")
 curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/$rel | bunzip2 > as-rel2.txt
+keep=""
+for r in $(head -n -1 <<<"$rels"); do
+  f=as-rel2-${r%%.*}.txt; keep="$keep $f"
+  [ -s "$f" ] || { curl -sSf --retry 3 --retry-delay 30 --retry-all-errors $C/as-relationships/serial-2/$r | bunzip2 > "$f.tmp" && mv "$f.tmp" "$f"; }
+done
+for f in as-rel2-*.txt; do [[ " $keep " == *" $f "* ]] || rm -f "$f"; done
 
 # RouteViews: newest snapshot of the current UTC month, else of the previous month
 # (the new month's directory is missing for the first day or two).

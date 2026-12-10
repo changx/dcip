@@ -161,7 +161,7 @@ The lists are rebuilt and published daily. BGP announcements, RADB routes and IP
 | X4BNet/lists_vpn `input/*/ASN.txt`, `input/datacenter/ips` | Curated hosting ASNs and manual ranges |
 | Stanford ASdb (2026-03) | "Hosting and Cloud Provider" category; non-commercial categories |
 | PeeringDB `net` | `info_type` Content |
-| CAIDA as-rel2 | AS relationships: China carrier adjacency, upstream inference |
+| CAIDA as-rel2 | AS relationships: China carrier adjacency, upstream inference (newest month; China carrier links also from the two months before, since CAIDA misses some in a given month) |
 | CAIDA RouteViews pfx2as (v4/v6) | Prefix to origin AS. `fetch.sh` takes the newest snapshot of the current UTC month; when that month has no directory or no snapshot yet, it takes the newest one of the previous month. Each file must pass `gzip -t` before it replaces the local copy. |
 | RADB `AS-FACEBOOK` (whois.radb.net) | Meta's registered route/route6 objects for the Meta list |
 | APNIC + RIPE inetnum/inet6num bulk | Sub-allocations named IDC/hosting/VPS/colo; `CLOUDFLAREWARP` netnames |

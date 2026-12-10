@@ -4,7 +4,8 @@
 "China" follows 28 CFR 202.208: PRC including Hong Kong and Macau.
 
 Inputs (data/): nro-delegated-stats, dbip-country-lite.csv.gz, asns.csv,
-                rv4/rv6.pfx2as.gz, out/asn.csv
+                rv4/rv6.pfx2as.gz, as-rel2.txt (+ China carrier links from
+                as-rel2-<date>.txt, the two months before), out/asn.csv
 Outputs (out/):
   china-geo-*            DB-IP Lite geolocates the range to CN/HK/MO
   china-registered-*     RIR delegation country is CN/HK/MO (NRO stats)
@@ -109,6 +110,24 @@ with open(D / "as-rel2.txt") as f:
             peers[a].add(b); peers[b].add(a)
             if "bgp" in src:
                 bgp_peers[a] += 1; bgp_peers[b] += 1
+# Older months (fetch.sh keeps two): add China carrier links the newest month lacks.
+# Only links with a GROUP_OF AS; bgp_peers and every other relationship stay from the newest month.
+known = {(a, b) for b in GROUP_OF for a in prov[b] | peers[b] | custs[b]}
+known |= {(b, a) for a, b in known}
+for old in sorted(D.glob("as-rel2-*.txt")):
+    with open(old) as f:
+        for line in f:
+            if line.startswith("#"):
+                continue
+            a, b, rel = line.strip().split("|")[:3]
+            a, b = int(a), int(b)
+            if (a in GROUP_OF) == (b in GROUP_OF) or (a, b) in known:
+                continue
+            known |= {(a, b), (b, a)}
+            if rel == "-1":
+                prov[b].add(a); custs[a].add(b)
+            else:
+                peers[a].add(b); peers[b].add(a)
 size = defaultdict(float)
 with gzip.open(D / "rv4.pfx2as.gz", "rt") as f:
     for line in f:
