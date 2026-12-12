@@ -103,7 +103,7 @@ asn,name,reason,dc_tier
 7577,Vocational Training Council Hong Kong,rir-registered:HK,
 7581,POWERNET INTERNET GROUP,rir-registered:HK,
 7582,University of Macau,rir-registered:MO,
-7586,Cloudfort IT,rir-registered:CN,
+7586,"Weihai Meifeng Advertising Co., Ltd.",rir-registered:CN,
 7609,Morgan Stanley Management Service (Shanghai) Limited,rir-registered:CN,
 7614,"Asia Internet Limited, Hong Kong",rir-registered:HK,
 7617,CTM (HK) Limited,rir-registered:HK,
@@ -8038,7 +8038,7 @@ asn,name,reason,dc_tier
 218692,KIDC LIMITED,rir-registered:HK,
 218694,TermRat Network Limited,rir-registered:HK,
 218700,Earth Wide Service Limited,rir-registered:HK,
-218710,EdgeFlow Technology Limited,rir-registered:HK,downstream
+218710,EdgeFlow Technology Limited,rir-registered:HK,
 218729,TEXT TECHNOLOGY LIMITED,rir-registered:HK,
 218733,HYW HK LIMITED,rir-registered:HK,downstream
 218743,DigitalMatrix Information Technologies Limited,rir-registered:HK,
@@ -8059,7 +8059,7 @@ asn,name,reason,dc_tier
 218895,ADNICEGO LIMITED,rir-registered:HK,
 218910,ASHORE LIMITED,rir-registered:HK,
 218911,ORION LIMITED,rir-registered:HK,
-218915,OpenSky Cloud Infrastructure Limited,rir-registered:HK,downstream
+218915,OpenSky Cloud Infrastructure Limited,rir-registered:HK,china-adjacent
 218919,NETWORK EXPRESS TECHNOLOGY LIMITED,rir-registered:HK,downstream
 218943,PrimeEdge Technology Innovations Limited,rir-registered:HK,
 218955,LOCKLINE NETWORKS LIMITED,rir-registered:HK,
