@@ -2986,7 +2986,7 @@ asn,name,reason,dc_tier
 142103,China Education and Research Network (CERNET),rir-registered:CN,
 142104,China Education and Research Network (CERNET),rir-registered:CN,
 142105,China Education and Research Network (CERNET),rir-registered:CN,
-142106,China Education and Research Network (CERNET),rir-registered:CN,
+142106,APNIC ASN block,rir-registered:CN,
 142111,Zhejiang Aiyun Network Technology Co Ltd,rir-registered:CN,downstream
 142113,eServer,rir-registered:HK,downstream
 142115,Hong Kong Cable TV Ltd - Cable Multi-Media Services,rir-registered:HK,review
@@ -7996,6 +7996,7 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217796,Higan Sakura Technologies Limited,rir-registered:HK,
 217809,SKYMOBI LIMITED,rir-registered:HK,
 217849,Kun Ze LU,rir-registered:CN,
 217894,"Shanghai HYW Communication Technology Co., Ltd.",rir-registered:CN,
