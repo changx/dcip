@@ -1982,7 +1982,6 @@ asn,name,reason,dc_tier
 135006,VERI2,rir-registered:CN,
 135007,REGINA INTERNATIONAL GROUP (HK) LIMITED,rir-registered:HK,
 135010,HONG KONG BRIDGE INFO-TECH LIMITED,rir-registered:HK,
-135011,"Kunming Broadcast&TV Network CO.,LTD",rir-registered:CN,
 135013,PROPER GAIN INDUSTRY LIMITED,rir-registered:HK,
 135017,Data Center Network Limited,rir-registered:HK,
 135026,ThinkDream Technology Limited,rir-registered:HK,
@@ -7517,7 +7516,7 @@ asn,name,reason,dc_tier
 151466,WENWANG INFORMATION TECHNOLOGY LIMITED,rir-registered:HK,
 151468,SHANGXING TECH LIMITED,rir-registered:HK,
 151487,Awesomecloud Limited,rir-registered:HK,downstream
-151490,GaonIT,rir-registered:CN,downstream
+151490,GaonIT,rir-registered:CN,
 151492,E-LINK CLOUD LIMITED,rir-registered:HK,downstream
 151493,"Beijing Kouding Technology Co., Ltd",rir-registered:CN,
 151610,HUAWEI INTERNATIONAL PTE. LTD.,chinese-group-name,
@@ -7590,7 +7589,7 @@ asn,name,reason,dc_tier
 153033,Shang Xu,rir-registered:CN,
 153034,Wang Lin,rir-registered:CN,
 153057,Li Ruizhi,rir-registered:CN,
-153168,Lu Bin,rir-registered:CN,downstream
+153168,Lu Bin,rir-registered:CN,
 153170,Cui Hongtao,rir-registered:CN,
 153171,Han Jiajun,rir-registered:CN,
 153172,Wang Gongrui,rir-registered:CN,
@@ -7701,6 +7700,7 @@ asn,name,reason,dc_tier
 155109,CNIX Limited,rir-registered:HK,
 155115,"SUBAO NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
 155173,"Yunmix Information Technology (Hong Kong) Co., Limited",rir-registered:CN,
+155213,IO Global Net Services Limited,rir-registered:HK,
 197176,Chen Yulin,rir-registered:CN,
 197196,PANSTAR CLOUD LIMITED,rir-registered:HK,china-adjacent
 197200,Key Proxy Limited,rir-registered:HK,
@@ -7995,6 +7995,8 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217780,"STARRY OCEAN NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
+217787,HONG KONG REAL JOY TECHNOLOGY LIMITED,rir-registered:HK,
 217796,Higan Sakura Technologies Limited,rir-registered:HK,
 217809,SKYMOBI LIMITED,rir-registered:HK,
 217849,Kun Ze LU,rir-registered:CN,
@@ -8059,7 +8061,7 @@ asn,name,reason,dc_tier
 218910,ASHORE LIMITED,rir-registered:HK,
 218911,ORION LIMITED,rir-registered:HK,
 218915,OpenSky Cloud Infrastructure Limited,rir-registered:HK,china-adjacent
-218919,NETWORK EXPRESS TECHNOLOGY LIMITED,rir-registered:HK,downstream
+218919,NETWORK EXPRESS TECHNOLOGY LIMITED,rir-registered:HK,
 218943,PrimeEdge Technology Innovations Limited,rir-registered:HK,
 218955,LOCKLINE NETWORKS LIMITED,rir-registered:HK,
 218968,NovaLink Integrated Networks Limited,rir-registered:HK,
