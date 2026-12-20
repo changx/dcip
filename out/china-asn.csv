@@ -1805,6 +1805,7 @@ asn,name,reason,dc_tier
 133846,IMLONGHAO,rir-registered:CN,
 133849,Hong Kong Broadband Network Ltd,rir-registered:HK,
 133852,DBS Bank (Hong Kong) Limited,rir-registered:HK,
+133858,OK COMMUNICATION LIMITED,rir-registered:HK,
 133861,SonderCloud Limited,rir-registered:HK,china-adjacent
 133865,"Beijing IQIYI Science & Technology Co., Ltd.",rir-registered:CN,
 133871,Gigahost Limited,rir-registered:HK,
@@ -7516,7 +7517,7 @@ asn,name,reason,dc_tier
 151466,WENWANG INFORMATION TECHNOLOGY LIMITED,rir-registered:HK,
 151468,SHANGXING TECH LIMITED,rir-registered:HK,
 151487,Awesomecloud Limited,rir-registered:HK,downstream
-151490,GaonIT,rir-registered:CN,
+151490,GaonIT,rir-registered:CN,downstream
 151492,E-LINK CLOUD LIMITED,rir-registered:HK,downstream
 151493,"Beijing Kouding Technology Co., Ltd",rir-registered:CN,
 151610,HUAWEI INTERNATIONAL PTE. LTD.,chinese-group-name,
@@ -7995,6 +7996,9 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217756,PPFLIGHT DIGITAL LIMITED,rir-registered:HK,
+217760,ESTERN BIRD NETWORK TECHNOLOGY LIMITED,rir-registered:HK,
+217764,PROTONOV INFORMATION TECHNOLOGY LIMITED,rir-registered:HK,
 217780,"STARRY OCEAN NETWORK TECHNOLOGY CO., LIMITED",rir-registered:HK,
 217787,HONG KONG REAL JOY TECHNOLOGY LIMITED,rir-registered:HK,
 217796,Higan Sakura Technologies Limited,rir-registered:HK,
@@ -8118,3 +8122,4 @@ asn,name,reason,dc_tier
 402205,Alibaba Cloud LLC,chinese-group-name,
 402206,Alibaba Cloud LLC,chinese-group-name,
 402207,Alibaba Cloud LLC,chinese-group-name,
+403248,Enzay LLC,rir-registered:HK,
