@@ -169,6 +169,22 @@ The lists are rebuilt and published daily. BGP announcements, RADB routes and IP
 | Apple `mask-api.icloud.com/egress-ip-ranges.csv` | iCloud Private Relay egress for `relay` |
 | DB-IP Lite country | `country-*`, `china-geo` |
 
+### Download failures
+
+`fetch.sh` retries every download 5 times on any error (30 s apart). If a source still fails, it keeps the previous local file while that file is younger than the source's limit, and prints `warning: ... keeping <file> from <time>`. An older or missing file stops the run.
+
+| Source | Keep previous file up to |
+| --- | --- |
+| bgp.tools `asns.csv` and tags (tags: 3 SSH/SCP attempts through `BGPT_VIA`) | 3 days |
+| Apple Private Relay | 3 days |
+| CAIDA RouteViews pfx2as | 5 days |
+| PeeringDB, NRO delegated stats, RADB (3 attempts), APNIC/RIPE bulk (server export date) | 7 days |
+| CAIDA as-rel2 (monthly), DB-IP Lite (monthly) | 45 days |
+| Stanford ASdb (fixed 2026-03 file) | 90 days |
+| X4BNet/lists_vpn (git pull) | no limit |
+
+The daily job (`update-dcip.sh`, outside this repo) runs `fetch.sh` a second time after 10 minutes if the first run fails, and lists kept files under "Stale inputs" in the release notes.
+
 ## Tiers
 
 | File | Rule |
