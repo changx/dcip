@@ -7517,7 +7517,7 @@ asn,name,reason,dc_tier
 151466,WENWANG INFORMATION TECHNOLOGY LIMITED,rir-registered:HK,
 151468,SHANGXING TECH LIMITED,rir-registered:HK,
 151487,Awesomecloud Limited,rir-registered:HK,downstream
-151490,GaonIT,rir-registered:CN,downstream
+151490,GaonIT,rir-registered:CN,
 151492,E-LINK CLOUD LIMITED,rir-registered:HK,downstream
 151493,"Beijing Kouding Technology Co., Ltd",rir-registered:CN,
 151610,HUAWEI INTERNATIONAL PTE. LTD.,chinese-group-name,
@@ -7720,7 +7720,7 @@ asn,name,reason,dc_tier
 198331,Kuang Bisheng,rir-registered:CN,
 198377,Zylabs Tech Limited,rir-registered:HK,downstream
 198475,SAPPOC MEDIA LIMITED,rir-registered:HK,
-198505,ADBINK LTD,rir-registered:HK,
+198505,ADBINK LTD,rir-registered:HK,downstream
 198510,XTDEF-Limited,rir-registered:HK,review
 198516,Yi Huang,rir-registered:CN,
 198527,Haolin Li,rir-registered:CN,
@@ -7828,7 +7828,7 @@ asn,name,reason,dc_tier
 206843,Jikai Ren,rir-registered:CN,
 206888,HanMing HK Limited,rir-registered:HK,
 206922,Globex Telecom Group Limited,rir-registered:HK,
-207075,FOUNTAINHEAD TECHNOLOGIES LIMITED,rir-registered:HK,review
+207075,FOUNTAINHEAD TECHNOLOGIES LIMITED,rir-registered:HK,
 207091,Wang Junhao,rir-registered:CN,
 207190,YUHONET INTERNATIONAL LIMITED,rir-registered:HK,
 207292,YANG HAOJING,rir-registered:CN,
