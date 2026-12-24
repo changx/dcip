@@ -2313,6 +2313,7 @@ asn,name,reason,dc_tier
 137877,LIGHT CLOUD (HK) LIMITED,rir-registered:HK,core
 137882,Ju Link Tech Limited,rir-registered:HK,
 137887,The Hang Seng University of Hong Kong,rir-registered:HK,
+137894,,rir-registered:HK,
 137897,"PAN-LIAN TECHNOLOGY CO., LIMITED",rir-registered:HK,
 137899,I LAYER LIMITED,rir-registered:HK,
 137901,"COMEZOLO INTERNET SERVICE (HONGKONG) CO., LIMITED",rir-registered:HK,
@@ -7590,7 +7591,7 @@ asn,name,reason,dc_tier
 153033,Shang Xu,rir-registered:CN,
 153034,Wang Lin,rir-registered:CN,
 153057,Li Ruizhi,rir-registered:CN,
-153168,Lu Bin,rir-registered:CN,
+153168,Lu Bin,rir-registered:CN,downstream
 153170,Cui Hongtao,rir-registered:CN,
 153171,Han Jiajun,rir-registered:CN,
 153172,Wang Gongrui,rir-registered:CN,
@@ -7720,7 +7721,7 @@ asn,name,reason,dc_tier
 198331,Kuang Bisheng,rir-registered:CN,
 198377,Zylabs Tech Limited,rir-registered:HK,downstream
 198475,SAPPOC MEDIA LIMITED,rir-registered:HK,
-198505,ADBINK LTD,rir-registered:HK,downstream
+198505,ADBINK LTD,rir-registered:HK,
 198510,XTDEF-Limited,rir-registered:HK,review
 198516,Yi Huang,rir-registered:CN,
 198527,Haolin Li,rir-registered:CN,
@@ -7996,6 +7997,8 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217728,Changxu Fang,rir-registered:CN,
+217739,Lingang Yu,rir-registered:CN,
 217748,XINLIN ZHANG,rir-registered:CN,
 217756,PPFLIGHT DIGITAL LIMITED,rir-registered:HK,
 217760,ESTERN BIRD NETWORK TECHNOLOGY LIMITED,rir-registered:HK,
