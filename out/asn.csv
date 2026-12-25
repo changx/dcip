@@ -1,11 +1,11 @@
 asn,tier,name,cc,class,v4_24s,china_path,reasons
 4,china-adjacent,University of Southern California,US,Unknown,271.0,via-hosting:AS42,customers-mostly-hosting
-42,core,"WoodyNet, Inc.",US,Content,243.0,peer:CT Global,bgptools:cdn;china:peer:CT Global
+42,core,"WoodyNet, Inc.",US,Content,242.0,peer:CT Global,bgptools:cdn;china:peer:CT Global
 49,review,National Institute of Standards and Technology,US,Unknown,319.0,via-hosting:AS42,
 70,review,National Library of Medicine,US,Unknown,848.0,via-hosting:AS42,
 92,mixed,Clarkson University,US,Eyeball,256.0,,bgptools:hosting
 112,review,AS112 Project,US,Content,2.0,via-hosting:AS20495,
-174,mixed,"Cogent Communications, LLC",US,T1,148793.0,peer:CT ChinaNet,bgptools:hosting
+174,mixed,"Cogent Communications, LLC",US,T1,148808.0,peer:CT ChinaNet,bgptools:hosting
 187,downstream,DNScast,US,Unknown,18.0,via-hosting:AS42,all-upstreams-hosting
 188,downstream,SAIC,US,Unknown,3.0,via-hosting:AS16509,asdb:hosting;all-upstreams-hosting
 195,core,San Diego Supercomputer Center,US,Unknown,736.1,,asdb:hosting;name-keyword
@@ -82,7 +82,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 1759,mixed,Telia Finland Oyj,FI,Eyeball,13074.0,,bgptools:hosting
 1764,core,Next Layer Telecommunications,AT,Carrier,378.0,peer:CT ChinaNet,bgptools:hosting;bgptools:cdn;china:peer:CT ChinaNet
 1780,review,Valmet Oyj,FI,Unknown,6.0,via-hosting:AS6667,
-1820,core,WNET TELECOM USA Corp.,US,Carrier,194.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
+1820,core,WNET TELECOM USA Corp.,US,Carrier,195.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
 1828,china-adjacent,PacketFabric / Unitas Global,US,Carrier,286.0,peer:CT CN2,asdb:hosting
 1836,mixed,green.ch AG,CH,Unknown,1923.0,peer:CT ChinaNet,bgptools:hosting
 1898,downstream,Torsten Blum,DE,Unknown,2.0,,all-upstreams-hosting
@@ -114,7 +114,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 2734,review,CoreSite,US,Carrier,194.0,peer:CT CN2,
 2763,downstream,"Palo Alto Networks, Inc",US,Unknown,16.0,via-hosting:AS31898,all-upstreams-hosting
 2764,mixed,AAPT Limited,AU,Eyeball,4837.0,,bgptools:hosting
-2818,core,BBC,GB,Content,323.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
+2818,core,BBC,GB,Content,322.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
 2876,review,Gheorghiu Enterprises OU,EE,Unknown,2.0,via-hosting:AS24940,
 2877,downstream,Latvian Shipping Company,LV,Unknown,1.0,,all-upstreams-hosting
 2899,core,ARK Data Centers LLC,US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -124,7 +124,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 3066,review,Robert E. Seastrom,US,Unknown,1.0,via-hosting:AS42,
 3163,core,DiemIT GmbH,DE,Unknown,14.0,,bgptools:vpn
 3164,core,Astimp IT Solution SRL,RO,Unknown,14.0,,bgptools:hosting;asdb:hosting
-3170,core,VeloxServ Communications Ltd,GB,Carrier,78.0,peer:CT Global,bgptools:hosting;asdb:hosting;peeringdb:content;china:peer:CT Global
+3170,core,VeloxServ Communications Ltd,GB,Carrier,80.0,peer:CT Global,bgptools:hosting;asdb:hosting;peeringdb:content;china:peer:CT Global
 3188,core,Alastyr Telekomunikasyon A.S.,TR,Content,19.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 3201,review,Umdasch Group AG,AT,Unknown,1.0,via-hosting:AS53667,
 3213,core,Bogons Ltd,GB,Unknown,56.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
@@ -188,7 +188,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 4651,core,The Communications Authority of Thailand (CAT),TH,Carrier,41.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
 4693,review,CSK-IT MANAGEMENT CORPORATION,JP,Unknown,176.0,peer:CT Global,
 4694,core,IDC Frontier Inc.,JP,Unknown,7512.0,,bgptools:hosting;x4b:dc;peeringdb:content;name-keyword
-4766,mixed,Korea Telecom,KR,Carrier,273490.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn
+4766,mixed,Korea Telecom,KR,Carrier,273483.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn
 4769,core,Exa Bytes Network Sdn.Bhd.,MY,Unknown,6.0,,asdb:hosting;peeringdb:content
 4777,review,Asia Pacific Network Information Centre,AU,Unknown,2.0,peer:CT Global,
 4785,core,xTom,JP,Unknown,46.0,,bgptools:hosting;x4b:dc
@@ -212,7 +212,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 4891,downstream,"Port of Houston Authority of Harris County, Texas",US,Unknown,1.0,,all-upstreams-hosting
 4923,downstream,SCF,US,Unknown,1.0,,all-upstreams-hosting
 5048,core,FIBERNET Corp.,US,Eyeball,175.0,,bgptools:hosting;asdb:hosting
-5065,core,Bunny Communications,US,Unknown,711.0,via-hosting:AS45102,bgptools:hosting;bgptools:vpn;china:via-hosting:AS45102
+5065,core,Bunny Communications,US,Unknown,712.0,via-hosting:AS45102,bgptools:hosting;bgptools:vpn;china:via-hosting:AS45102
 5091,review,"Stripe, Inc.",US,Unknown,20.0,via-hosting:AS45102,
 5111,china-adjacent,"Aibo Link Co., Ltd.",JP,Unknown,33.0,via-hosting:AS47147,asdb:hosting
 5392,review,TELNET S.r.l.,IT,Unknown,64.0,peer:CU Global,
@@ -262,8 +262,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 6364,core,"Atlantic.net, Inc.",US,Eyeball,292.0,,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content
 6424,core,EDGOO NETWORKS,PT,Carrier,42.0,peer:CT Global,bgptools:hosting;bgptools:cdn;asdb:hosting;china:peer:CT Global
 6435,downstream,Tri-Net Solutions LLC.,US,Unknown,4.0,,all-upstreams-hosting
-6453,review,TATA Communications (America) Inc,US,T1,2193.0,peer:CT ChinaNet,
-6461,review,Zayo Bandwidth,US,T1,6902.0,peer:CT ChinaNet,
+6453,review,TATA Communications (America) Inc,US,T1,2191.0,peer:CT ChinaNet,
+6461,review,Zayo Bandwidth,US,T1,6901.0,peer:CT ChinaNet,
 6507,china-adjacent,"Riot Games, Inc",US,Content,107.0,peer:CT Global,peeringdb:content
 6517,core,LAKENETWORKS ,US,Carrier,9.0,via-hosting:AS41327,bgptools:hosting;china:via-hosting:AS41327
 6539,mixed,Bell Canada,CA,Unknown,0.0,,bgptools:hosting;bgptools:vpn
@@ -337,9 +337,9 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 7468,review,Cyber Express Communication Ltd.,HK,Unknown,174.0,via-hosting:AS53587,
 7473,review,Singapore Telecommunications Ltd,SG,Carrier,374.0,peer:CT ChinaNet,
 7483,core,"Skycloud Computing co., Ltd.",TW,Unknown,28.0,transit:CU Global,peeringdb:content;name-keyword;china:transit:CU Global
-7488,china-adjacent,CNServer LLC,US,Unknown,90.0,peer:CU Global,name-keyword
+7488,china-adjacent,CNServer LLC,US,Unknown,94.0,peer:CU Global,name-keyword
 7489,core,HostUS,US,Content,97.0,via-hosting:AS29802,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS29802
-7492,downstream,Nexon Global Backbone,AU,Unknown,4.0,,all-upstreams-hosting
+7492,downstream,Nexon Global Backbone,AU,Unknown,2.0,,all-upstreams-hosting
 7506,core,"GMO Internet, Inc.",JP,Eyeball,1054.0,,bgptools:hosting;x4b:dc;peeringdb:content
 7529,core,"GMO NetIRD, Inc.",JP,Carrier,42.0,,bgptools:hosting;bgptools:vpn
 7530,downstream,"BroadBand Tower, Inc.",JP,Unknown,10.0,via-hosting:AS9607,all-upstreams-hosting
@@ -367,7 +367,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 7859,core,pair Networks,US,Unknown,520.0,,bgptools:hosting;asdb:hosting
 7922,mixed,"Comcast Cable Communications, LLC",US,Eyeball,266946.0,peer:CT ChinaNet,bgptools:cdn
 7954,core,"Immense Networks, LLC",US,Content,9.0,,bgptools:hosting;asdb:hosting;peeringdb:content
-7979,core,"Servers.com, Inc.",US,Content,2066.0,peer:CT Global,bgptools:hosting;x4b:dc;asdb:hosting;name-keyword;china:peer:CT Global
+7979,core,"Servers.com, Inc.",US,Content,2069.0,peer:CT Global,bgptools:hosting;x4b:dc;asdb:hosting;name-keyword;china:peer:CT Global
 8001,core,"Cologix, Inc",US,Unknown,1724.0,,bgptools:vpn;name-keyword
 8011,review,"MongoDB, Inc.",US,Unknown,2656.0,via-hosting:AS16509,
 8038,core,"6connect, Inc.",US,Unknown,8.0,,asdb:hosting;peeringdb:content
@@ -381,7 +381,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 8170,core,"MicroAge Computer Centers, Inc.",US,Unknown,0.0,,asdb:hosting;name-keyword
 8180,downstream,Edgenix LTD,GB,Unknown,1.0,via-hosting:AS29802,all-upstreams-hosting
 8190,mixed,"GTT Americas, LLC",US,Eyeball,31.0,,bgptools:vpn
-8194,core,Latvia State Radio and Television Centre,LV,Unknown,63.0,,bgptools:hosting
+8194,core,Latvia State Radio and Television Centre,LV,Unknown,62.0,,bgptools:hosting
 8195,core,GTT Communications Inc.,US,Unknown,0.0,,bgptools:vpn;asdb:hosting;peeringdb:content
 8218,review,Zayo Europe,FR,Carrier,184.0,peer:CT ChinaNet,
 8220,mixed,COLT,GB,Carrier,5931.0,peer:CT ChinaNet,bgptools:hosting;bgptools:vpn
@@ -474,11 +474,11 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 8972,core,Host Europe GmbH,DE,Eyeball,419.0,,bgptools:vpn;x4b:dc;asdb:hosting;name-keyword
 8976,review,Streamwide Romania SRL,RO,Unknown,1.0,via-hosting:AS39737,
 8983,review,Nokia Solutions and Networks Oy,FI,Unknown,126.0,via-hosting:AS6667,
-8987,core,Amazon Gov Cloud,US,Content,6098.0,via-hosting:AS16509,bgptools:hosting;x4b:dc;name-keyword;china:via-hosting:AS16509
+8987,core,Amazon Gov Cloud,US,Content,6097.0,via-hosting:AS16509,bgptools:hosting;x4b:dc;name-keyword;china:via-hosting:AS16509
 8995,review,LARS MICHAEL JOGBAECK,SE,Unknown,1.0,via-hosting:AS15576,
 9002,mixed,RETN Limited,GB,Carrier,105.0,peer:CT ChinaNet,bgptools:hosting;bgptools:vpn
 9007,downstream,heise & dumrath medien geschaeftsfuehrung gmbh,DE,Unknown,48.0,,all-upstreams-hosting
-9009,mixed,M247 Europe SRL,RO,Carrier,6724.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;x4b:vpn
+9009,mixed,M247 Europe SRL,RO,Carrier,6729.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;x4b:vpn
 9028,core,OHOST GROUP LLC,BG,Unknown,3.0,,bgptools:hosting;peeringdb:content;name-keyword
 9031,mixed,EDPNET Belgium BV,BE,Eyeball,373.0,,bgptools:hosting
 9036,core,Neuronnexion SCOP,FR,Unknown,20.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
@@ -555,7 +555,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 10075,review,Fiber@Home Global Limited,BD,Carrier,40.0,transit:CM International,
 10089,china-adjacent,Real Future Company Limited,TH,Unknown,4.0,transit:CM International,customers-mostly-hosting
 10112,core,THE VALUE HOSTED (PVT.) LIMITED,PK,Unknown,1.0,,asdb:hosting;name-keyword
-10122,china-adjacent,NETSTAR (SG) PTE. LTD.,SG,Unknown,233.0,transit:CT Global,peeringdb:content
+10122,china-adjacent,NETSTAR (SG) PTE. LTD.,SG,Unknown,236.0,transit:CT Global,peeringdb:content
 10145,downstream,SecureIP ITS,AU,Unknown,3.0,,all-upstreams-hosting
 10195,core,HAIonNet,KR,Unknown,3.0,,bgptools:hosting;bgptools:vpn
 10200,core,The Digital Lab 2007 Limited,NZ,Unknown,0.0,,x4b:dc
@@ -670,7 +670,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 12131,core,Vertical Computers,US,Unknown,3.0,,asdb:hosting;name-keyword
 12136,review,Núcleo de Inf. e Coord. do Ponto BR - NIC.BR,BR,Unknown,4.0,via-hosting:AS47147,
 12144,core,Cloud Grid Networks,US,Unknown,3.0,,asdb:hosting;name-keyword
-12167,core,LightWave Networks,US,Unknown,5.0,,bgptools:hosting;asdb:hosting;peeringdb:content
+12167,core,LightWave Networks,US,Unknown,6.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 12179,core,Unitas Global,US,Unknown,144.0,,bgptools:vpn;asdb:hosting
 12186,core,GVVME,US,Carrier,6.0,,bgptools:hosting
 12188,core,"Equinix, Inc.",US,Unknown,0.0,,bgptools:vpn
@@ -750,7 +750,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 12941,mixed,intersaar GmbH,DE,Unknown,47.0,,bgptools:hosting
 12945,review,Gamepoint B.V.,NL,Unknown,2.0,via-hosting:AS8455,
 12956,review,Telxius (Telefonica Global),ES,T1,397.0,peer:CT ChinaNet,
-12989,mixed,Black HOST Ltd,CA,Content,34.0,,bgptools:vpn;bgptools:cdn;x4b:dc;peeringdb:content;name-keyword
+12989,mixed,Black HOST Ltd,CA,Content,31.0,,bgptools:vpn;bgptools:cdn;x4b:dc;peeringdb:content;name-keyword
 12993,core,Delska Latvia,LV,Unknown,141.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 12996,core,Domeneshop AS,NO,Unknown,30.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 13002,review,ISIX Communications LLP,GB,Unknown,38.0,transit:CM International,
@@ -766,11 +766,11 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 13115,downstream,Home of the Brave Internet Technology Based Solutions GmbH,DE,Unknown,4.0,,all-upstreams-hosting
 13135,core,Wieske's Crew GmbH,DE,Unknown,27.0,,bgptools:hosting
 13136,downstream,Interstroom Informatietechnologie BV,NL,Unknown,8.0,,all-upstreams-hosting
-13150,core,CATO NETWORKS LTD,IL,Eyeball,259.0,transit:CT Global,bgptools:vpn;asdb:hosting;china:transit:CT Global
+13150,core,CATO NETWORKS LTD,IL,Eyeball,260.0,transit:CT Global,bgptools:vpn;asdb:hosting;china:transit:CT Global
 13160,downstream,EMMELIBRI S.R.L.,IT,Unknown,1.0,,all-upstreams-hosting
 13182,mixed,Made Network Srl,IT,Unknown,79.0,via-hosting:AS41327,bgptools:hosting;peeringdb:content
 13190,review,Cryptoshell AG,LI,Unknown,4.0,via-hosting:AS25091,
-13194,mixed,"UAB ""Bite Lietuva""",LT,Eyeball,634.0,,bgptools:hosting
+13194,mixed,"UAB ""Bite Lietuva""",LT,Eyeball,635.0,,bgptools:hosting
 13208,review,Newtel Limited,JE,Unknown,53.0,peer:CT Global,
 13209,core,Atom Hosting SRL,RO,Unknown,2.0,,x4b:dc;asdb:hosting;name-keyword
 13213,core,THG HOSTING LIMITED,GB,Content,445.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
@@ -784,7 +784,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 13317,downstream,Wan holdings LLC,US,Unknown,2.0,via-hosting:AS398465,all-upstreams-hosting
 13331,china-adjacent,MetaPeer,US,Unknown,24.0,via-hosting:AS8849,peeringdb:content
 13332,core,Hype Enterprises,US,Unknown,48.0,,asdb:hosting;peeringdb:content
-13335,core,"Cloudflare, Inc.",US,Content,6160.0,peer:CT Global,bgptools:vpn;bgptools:cdn;asdb:hosting;peeringdb:content;name-keyword;china:peer:CT Global
+13335,core,"Cloudflare, Inc.",US,Content,6162.0,peer:CT Global,bgptools:vpn;bgptools:cdn;asdb:hosting;peeringdb:content;name-keyword;china:peer:CT Global
 13354,core,zColo,US,Unknown,233.0,,bgptools:vpn;name-keyword
 13360,china-adjacent,Triton Digital,CA,Unknown,14.0,peer:CT Global,peeringdb:content
 13361,core,"American Computer Group, Inc.",US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -880,12 +880,12 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 14567,core,Springs Hosting,US,Unknown,16.0,,x4b:dc;asdb:hosting;name-keyword
 14569,downstream,"Intellipop, LLC",US,Unknown,9.0,,all-upstreams-hosting
 14570,downstream,"Ansible Networks, LLC",US,Unknown,2.0,,all-upstreams-hosting
-14571,core,OI MÓVEL S.A. - Em Recuperação Judicial,BR,Eyeball,275.0,,asdb:hosting;peeringdb:content
+14571,core,OI MÓVEL S.A. - Em Recuperação Judicial,BR,Eyeball,274.0,,asdb:hosting;peeringdb:content
 14576,core,Hosting Solution Ltd.,US,Content,66.0,,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
 14586,core,"Nuclearfallout Enterprises, Inc.",US,Content,15.0,,bgptools:hosting;asdb:hosting
 14594,downstream,"Payment Alliance International, Inc",US,Unknown,1.0,,all-upstreams-hosting
 14600,downstream,SKYHIGH SECURITY LLC,US,Unknown,1.0,via-hosting:AS16509,all-upstreams-hosting
-14618,core,"Amazon.com, Inc.",US,Content,93753.0,via-hosting:AS16509,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;china:via-hosting:AS16509
+14618,core,"Amazon.com, Inc.",US,Content,93752.0,via-hosting:AS16509,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;china:via-hosting:AS16509
 14670,core,WHG Hosting Services Ltd,GB,Unknown,51.0,,peeringdb:content;name-keyword
 14708,core,WebHost Chile S.A.,CL,Unknown,0.0,,x4b:dc;asdb:hosting;name-keyword
 14712,downstream,"One Step Consulting, Inc.",US,Unknown,4.0,,all-upstreams-hosting
@@ -945,7 +945,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 15391,core,Sysclay Sp. z o. o.,PL,Unknown,24.0,,x4b:dc;asdb:hosting
 15395,core,Rackspace Ltd.,GB,Content,1577.0,via-hosting:AS12200,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;china:via-hosting:AS12200
 15405,downstream,East Cork Broadband Limited,IE,Unknown,17.0,via-hosting:AS47720,all-upstreams-hosting
-15412,review,Flag Telecom UK Limited,GB,Carrier,121.0,peer:CU Backbone,
+15412,review,Flag Telecom UK Limited,GB,Carrier,113.0,peer:CU Backbone,
 15418,core,Fasthosts Internet Limited,GB,Unknown,4.0,via-hosting:AS8560,bgptools:vpn;asdb:hosting;name-keyword;china:via-hosting:AS8560
 15436,review,WITBE S.A.,FR,Unknown,18.0,via-hosting:AS44356,
 15456,core,InterNetX GmbH,DE,Unknown,102.0,via-hosting:AS8560,bgptools:hosting;bgptools:vpn;china:via-hosting:AS8560
@@ -984,7 +984,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 15879,mixed,Vancis IP B.V.,NL,Unknown,648.0,,bgptools:hosting
 15891,core,Host Europe GmbH,DE,Unknown,0.0,,bgptools:vpn;name-keyword
 15919,core,Servicios de Hosting en Internet S.A.,ES,Unknown,96.0,,x4b:dc;asdb:hosting;name-keyword
-15943,mixed,wilhelm.tel GmbH,DE,Eyeball,1385.0,transit:CT Global,bgptools:hosting
+15943,mixed,wilhelm.tel GmbH,DE,Eyeball,1386.0,transit:CT Global,bgptools:hosting
 15955,china-adjacent,SupraNet AG,LI,Unknown,36.0,via-hosting:AS25091,asdb:hosting
 15958,mixed,CETIN Ltd. Belgrade,RS,Eyeball,332.0,peer:CT Global,bgptools:vpn
 15960,downstream,WIIT AG,DE,Unknown,30.0,,all-upstreams-hosting
@@ -1013,7 +1013,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 16247,core,Convergence Group (Wireless) Networks Limited,GB,Content,393.0,peer:CT Global,bgptools:hosting;bgptools:vpn;peeringdb:content;china:peer:CT Global
 16262,core,Datacheap LLC,RU,Eyeball,19.0,,bgptools:hosting;x4b:dc;asdb:hosting
 16265,core,LeaseWeb Network B.V.,NL,Unknown,0.0,peer:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;asdb:hosting;peeringdb:content;china:peer:CT Global
-16276,core,OVH SAS,FR,Content,18526.0,peer:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CT Global
+16276,core,OVH SAS,FR,Content,18525.0,peer:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CT Global
 16278,downstream,WorldStream B.V.,NL,Unknown,5.0,,asdb:hosting;all-upstreams-hosting
 16284,core,Inq. Digital Nigeria,NG,Carrier,114.0,,x4b:dc
 16288,downstream,Sfires Software & Hardware Dariusz Swiderski,PL,Unknown,1.0,,all-upstreams-hosting
@@ -1034,7 +1034,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 16398,core,Supermicro Computer,US,Unknown,1.0,,asdb:hosting;name-keyword
 16406,core,"Intermedia.net, Inc.",US,Unknown,171.0,,asdb:hosting;peeringdb:content
 16482,downstream,Flexential Corp.,US,Unknown,4.0,,asdb:hosting;all-upstreams-hosting
-16509,core,"Amazon.com, Inc.",US,Content,855516.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;china:transit:CT Global
+16509,core,"Amazon.com, Inc.",US,Content,855490.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;china:transit:CT Global
 16515,downstream,Yahoo Holdings Inc.,US,Unknown,1.0,via-hosting:AS10310,all-upstreams-hosting
 16517,downstream,LEE & ASSOCIATES LLC,US,Unknown,1.0,,all-upstreams-hosting
 16535,core,Echostar Purchasing Corporation,US,Unknown,0.0,,x4b:dc;name-keyword
@@ -1051,7 +1051,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 16671,core,Coloblox Data Centers Inc,US,Unknown,1.0,,peeringdb:content;name-keyword
 16721,downstream,Algorix LLC,US,Unknown,5.0,,all-upstreams-hosting
 16737,core,Nerdie Networks LLC,US,Unknown,3.0,,asdb:hosting;peeringdb:content
-16740,china-adjacent,DOXX.NET CORPORATION,US,Unknown,43.0,peer:CT Global,asdb:hosting
+16740,china-adjacent,DOXX.NET CORPORATION,US,Unknown,44.0,peer:CT Global,asdb:hosting
 16766,review,"Island Technology, Inc.",US,Unknown,42.0,via-hosting:AS16509,
 16784,downstream,Inetz Media Group,US,Unknown,2.0,,asdb:hosting;all-upstreams-hosting
 16788,core,CG COMPUTER WORKS LLC,US,Unknown,52.0,,asdb:hosting;name-keyword
@@ -1102,8 +1102,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 17497,core,Liasail Global Hongkong Limited,HK,Unknown,255.0,,bgptools:hosting;bgptools:vpn
 17554,review,CITIC Telecom International Limited,HK,Unknown,54.0,via-hosting:AS45102,
 17621,mixed,China Unicom Shanghai network,CN,Carrier,4996.0,transit:CU Backbone,bgptools:hosting
-17622,mixed,China Unicom Guangdong Province Network,CN,Eyeball,4821.0,transit:CU Backbone,bgptools:hosting
-17623,mixed,China Unicom Guangdong Province Shenzhen Network,CN,Eyeball,2747.0,transit:CU Backbone,bgptools:hosting
+17622,mixed,China Unicom Guangdong Province Network,CN,Eyeball,4837.0,transit:CU Backbone,bgptools:hosting
+17623,mixed,China Unicom Guangdong Province Shenzhen Network,CN,Eyeball,2870.0,transit:CU Backbone,bgptools:hosting
 17651,downstream,AboveNet Communications Taiwan,TW,Unknown,2.0,,all-upstreams-hosting
 17669,core,"ac3, Australian Centre for Advanced Computing and Communications",AU,Unknown,0.0,,x4b:dc;asdb:hosting
 17671,mixed,PT Jetcoms Netindo,ID,Eyeball,21.0,,bgptools:hosting
@@ -1213,7 +1213,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 19264,downstream,"TeleCurve, LLC",US,Unknown,4.0,,all-upstreams-hosting
 19281,core,Quad9,US,Content,5.0,via-hosting:AS42,bgptools:cdn;china:via-hosting:AS42
 19297,downstream,WeatherCity Services,CA,Unknown,1.0,,peeringdb:content;all-upstreams-hosting
-19318,core,"Interserver, Inc",US,Eyeball,907.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
+19318,core,"Interserver, Inc",US,Eyeball,908.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
 19366,core,Fibertown Data Centers,US,Carrier,70.0,,bgptools:hosting;name-keyword
 19377,core,Cloud Carib Limited,BS,Unknown,6.0,,asdb:hosting;name-keyword
 19392,core,"J2 Cloud Services, LLC",US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -1223,7 +1223,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 19468,core,Elysia Cloud,US,Content,0.0,,peeringdb:content;name-keyword
 19512,review,Lyondell Chemical Company,US,Unknown,18.0,via-hosting:AS14127,
 19520,downstream,wishVPS Inc.,US,Unknown,1.0,,name-keyword;all-upstreams-hosting
-19527,core,Google LLC (Google Cloud),US,Content,9589.0,via-hosting:AS15169,peeringdb:content;name-keyword;china:via-hosting:AS15169
+19527,core,Google LLC (Google Cloud),US,Content,9588.0,via-hosting:AS15169,peeringdb:content;name-keyword;china:via-hosting:AS15169
 19531,mixed,Nodes Direct,US,Eyeball,168.0,,x4b:dc
 19538,downstream,Luxor,US,Unknown,1.0,,all-upstreams-hosting
 19549,core,HostPapa,US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -1240,7 +1240,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 19785,core,ARK Data Centers LLC,US,Unknown,0.0,,asdb:hosting;name-keyword
 19795,core,"Acoustic, L.P.",US,Unknown,0.0,,bgptools:hosting
 19799,downstream,Highland Communication Services,US,Unknown,26.0,,all-upstreams-hosting
-19842,core,Whipcord Edge Data Centers Inc.,CA,Unknown,73.0,,asdb:hosting;peeringdb:content;name-keyword
+19842,core,Whipcord Edge Data Centers Inc.,CA,Unknown,69.0,,asdb:hosting;peeringdb:content;name-keyword
 19844,core,"SBA Edge, LLC",US,Unknown,116.0,,x4b:dc
 19853,core,OrangeHost,US,Unknown,3.0,,bgptools:hosting;name-keyword
 19857,downstream,"Bob Evans Farms, Inc.",US,Unknown,1.0,,all-upstreams-hosting
@@ -1284,11 +1284,11 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 20450,core,"Trojan Hosting, LLC.",US,Unknown,1.0,,x4b:dc;asdb:hosting;name-keyword
 20454,core,SECURED SERVERS LLC,US,Content,726.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;name-keyword
 20462,core,Opulent Cloud,US,Unknown,1.0,,asdb:hosting;name-keyword
-20473,core,"The Constant Company, LLC",US,Content,6330.0,peer:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;china:peer:CT Global
+20473,core,"The Constant Company, LLC",US,Content,6337.0,peer:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;china:peer:CT Global
 20493,core,VIPARIS LE PALAIS DES CONGRES DE PARIS SAS,FR,Unknown,5.0,,bgptools:vpn
 20495,core,We Dare B.V.,NL,Carrier,201.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
 20529,downstream,Alfa-Safety SARL,FR,Unknown,12.0,via-hosting:AS30781,all-upstreams-hosting
-20546,core,SOPRADO GmbH,DE,Unknown,81.0,,bgptools:cdn;peeringdb:content
+20546,core,SOPRADO GmbH,DE,Unknown,80.0,,bgptools:cdn;peeringdb:content
 20552,mixed,Horyzont Technologie Internetowe sp.z.o.o.,PL,Eyeball,57.0,,x4b:dc
 20559,core,Fundaments B.V.,NL,Unknown,136.0,via-hosting:AS8455,bgptools:hosting;bgptools:vpn;asdb:hosting;china:via-hosting:AS8455
 20562,china-adjacent,Open Peering (Broadband Hosting B.V.),NL,Carrier,0.0,peer:CT Global,name-keyword
@@ -1396,7 +1396,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 21631,downstream,Colorado Housing and Finance Authority,US,Unknown,2.0,,name-keyword;all-upstreams-hosting
 21664,review,"Amazon.com, Inc.",US,Unknown,4.0,via-hosting:AS16509,
 21665,downstream,AmpLight Ventures LLC,US,Unknown,1.0,,all-upstreams-hosting
-21700,core,"Neptune Networks, LLC",US,Carrier,14.0,peer:CM International,bgptools:hosting;china:peer:CM International
+21700,core,"Neptune Networks, LLC",US,Carrier,13.0,peer:CM International,bgptools:hosting;china:peer:CM International
 21738,mixed,Rozint,US,Eyeball,11.0,,bgptools:hosting
 21750,downstream,CPOINT,US,Unknown,8.0,via-hosting:AS29802,all-upstreams-hosting
 21765,core,VOISSNET S.A.,CL,Unknown,6.0,,asdb:hosting;peeringdb:content
@@ -1405,7 +1405,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 21840,core,WiredISP Inc.,US,Unknown,43.0,,bgptools:vpn
 21844,core,IBM Cloud,US,Unknown,0.0,,peeringdb:content;name-keyword
 21856,review,Nokia of America Corporation,US,Unknown,6.0,transit:CU Backbone,
-21859,core,Zenlayer Inc,US,Eyeball,3771.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;china:transit:CT Global
+21859,core,Zenlayer Inc,US,Eyeball,3774.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;china:transit:CT Global
 21880,core,"Zendesk, Inc.",US,Unknown,0.0,,asdb:hosting;peeringdb:content
 21886,review,Netrix LLC,US,Unknown,186.0,via-hosting:AS19151,
 21887,china-adjacent,Fiber Logic Inc.,CA,Unknown,53.0,via-hosting:AS49544,asdb:hosting
@@ -1434,7 +1434,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 22418,core,Cologuard,US,Unknown,8.0,,asdb:hosting;name-keyword
 22427,review,GNET INC.,US,Unknown,69.0,transit:CM International,
 22439,core,"Perfect International, Inc",US,Content,111.0,,bgptools:hosting
-22462,downstream,NOLA BROADBAND LLC,US,Unknown,8.0,,all-upstreams-hosting
+22462,downstream,NOLA BROADBAND LLC,US,Unknown,12.0,,all-upstreams-hosting
 22468,core,Host 1Up,US,Unknown,0.0,,asdb:hosting;name-keyword
 22526,downstream,ITC Holdings Corp,US,Unknown,1.0,,all-upstreams-hosting
 22541,review,MEGALINK S.R.L.,BO,Unknown,71.0,via-hosting:AS29802,
@@ -1446,7 +1446,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 22603,downstream,SharkBackup LLC,US,Unknown,1.0,via-hosting:AS398465,all-upstreams-hosting
 22606,downstream,"Salesforce, Inc.",US,Content,5.0,via-hosting:AS14340,asdb:hosting;all-upstreams-hosting
 22611,core,"InMotion Hosting, Inc.",US,Unknown,237.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
-22612,core,"Namecheap, Inc.",US,Unknown,582.0,,bgptools:vpn;asdb:hosting;peeringdb:content
+22612,core,"Namecheap, Inc.",US,Unknown,584.0,,bgptools:vpn;asdb:hosting;peeringdb:content
 22619,core,"Cologix Canada, Inc.",US,Unknown,13.0,,asdb:hosting;name-keyword
 22649,downstream,CodingDirect LLC,US,Unknown,5.0,,all-upstreams-hosting
 22653,core,Cyber Wurx LLC,US,Unknown,252.0,,asdb:hosting;peeringdb:content
@@ -1454,7 +1454,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 22672,review,Kinetix Networks,AU,Carrier,1.0,peer:CT Global,
 22697,core,Roblox,US,Content,179.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
 22720,core,Rackspace Hosting,US,Unknown,0.0,,x4b:dc;name-keyword
-22773,mixed,"Cox Communications, LLC",US,Content,98755.0,,bgptools:vpn
+22773,mixed,"Cox Communications, LLC",US,Content,98754.0,,bgptools:vpn
 22778,downstream,"Grey Market Labs, PBC",US,Unknown,1.0,,all-upstreams-hosting
 22781,core,"Strong Technology, LLC.",US,Unknown,143.0,,x4b:dc
 22789,downstream,Pushwoosh,US,Unknown,1.0,via-hosting:AS16509,all-upstreams-hosting
@@ -1491,7 +1491,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 23342,core,"Unitedlayer, Inc.",US,Unknown,101.0,,x4b:dc
 23344,core,"Disney Worldwide Services, Inc.",US,Content,24.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
 23348,downstream,VeriFone Inc.,US,Unknown,5.0,,all-upstreams-hosting
-23352,core,DEFT.COM,US,Unknown,1085.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting
+23352,core,DEFT.COM,US,Unknown,1086.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting
 23354,core,Echostar Purchasing Corporation,US,Unknown,3.0,,asdb:hosting;name-keyword
 23374,review,FPUAnet Communications,US,Unknown,14.0,peer:CM International,
 23379,review,"Blackburn Technologies II, LLC",PR,Unknown,5.0,peer:CM International,
@@ -1513,7 +1513,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 23661,core,"CLARA, Inc.",JP,Unknown,97.0,,asdb:hosting;peeringdb:content
 23670,core,Host DC,AU,Unknown,0.0,,asdb:hosting;name-keyword
 23671,review,PT Sarana Insan Muda Selaras,ID,Carrier,39.0,via-hosting:AS58495,
-23693,mixed,PT. Telekomunikasi Selular,ID,Eyeball,9841.0,,bgptools:hosting;bgptools:cdn
+23693,mixed,PT. Telekomunikasi Selular,ID,Eyeball,9840.0,,bgptools:hosting;bgptools:cdn
 23699,core,PT IP Teknologi Komunikasi,ID,Unknown,16.0,,bgptools:hosting
 23724,core,China Telecom Beijing IDC Network,CN,Eyeball,12561.0,transit:CT ChinaNet,bgptools:hosting;x4b:dc;name-keyword;china:transit:CT ChinaNet
 23727,downstream,Managed Solutions Internet AS Internet Service Provider,AU,Unknown,21.0,,all-upstreams-hosting
@@ -1552,7 +1552,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 24381,core,BGP.Exchange,AU,Unknown,1.0,via-hosting:AS398465,x4b:dc;china:via-hosting:AS398465
 24396,review,Bank of China (Hong Kong) Limited,HK,Content,15.0,peer:CT Global,
 24400,mixed,"Shanghai Mobile Communications Co.,Ltd.",CN,Carrier,4454.0,transit:CM Backbone,bgptools:hosting
-24429,core,Alibaba Cloud,CN,Content,749.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
+24429,core,Alibaba Cloud,CN,Content,751.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
 24446,downstream,5G NETWORK OPERATIONS PTY LTD,AU,Unknown,93.0,,asdb:hosting;all-upstreams-hosting
 24452,downstream,EonF Meda SL,ES,Unknown,10.0,,all-upstreams-hosting
 24459,core,RIMU HOSTING LIMITED,NZ,Unknown,64.0,,asdb:hosting;name-keyword
@@ -1563,7 +1563,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 24534,review,PT Trans Hybrid Communication,ID,Carrier,16.0,transit:CM International,
 24538,review,PT Digital Satelite Indonesia,ID,Carrier,5.0,transit:CM International,
 24541,core,HostAway Pty Ltd,AU,Unknown,29.0,,asdb:hosting;peeringdb:content;name-keyword
-24544,china-adjacent,Law's Cloud Infrastructure Limited,HK,Unknown,201.0,via-hosting:AS55933,name-keyword
+24544,china-adjacent,Law's Cloud Infrastructure Limited,HK,Unknown,200.0,via-hosting:AS55933,name-keyword
 24549,core,Layerstack Limited,HK,Unknown,0.0,,x4b:dc;asdb:hosting
 24558,core,Internet Hosting Service Provider to the Aditya,IN,Unknown,3.0,,x4b:dc;name-keyword
 24586,china-adjacent,Intermax Group B.V.,NL,Unknown,317.0,via-hosting:AS8455,peeringdb:content
@@ -1594,7 +1594,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 24843,core,France Televisions SA,FR,Unknown,15.0,via-hosting:AS30781,bgptools:vpn;peeringdb:content;china:via-hosting:AS30781
 24851,core,Netcetera Ltd.,IM,Unknown,3.0,,bgptools:vpn
 24867,core,Rackspace Ltd.,GB,Unknown,337.0,via-hosting:AS12200,asdb:hosting;peeringdb:content;china:via-hosting:AS12200
-24875,core,NovoServe B.V.,NL,Carrier,65.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
+24875,core,NovoServe B.V.,NL,Carrier,66.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
 24889,mixed,Monzoon Networks AG,CH,Unknown,52.0,peer:CT Global,bgptools:hosting
 24898,downstream,NorthC Deutschland GmbH,DE,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
 24916,core,Orbital Net Ltd,GB,Unknown,133.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
@@ -1645,7 +1645,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 25353,china-adjacent,BAR Informatik AG,CH,Unknown,25.0,via-hosting:AS15576,asdb:hosting
 25354,review,Entidad Publica Empresarial Red.es,ES,Unknown,3.0,via-hosting:AS47147,
 25358,review,Novso SARL,FR,Unknown,19.0,peer:CT Global,
-25369,core,Hydra Communications Ltd,GB,Content,565.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;peeringdb:content;china:transit:CT Global
+25369,core,Hydra Communications Ltd,GB,Content,566.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;peeringdb:content;china:transit:CT Global
 25379,core,PEKITEL Ltd.,RU,Unknown,1.0,,x4b:dc;asdb:hosting
 25391,review,SSH Communications Security Corporation,FI,Unknown,2.0,via-hosting:AS6667,
 25393,core,"Internet Invest, Ltd.",US,Unknown,71.0,,asdb:hosting;peeringdb:content
@@ -1687,7 +1687,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 25735,downstream,Sloth Networks,US,Unknown,2.0,via-hosting:AS979,all-upstreams-hosting
 25737,core,Jone Broadband LLC,US,Unknown,1.0,,bgptools:vpn
 25743,review,EGRMP,US,Unknown,2.0,via-hosting:AS45102,
-25773,china-adjacent,RADWARE INC.,US,Unknown,124.0,via-hosting:AS36351,asdb:hosting
+25773,china-adjacent,RADWARE INC.,US,Unknown,125.0,via-hosting:AS36351,asdb:hosting
 25775,downstream,Syndigo LLC,US,Unknown,1.0,,all-upstreams-hosting
 25780,core,Xitoring LLC,US,Eyeball,0.0,,x4b:dc;asdb:hosting
 25785,downstream,Real Estate Digital LLC,US,Unknown,3.0,,all-upstreams-hosting
@@ -1743,7 +1743,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 26513,downstream,TGS-NOPEC Geophysical Company,US,Unknown,1.0,,all-upstreams-hosting
 26520,review,HLITSERVICES LLC,US,Unknown,1.0,via-hosting:AS20495,
 26533,downstream,STiBaRC,US,Content,2.0,via-hosting:AS53667,peeringdb:content;all-upstreams-hosting
-26548,core,PureVoltage Hosting Inc.,US,Content,278.0,,bgptools:hosting;bgptools:vpn;x4b:dc;peeringdb:content;name-keyword
+26548,core,PureVoltage Hosting Inc.,US,Content,282.0,,bgptools:hosting;bgptools:vpn;x4b:dc;peeringdb:content;name-keyword
 26556,core,HYEHOST LLC,US,Unknown,0.0,,peeringdb:content;name-keyword
 26587,downstream,Ice Miller Donadio & Ryan,US,Unknown,1.0,,all-upstreams-hosting
 26619,core,GTD COLOMBIA S.A.S,CO,Eyeball,302.0,,asdb:hosting;name-keyword
@@ -1757,7 +1757,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 26785,downstream,Netwurx LLC,US,Unknown,62.0,,all-upstreams-hosting
 26788,core,Rogers Communications Canada Inc.,CA,Unknown,80.0,,bgptools:vpn
 26824,downstream,VLUZNET,US,Unknown,2.0,,all-upstreams-hosting
-26832,core,Rica Web Services,CA,Content,96.0,,bgptools:hosting;asdb:hosting
+26832,core,Rica Web Services,CA,Content,95.0,,bgptools:hosting;asdb:hosting
 26863,core,Gameserverkings,US,Content,15.0,,bgptools:hosting;asdb:hosting;peeringdb:content;name-keyword
 26902,downstream,Cekkent LLC,US,Unknown,1.0,,all-upstreams-hosting
 26914,core,"Synoptek, LLC",US,Unknown,324.0,,asdb:hosting;peeringdb:content
@@ -1817,7 +1817,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 28177,core,NETWORKBRASIL Ltda.,BR,Unknown,48.0,,bgptools:hosting;asdb:hosting
 28203,core,Webcenter Sist Prest de Servicos de Informatica,BR,Unknown,17.0,,bgptools:hosting
 28216,core,Host One Servicos de Internet Ltda,BR,Unknown,24.0,,x4b:dc;asdb:hosting;peeringdb:content;name-keyword
-28252,core,Worldnet Telecom Comunicações LTDA,BR,Content,115.0,,bgptools:hosting
+28252,core,Worldnet Telecom Comunicações LTDA,BR,Content,114.0,,bgptools:hosting
 28263,mixed,Vero (fka. America-NET),BR,Eyeball,192.0,,bgptools:hosting
 28299,core,Kinghost / LWSA S/A,BR,Unknown,280.0,,bgptools:hosting;asdb:hosting;peeringdb:content;name-keyword
 28319,review,WISP,CL,Unknown,2.0,via-hosting:AS263237,
@@ -1890,7 +1890,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 29200,downstream,Eseye Ltd,GB,Unknown,1.0,via-hosting:AS20860,all-upstreams-hosting
 29208,mixed,"Quantcom, a.s.",CZ,Eyeball,1072.0,peer:CT Global,bgptools:hosting
 29216,review,Netnod - I-root,SE,Unknown,3.0,via-hosting:AS15576,
-29222,core,Infomaniak Network SA,CH,Content,432.0,peer:CT ChinaNet,bgptools:hosting;asdb:hosting;peeringdb:content;china:peer:CT ChinaNet
+29222,core,Infomaniak Network SA,CH,Content,497.0,peer:CT ChinaNet,bgptools:hosting;asdb:hosting;peeringdb:content;china:peer:CT ChinaNet
 29226,mixed,MasterTel,RU,Eyeball,237.0,,bgptools:hosting;bgptools:vpn
 29229,downstream,Anaptiksiakos Sindesmos Ditikis Athinas,GR,Unknown,4.0,,all-upstreams-hosting
 29239,core,I-NetPartner GmbH Online Services,DE,Unknown,21.0,,bgptools:hosting;asdb:hosting
@@ -1945,7 +1945,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 29761,core,Converted Networks LLC,US,Unknown,0.0,,bgptools:vpn;asdb:hosting
 29789,core,"Reflected Networks, Inc.",US,Content,176.0,,bgptools:cdn;asdb:hosting
 29791,core,Internap Holding LLC,US,Content,0.0,,bgptools:hosting;bgptools:vpn
-29802,core,"HIVELOCITY, Inc.",US,Content,2112.0,peer:CM International,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CM International
+29802,core,"HIVELOCITY, Inc.",US,Content,2115.0,peer:CM International,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CM International
 29803,review,FanaticNode LLC,US,Unknown,1.0,via-hosting:AS979,
 29838,core,"Atlantic Metro Communications II, Inc.",US,Carrier,805.0,peer:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;china:peer:CT Global
 29854,core,"WestHost, Inc.",US,Unknown,0.0,,bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
@@ -1965,7 +1965,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 30077,downstream,SB-IX,BL,Unknown,2.0,,all-upstreams-hosting
 30081,core,CacheFly,US,Content,59.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
 30083,core,velia.net,DE,Eyeball,311.0,,bgptools:hosting;x4b:dc;asdb:hosting
-30088,downstream,GTHost,US,Unknown,53.0,via-hosting:AS63023,name-keyword;all-upstreams-hosting
+30088,downstream,GTHost,US,Unknown,60.0,via-hosting:AS63023,name-keyword;all-upstreams-hosting
 30103,review,"Zoom Video Communications, Inc",US,Content,2113.0,peer:CT Global,
 30114,review,Decima LLC,US,Unknown,5.0,via-hosting:AS53667,
 30132,review,ISC F-ROOT AMS1,US,Content,4.0,via-hosting:AS12859,
@@ -1987,7 +1987,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 30418,downstream,"SumTotal Systems, Inc.",US,Unknown,7.0,,all-upstreams-hosting
 30447,core,Internet Names For Business Inc.,CA,Unknown,167.0,,asdb:hosting;peeringdb:content
 30455,core,HostVenom LLC,US,Unknown,20.0,,asdb:hosting;peeringdb:content;name-keyword
-30456,core,Cosmic Global Networks,US,Carrier,25.0,,bgptools:hosting
+30456,core,Cosmic Global Networks,US,Carrier,24.0,,bgptools:hosting
 30475,core,"Handy Networks, LLC",US,Unknown,231.0,,x4b:dc;asdb:hosting
 30496,mixed,"TierPoint, LLC",US,Eyeball,0.0,,bgptools:vpn
 30514,downstream,Magenta Networks Inc.,CA,Unknown,1.0,,all-upstreams-hosting
@@ -2203,7 +2203,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 33488,downstream,"Providence Park Medical Building Group, LLC",US,Unknown,4.0,,all-upstreams-hosting
 33494,downstream,"IHNetworks, LLC",US,Unknown,98.0,,asdb:hosting;all-upstreams-hosting
 33535,downstream,Monoxide Network LLC,US,Unknown,2.0,via-hosting:AS53667,all-upstreams-hosting
-33549,downstream,Whipcord Edge Data Centers Inc.,CA,Unknown,67.0,,name-keyword;customers-mostly-hosting
+33549,downstream,Whipcord Edge Data Centers Inc.,CA,Unknown,71.0,,name-keyword;customers-mostly-hosting
 33552,core,Fluid Hosting LLC,US,Unknown,0.0,,x4b:dc;asdb:hosting;name-keyword
 33554,core,Neutral Data Centers Corp.,CA,Unknown,85.0,,bgptools:hosting;peeringdb:content;name-keyword
 33556,downstream,Home Telephone Co.,US,Unknown,12.0,,all-upstreams-hosting
@@ -2215,7 +2215,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 33708,core,Colocation America Corporation,US,Unknown,0.0,,asdb:hosting;name-keyword
 33711,review,Saddle Networks,US,Unknown,2.0,via-hosting:AS62000,
 33715,downstream,Google LLC,US,Unknown,4.0,via-hosting:AS15169,all-upstreams-hosting
-33724,core,VOLICO,US,Unknown,326.0,peer:CM International,x4b:dc;china:peer:CM International
+33724,core,VOLICO,US,Unknown,333.0,peer:CM International,x4b:dc;china:peer:CM International
 33739,core,Myspace LLC,US,Unknown,0.0,,asdb:hosting;peeringdb:content
 33755,china-adjacent,Valor Holdings LLC,US,Unknown,11.0,via-hosting:AS16509,peeringdb:content
 33761,core,Vantage Data Centers,US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -2261,7 +2261,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 34182,review,rack.black Verein,CH,Unknown,2.0,via-hosting:AS25091,
 34197,review,Three Fourteen SASU,FR,Unknown,19.0,via-hosting:AS25091,
 34215,downstream,@Inet Technology Consultancy B.V.,NL,Unknown,12.0,via-hosting:AS8455,all-upstreams-hosting
-34224,core,Neterra Ltd.,BG,Content,163.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
+34224,core,Neterra Ltd.,BG,Content,164.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
 34233,core,Superior B.V.,NL,Unknown,5.0,via-hosting:AS8455,asdb:hosting;peeringdb:content;china:via-hosting:AS8455
 34235,core,ITINSELL CLOUD SAS,FR,Unknown,31.0,,bgptools:vpn;asdb:hosting;name-keyword
 34259,core,"TOV ""Highload Systems""",UA,Unknown,5.0,,bgptools:hosting;asdb:hosting
@@ -2356,7 +2356,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 34970,core,Diatem SAS,FR,Unknown,20.0,,bgptools:vpn
 34971,mixed,CDLAN SpA,IT,Eyeball,35.0,,bgptools:hosting;x4b:dc
 34979,core,39 DESIGN LTD,GB,Unknown,10.0,via-hosting:AS62000,bgptools:hosting;china:via-hosting:AS62000
-34989,core,ServeTheWorld AS,NO,Unknown,83.0,,bgptools:vpn;x4b:dc;asdb:hosting
+34989,core,ServeTheWorld AS,NO,Unknown,82.0,,bgptools:vpn;x4b:dc;asdb:hosting
 34993,downstream,CYLLENE ITS SAS,FR,Unknown,23.0,via-hosting:AS12826,peeringdb:content;all-upstreams-hosting
 35001,core,MyOwn sprl,BE,Unknown,1.0,,asdb:hosting;peeringdb:content
 35008,core,"Kerfuffle, LLC",US,Content,2.0,,bgptools:hosting
@@ -2412,11 +2412,11 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 35399,china-adjacent,Online50 Limited,GB,Unknown,24.0,peer:CT Global,peeringdb:content
 35407,core,Santa Monica Networks SIA,LV,Unknown,3.0,,bgptools:hosting
 35409,china-adjacent,TUCHA Sp. z o.o.,PL,Unknown,6.0,via-hosting:AS29066,asdb:hosting
-35415,core,Webzilla B.V.,NL,Eyeball,236.0,,bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
+35415,core,Webzilla B.V.,NL,Eyeball,234.0,,bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
 35425,core,Iomart Managed Services Limited,GB,Content,218.0,via-hosting:AS20860,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content;china:via-hosting:AS20860
 35426,china-adjacent,NXT Initiative SAS,FR,Unknown,4.0,peer:CT Global,peeringdb:content
 35449,core,EASYHOST SRL,RO,Unknown,0.0,,asdb:hosting;name-keyword
-35470,core,Signet B.V.,NL,Unknown,107.0,,bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
+35470,core,Signet B.V.,NL,Unknown,106.0,,bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
 35478,core,Bunea TELECOM SRL,RO,Unknown,0.0,,bgptools:hosting
 35486,downstream,TIC NEXT INDUSTRIES S.L.,ES,Unknown,4.0,,all-upstreams-hosting
 35525,china-adjacent,DIANA-NET SRL,MD,Unknown,4.0,via-hosting:AS43289,asdb:hosting
@@ -2470,7 +2470,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 35994,core,"Akamai Technologies, Inc.",US,Unknown,384.0,via-hosting:AS47147,x4b:dc;asdb:hosting;china:via-hosting:AS47147
 35995,downstream,Twitter Inc.,US,Content,11.0,,all-upstreams-hosting
 36002,mixed,GoMami Networks,US,Eyeball,19.0,,bgptools:hosting
-36007,core,"Kamatera, Inc.",US,Unknown,147.0,,bgptools:hosting;x4b:dc;asdb:hosting
+36007,core,"Kamatera, Inc.",US,Unknown,146.0,,bgptools:hosting;x4b:dc;asdb:hosting
 36011,review,Atlantic Health System,US,Unknown,2.0,via-hosting:AS14127,
 36024,core,"TierPoint, LLC",US,Unknown,0.0,,x4b:dc
 36025,downstream,WickedFastInternet.com,US,Unknown,5.0,,all-upstreams-hosting
@@ -2491,7 +2491,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 36171,review,"Strasmore, Inc.",US,Unknown,2.0,via-hosting:AS53587,
 36183,core,Akamai Technologies (Apple Private Relay),US,Eyeball,501.0,via-hosting:AS47147,bgptools:vpn;x4b:dc;asdb:hosting;china:via-hosting:AS47147
 36197,downstream,"Computer Data, Inc.",US,Unknown,1.0,,name-keyword;all-upstreams-hosting
-36217,downstream,"NetActuate, Inc",US,Unknown,4.0,,all-upstreams-hosting
+36217,downstream,"NetActuate, Inc",US,Unknown,5.0,,all-upstreams-hosting
 36218,core,WHG Hosting Services Ltd,GB,Unknown,20.0,,asdb:hosting;peeringdb:content;name-keyword
 36221,downstream,Esosoft Corporation,US,Unknown,7.0,,all-upstreams-hosting
 36224,review,HCL AMERICA INC,US,Unknown,146.0,via-hosting:AS4455,
@@ -2720,7 +2720,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 39505,review,VESTITEL BG,BG,Unknown,14.0,peer:CT Global,
 39506,core,SYNTIS SARL,FR,Unknown,12.0,via-hosting:AS35625,asdb:hosting;peeringdb:content;china:via-hosting:AS35625
 39519,core,WIIT AG,DE,Unknown,9.0,,bgptools:vpn;asdb:hosting
-39521,review,TNGNET B.V.,NL,Unknown,99.0,via-hosting:AS37153,
+39521,review,TNGNET B.V.,NL,Unknown,100.0,via-hosting:AS37153,
 39522,review,Converged Communication Solutions Limited,GB,Unknown,58.0,peer:CT Global,
 39533,core,Asympto Networks Kft.,HU,Carrier,0.0,,bgptools:hosting
 39536,downstream,"BOTIC Management, S.L.",ES,Unknown,1.0,,all-upstreams-hosting
@@ -2737,7 +2737,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 39582,core,Vaultr Veri Merkezi Hizmetleri Anonim Sirketi,TR,Carrier,13.0,,bgptools:hosting;peeringdb:content
 39587,china-adjacent,Aeacus B.V.,NL,Unknown,2.0,via-hosting:AS8455,asdb:hosting
 39591,core,Previder B.V.,NL,Unknown,56.0,,bgptools:hosting
-39600,review,BUNNY TECHNOLOGY LLC,US,Unknown,36.0,via-hosting:AS45102,
+39600,review,BUNNY TECHNOLOGY LLC,US,Unknown,32.0,via-hosting:AS45102,
 39602,mixed,The Cent.re Group Limited,GB,Eyeball,5.0,peer:CT Global,bgptools:hosting
 39603,mixed,P4 Sp. z o.o.,PL,Eyeball,2528.0,,bgptools:hosting
 39605,core,Iguane Solutions SAS,FR,Unknown,34.0,,bgptools:hosting;asdb:hosting;peeringdb:content
@@ -2825,7 +2825,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 40476,core,Scala Hosting LLC,US,Unknown,10.0,,x4b:dc;asdb:hosting;name-keyword
 40490,review,"Afilias, Inc.",US,Unknown,2.0,via-hosting:AS8455,
 40501,core,"SoundStack Technologies, LLC",US,Content,12.0,,bgptools:hosting;peeringdb:content
-40509,core,"Fly.io, Inc.",US,Content,317.0,,bgptools:hosting;asdb:hosting;peeringdb:content
+40509,core,"Fly.io, Inc.",US,Content,318.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 40536,core,"PixelDeck Hosting, LLC",US,Unknown,2.0,,peeringdb:content;name-keyword
 40539,core,"Hosting Consulting, Inc",US,Unknown,20.0,,x4b:dc;asdb:hosting;name-keyword
 40551,review,"Activision Publishing, Inc.",US,Unknown,12.0,via-hosting:AS57976,
@@ -2835,7 +2835,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 40627,core,RingCentral Inc,US,Unknown,105.0,peer:CT Global,asdb:hosting;peeringdb:content;china:peer:CT Global
 40635,downstream,"Think On, Inc.",CA,Unknown,1.0,,all-upstreams-hosting
 40663,core,IncogNet LLC,US,Unknown,12.0,via-hosting:AS53667,bgptools:hosting;bgptools:vpn;china:via-hosting:AS53667
-40676,core,Psychz Networks,US,Content,801.0,,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content
+40676,core,Psychz Networks,US,Content,803.0,,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content
 40689,downstream,"FTS INTERNATIONAL SERVICES, LLC",US,Unknown,3.0,,all-upstreams-hosting
 40715,core,"Cologix, Inc",US,Unknown,50.0,,x4b:dc;name-keyword
 40728,core,"GearHost, Inc.",US,Unknown,48.0,,x4b:dc;asdb:hosting;name-keyword
@@ -2912,6 +2912,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 41535,core,"LLC ""ASTRA CLOUD""",RU,Unknown,81.0,,bgptools:vpn;asdb:hosting;name-keyword
 41536,china-adjacent,01NODE FUNDING SRL,RO,Unknown,3.0,via-hosting:AS39737,asdb:hosting
 41541,core,sw hosting & communications technologies SL,ES,Unknown,20.0,,asdb:hosting;name-keyword
+41546,core,Nodion Cloud,,,0.0,,peeringdb:content;name-keyword
 41550,downstream,First Ukrainian Internet Registrar LLC,UA,Unknown,3.0,,asdb:hosting;all-upstreams-hosting
 41561,review,Suomen Osuuskauppojen Keskuskunta,FI,Unknown,6.0,via-hosting:AS6667,
 41562,core,Host4all Sarl,CH,Unknown,2.0,via-hosting:AS15576,x4b:dc;name-keyword;china:via-hosting:AS15576
@@ -2979,7 +2980,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 42184,mixed,TKRZ Stadtwerke GmbH,DE,Carrier,73.0,peer:CT Global,bgptools:hosting
 42201,core,PVDataNet AB,SE,Unknown,16.0,,bgptools:hosting
 42202,review,onway (Schweiz) AG,CH,Unknown,4.0,via-hosting:AS15576,
-42210,core,NetActuate Inc,US,Unknown,8.0,,x4b:dc;asdb:hosting
+42210,core,NetActuate Inc,US,Unknown,9.0,,x4b:dc;asdb:hosting
 42221,downstream,Zurkuhl GmbH,DE,Unknown,4.0,,all-upstreams-hosting
 42228,review,Brightstar Limited,GB,Unknown,76.0,peer:CT Global,
 42236,downstream,DTU Science Park a/s,DK,Unknown,8.0,,asdb:hosting;all-upstreams-hosting
@@ -3005,7 +3006,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 42360,downstream,Anexia Cloud Solutions GmbH,AT,Unknown,11.0,via-hosting:AS47147,name-keyword;all-upstreams-hosting
 42363,core,NUXIT SAS,FR,Unknown,0.0,,bgptools:vpn
 42369,core,CORESYSTEM SASU,FR,Unknown,2.0,,bgptools:hosting
-42375,downstream,iNet Ltd,SC,Unknown,44.0,,all-upstreams-hosting
+42375,downstream,iNet Ltd,SC,Unknown,43.0,,all-upstreams-hosting
 42383,downstream,ITT Desk B.V.,NL,Unknown,20.0,via-hosting:AS8455,all-upstreams-hosting
 42388,core,Anexia Cloud Solutions GmbH,AT,Unknown,8.0,via-hosting:AS47147,peeringdb:content;name-keyword;china:via-hosting:AS47147
 42397,downstream,Bunea TELECOM SRL,RO,Unknown,4.0,,all-upstreams-hosting
@@ -3058,7 +3059,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 42776,core,I T Hands LLC,RU,Unknown,1.0,,x4b:dc;asdb:hosting
 42802,downstream,"Technological Business Incubator ""Kharkov Technologies"", public organisation",UA,Unknown,2.0,,all-upstreams-hosting
 42812,downstream,Internet B.V,NL,Unknown,6.0,via-hosting:AS8455,all-upstreams-hosting
-42831,core,UK Dedicated Servers Limited,GB,Content,421.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
+42831,core,UK Dedicated Servers Limited,GB,Content,423.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
 42836,review,Schuberg Philis B.V.,NL,Unknown,3.0,via-hosting:AS8455,
 42856,downstream,Elmar K. Bins,DE,Unknown,1.0,,all-upstreams-hosting
 42868,core,Niobe Bilisim Ltd. Sti.,TR,Unknown,20.0,,asdb:hosting;peeringdb:content
@@ -3208,7 +3209,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 44297,core,ICODIA SAS,FR,Unknown,13.0,,asdb:hosting;peeringdb:content
 44299,review,SPL B.V.,NL,Unknown,5.0,via-hosting:AS39686,
 44324,core,MoeDove LLC,US,Carrier,5.0,via-hosting:AS8849,bgptools:hosting;china:via-hosting:AS8849
-44331,china-adjacent,GrootOP Premium Host,IN,Content,0.0,via-hosting:AS20495,name-keyword
+44331,downstream,GrootOP Premium Host,IN,Content,1.0,via-hosting:AS20495,name-keyword;all-upstreams-hosting
 44335,downstream,nocyo GmbH,DE,Unknown,5.0,,asdb:hosting;all-upstreams-hosting
 44355,downstream,Colocation Ltd,GB,Unknown,1.0,,name-keyword;customers-mostly-hosting
 44356,core,Epsilon Telecommunications Ltd,GB,Unknown,49.0,transit:CM International,bgptools:hosting;china:transit:CM International
@@ -3234,7 +3235,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 44547,core,NETUNDWEB TELEKOMUNIKASYON TICARET LIMITED SIRKETI,TR,Unknown,13.0,,bgptools:hosting;peeringdb:content
 44550,downstream,Techno G Limited,CY,Unknown,9.0,,all-upstreams-hosting
 44557,downstream,Veiligheidsregio Rotterdam-Rijnmond,NL,Unknown,4.0,,all-upstreams-hosting
-44559,china-adjacent,IT HOSTLINE LTD,CY,Unknown,1761.0,via-hosting:AS63023,name-keyword
+44559,china-adjacent,IT HOSTLINE LTD,CY,Unknown,1760.0,via-hosting:AS63023,name-keyword
 44571,downstream,Melbikomas UAB,LT,Unknown,4.0,,all-upstreams-hosting
 44592,core,SkyLink Data Center BV,NL,Carrier,57.0,,bgptools:hosting;asdb:hosting;name-keyword
 44606,review,Artefact SARL,FR,Unknown,4.0,via-hosting:AS30781,
@@ -3342,7 +3343,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 45785,core,TechAvenue Malaysia,MY,Unknown,15.0,,asdb:hosting;peeringdb:content
 45796,review,UIH / BB Connect,TH,Unknown,8.0,transit:CT Global,
 45815,core,ESDS Software Solution Limited.,IN,Unknown,43.0,,x4b:dc;asdb:hosting
-45839,core,Shinjiru Technology Sdn Bhd,MY,Content,101.0,via-hosting:AS44066,bgptools:hosting;asdb:hosting;peeringdb:content;china:via-hosting:AS44066
+45839,core,Shinjiru Technology Sdn Bhd,MY,Content,102.0,via-hosting:AS44066,bgptools:hosting;asdb:hosting;peeringdb:content;china:via-hosting:AS44066
 45887,core,GPLHost LLC,AU,Unknown,10.0,,x4b:dc;asdb:hosting;name-keyword
 45899,mixed,VNPT Corp,VN,Eyeball,61061.0,transit:CT Global,bgptools:hosting
 45903,mixed,CMC Telecom Infrastructure Company,VN,Eyeball,734.0,transit:CM International,bgptools:hosting
@@ -3376,7 +3377,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 46407,downstream,"The Constant Company, LLC",US,Unknown,5.0,,asdb:hosting;all-upstreams-hosting
 46430,core,TELX INC.,CA,Unknown,13.0,,x4b:dc
 46433,core,EBOUNDHOST.com,US,Unknown,60.0,,bgptools:hosting;x4b:dc;asdb:hosting;name-keyword
-46475,core,"Limestone Networks, Inc.",US,Unknown,680.0,peer:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CT Global
+46475,core,"Limestone Networks, Inc.",US,Unknown,681.0,peer:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CT Global
 46489,core,Amazon IVS (Twitch),US,Content,0.0,,bgptools:cdn;peeringdb:content
 46499,downstream,"AirRabbit, LLC",US,Unknown,4.0,,all-upstreams-hosting
 46505,core,NixiHost.com Incorporated,US,Content,4.0,,bgptools:hosting;name-keyword
@@ -3388,7 +3389,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 46562,mixed,Performive LLC,US,Eyeball,481.0,,bgptools:vpn;x4b:dc
 46572,core,Cowboy Hosting LLC,US,Unknown,20.0,,asdb:hosting;name-keyword
 46573,core,Vault Host,US,Unknown,37.0,,bgptools:vpn;asdb:hosting;peeringdb:content;name-keyword
-46606,core,Unified Layer,US,Unknown,3564.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
+46606,core,Unified Layer,US,Unknown,3563.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
 46646,review,"BOTTOMLINE TECHNOLOGIES (DE), INC",US,Unknown,14.0,via-hosting:AS24916,
 46652,core,"DigitalOcean, LLC",US,Content,14.0,via-hosting:AS14061,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content;china:via-hosting:AS14061
 46661,core,"Illuminated Hosting Service, LLC",US,Unknown,0.0,,asdb:hosting;name-keyword
@@ -3408,7 +3409,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 46833,downstream,"Sensus USA, Inc.",US,Unknown,4.0,,all-upstreams-hosting
 46834,downstream,"Ascend Clinical, LLC",US,Unknown,1.0,,all-upstreams-hosting
 46841,core,"Fork Networking, LLC",US,Unknown,89.0,,bgptools:hosting;asdb:hosting
-46844,core,Sharktech,US,Eyeball,487.0,,bgptools:vpn;x4b:dc;asdb:hosting
+46844,core,Sharktech,US,Eyeball,488.0,,bgptools:vpn;x4b:dc;asdb:hosting
 46848,downstream,Votacall Inc.,US,Unknown,1.0,,all-upstreams-hosting
 46861,core,Softvoyage Inc,CA,Unknown,4.0,,bgptools:vpn
 46873,core,Host Color,US,Unknown,16.0,via-hosting:AS206264,x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS206264
@@ -3419,7 +3420,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 46978,downstream,Bytesize Internet LLC,US,Unknown,4.0,via-hosting:AS20860,all-upstreams-hosting
 46980,downstream,Nitemare Networking,US,Unknown,1.0,,all-upstreams-hosting
 47002,core,Tiger Technologies LLC,US,Unknown,16.0,,asdb:hosting;peeringdb:content
-47007,core,Colocation America Corporation,US,Unknown,446.0,,asdb:hosting;name-keyword
+47007,core,Colocation America Corporation,US,Unknown,445.0,,asdb:hosting;name-keyword
 47019,downstream,Ergonomic Group Inc.,US,Unknown,1.0,,all-upstreams-hosting
 47037,downstream,ScoutDNS,US,Unknown,1.0,,all-upstreams-hosting
 47055,core,Exohost Solutions,CA,Eyeball,2.0,,bgptools:hosting;name-keyword
@@ -3504,7 +3505,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 47578,downstream,PRT Systems Limited,GB,Unknown,1.0,,all-upstreams-hosting
 47580,core,Broadband Hosting B.V.,NL,Unknown,0.0,,asdb:hosting;name-keyword
 47582,downstream,ANSON NETWORK LIMITED,GB,Unknown,9.0,,all-upstreams-hosting
-47583,core,Hostinger Operations UAB,LT,Content,9464.0,via-hosting:AS61323,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS61323
+47583,core,Hostinger Operations UAB,LT,Content,9489.0,via-hosting:AS61323,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS61323
 47588,core,TEL COMMUNICATIONS L.L.C.,AL,Unknown,16.0,,x4b:dc
 47595,core,"JSC ""RU-CENTER""",RU,Unknown,0.0,,bgptools:vpn;asdb:hosting
 47612,china-adjacent,MORGAN HAMART,FR,Unknown,1.0,via-hosting:AS25091,peeringdb:content
@@ -3524,7 +3525,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 47730,downstream,Streeming SAS,FR,Unknown,5.0,via-hosting:AS25091,all-upstreams-hosting
 47735,review,NOWIRE s.r.l.,IT,Unknown,3.0,via-hosting:AS41327,
 47757,core,KORP YAZILIM VE BILGI TEKNOLOJILERI LTD. STI.,TR,Unknown,1.0,,asdb:hosting;peeringdb:content
-47764,core,LLC VK (Mail.ru),RU,Eyeball,598.0,,asdb:hosting;peeringdb:content
+47764,core,LLC VK (Mail.ru),RU,Eyeball,662.0,,asdb:hosting;peeringdb:content
 47780,review,Cebeo NV,BE,Unknown,4.0,via-hosting:AS39686,
 47786,downstream,Levrinets Olexander Andriyovich,UA,Unknown,1.0,,all-upstreams-hosting
 47787,core,EDGOO NETWORKS UNIPESSOAL LDA,PT,Carrier,0.0,,bgptools:hosting;bgptools:vpn;bgptools:cdn
@@ -3578,7 +3579,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 48185,china-adjacent,team.blue NV,BE,Unknown,2.0,peer:CT Global,customers-mostly-hosting
 48192,review,ECS corporate NV,BE,Unknown,3.0,via-hosting:AS39686,
 48198,downstream,AVTOTRANS-EURO LLC,UA,Unknown,5.0,,all-upstreams-hosting
-48200,core,Opteamax GmbH,DE,Unknown,11.0,transit:CT Global,bgptools:hosting;china:transit:CT Global
+48200,core,Opteamax GmbH,DE,Unknown,15.0,transit:CT Global,bgptools:hosting;china:transit:CT Global
 48231,china-adjacent,"CRE Network, LLC",US,Unknown,5.0,via-hosting:AS398465,asdb:hosting
 48232,china-adjacent,"S.R.L. ""Cloudsoft""",MD,Unknown,1.0,via-hosting:AS43289,name-keyword
 48240,review,OPENTEAM SAS,FR,Unknown,1.0,via-hosting:AS30781,
@@ -3611,7 +3612,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 48514,review,Stiftelsen Chalmers Studenthem,SE,Unknown,68.0,via-hosting:AS42708,
 48519,china-adjacent,Knipp Medien und Kommunikation GmbH,DE,Unknown,17.0,peer:CT Global,asdb:hosting
 48520,review,CCV Group B.V.,NL,Unknown,7.0,via-hosting:AS8455,
-48529,review,Quantumbeam Communications Limited,GB,Unknown,50.0,via-hosting:AS45102,
+48529,review,Quantumbeam Communications Limited,GB,Unknown,54.0,via-hosting:AS45102,
 48533,core,"LLC ""TANHOST""",UA,Unknown,4.0,,asdb:hosting;name-keyword
 48559,core,Infomex Sp. z o.o.,PL,Unknown,11.0,,asdb:hosting;peeringdb:content
 48571,core,efectRO SRL,RO,Content,11.0,,bgptools:hosting;peeringdb:content
@@ -3749,9 +3750,9 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 49544,core,i3D.net B.V,NL,Content,554.0,peer:CT ChinaNet,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;china:peer:CT ChinaNet
 49559,review,A-Systems Sp. z o.o.,PL,Unknown,9.0,peer:CU Global,
 49572,review,Fujitsu Services Ltd.,GB,Unknown,168.0,peer:CT Global,
-49581,core,Ferdinand Zink trading as Tube-Hosting,DE,Content,46.0,peer:CT Global,bgptools:hosting;name-keyword;china:peer:CT Global
+49581,core,Ferdinand Zink trading as Tube-Hosting,DE,Content,45.0,peer:CT Global,bgptools:hosting;name-keyword;china:peer:CT Global
 49585,core,CoreRoute UG (haftungsbeschraenkt),DE,Unknown,6.0,,bgptools:hosting
-49592,core,Pipe Networks GmbH,AT,Unknown,68.0,via-hosting:AS52041,asdb:hosting;peeringdb:content;china:via-hosting:AS52041
+49592,core,Pipe Networks GmbH,AT,Unknown,66.0,via-hosting:AS52041,asdb:hosting;peeringdb:content;china:via-hosting:AS52041
 49597,review,EURO.NET SRLS,IT,Unknown,4.0,via-hosting:AS41327,
 49600,review,"NEAR IP, S.L.",ES,Carrier,6.0,peer:CT Global,
 49603,downstream,Nerdherrschaft GmbH,DE,Unknown,12.0,via-hosting:AS47447,all-upstreams-hosting
@@ -3801,7 +3802,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 49879,core,Dincer Isik trading as ISIK Bilgisayar Internet ve Yayincilik Hizmetleri,TR,Content,41.0,,bgptools:hosting;asdb:hosting
 49893,mixed,Bitrace telecom Ltd.,RU,Eyeball,66.0,,bgptools:vpn
 49905,downstream,"Joint Stock Company ""Primekartonpak""",RU,Unknown,1.0,,all-upstreams-hosting
-49915,china-adjacent,Megaport Global Access,GB,Unknown,151.0,peer:CT Global,asdb:hosting
+49915,china-adjacent,Megaport Global Access,GB,Unknown,152.0,peer:CT Global,asdb:hosting
 49917,downstream,LayerSwitch B.V.,NL,Unknown,0.0,,customers-mostly-hosting
 49923,review,Generale Frigorifique SAS,FR,Unknown,1.0,via-hosting:AS30781,
 49926,downstream,Alex XZ Cypher Zero,GB,Content,1.0,,all-upstreams-hosting
@@ -3854,7 +3855,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 50322,china-adjacent,Softelligence SRL,RO,Unknown,1.0,via-hosting:AS39737,asdb:hosting
 50332,core,SQUILD GmbH,DE,Unknown,9.0,,asdb:hosting;peeringdb:content
 50338,core,GamerHost s.r.o.,CZ,Content,6.0,,bgptools:hosting;peeringdb:content;name-keyword
-50340,core,Selectel - Moscow,RU,Content,1750.0,,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content
+50340,core,Selectel - Moscow,RU,Content,1751.0,,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content
 50343,core,New Work SE,DE,Unknown,10.0,,asdb:hosting;peeringdb:content
 50350,review,MKS Pamp SA,CH,Unknown,1.0,via-hosting:AS25091,
 50369,china-adjacent,Safegrid Network SRL,RO,Unknown,22.0,via-hosting:AS39737,asdb:hosting
@@ -4074,7 +4075,6 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 52041,core,"Scaleblade, Ltd.",GB,Content,11.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
 52047,downstream,"OOO ""MVM""",RU,Unknown,1.0,,all-upstreams-hosting
 52048,core,SIA RixHost,LV,Unknown,17.0,,bgptools:vpn;x4b:dc;name-keyword
-52051,downstream,Opteamax GmbH,DE,Unknown,4.0,via-hosting:AS48200,all-upstreams-hosting
 52054,review,dataroute srl,IT,Unknown,4.0,via-hosting:AS41327,
 52057,review,Global Security System S.A,RO,Unknown,1.0,via-hosting:AS39737,
 52063,downstream,TTP Cloud Group Ltd,GB,Unknown,12.0,,name-keyword;all-upstreams-hosting
@@ -4117,7 +4117,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 52389,review,SSCS BV,BQ,Unknown,5.0,peer:CM International,
 52423,core,Data Miners S.A. ( Racknation.cr ),CR,Eyeball,27.0,,bgptools:vpn;asdb:hosting
 52465,core,WNet Internet y Hosting,AR,Eyeball,40.0,,x4b:dc;peeringdb:content;name-keyword
-52468,mixed,UFINET PANAMA S.A.,PA,Eyeball,1094.0,peer:CM International,x4b:dc
+52468,mixed,UFINET PANAMA S.A.,PA,Eyeball,1090.0,peer:CM International,x4b:dc
 52469,core,Offshore Racks S.A,PA,Unknown,8.0,,bgptools:hosting;asdb:hosting
 52510,review,MI INTERNET SPA,CL,Unknown,14.0,via-hosting:AS263237,
 52511,core,IRONSERVERS E.I.R.L,CL,Unknown,10.0,,asdb:hosting;peeringdb:content;name-keyword
@@ -4155,7 +4155,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 53334,review,"Total Uptime Technologies, LLC",US,Unknown,33.1,peer:CT Global,
 53340,core,FiberHub (VegasNAP),US,Content,93.0,via-hosting:AS53667,bgptools:hosting;bgptools:vpn;x4b:dc;peeringdb:content;china:via-hosting:AS53667
 53342,core,Delco Automation Inc,CA,Unknown,1.0,,x4b:dc
-53356,core,Free Range Cloud Hosting Inc.,CA,Content,156.0,,bgptools:hosting;bgptools:vpn;name-keyword
+53356,core,Free Range Cloud Hosting Inc.,CA,Content,164.0,,bgptools:hosting;bgptools:vpn;name-keyword
 53359,core,CUBE Global Storage Ltd.,CA,Unknown,15.0,,bgptools:hosting
 53363,core,TANGRAM CANADA INC.,CA,Unknown,10.0,,bgptools:hosting
 53370,core,dotCOM host,US,Unknown,0.0,,x4b:dc;asdb:hosting;name-keyword
@@ -4192,7 +4192,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 53834,core,dinCloud Inc.,US,Unknown,24.0,,asdb:hosting;name-keyword
 53837,core,"ServedBy the Net, LLC.",US,Unknown,0.0,,asdb:hosting;peeringdb:content
 53841,core,RAM Host,US,Unknown,0.0,,peeringdb:content;name-keyword
-53850,core,"GorillaServers, Inc.",US,Content,359.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;name-keyword
+53850,core,"GorillaServers, Inc.",US,Content,360.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;name-keyword
 53861,china-adjacent,KGIX,US,Unknown,12.0,via-hosting:AS29802,peeringdb:content
 53884,core,Enteracloud Solutions,US,Unknown,0.0,,asdb:hosting;name-keyword
 53889,core,WJY LLC,US,Eyeball,1.0,via-hosting:AS20495,x4b:dc;asdb:hosting;china:via-hosting:AS20495
@@ -4221,7 +4221,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 54190,downstream,"Leads Media, Inc",US,Unknown,4.0,via-hosting:AS29802,all-upstreams-hosting
 54203,core,"Strong Technology, LLC.",US,Unknown,4.0,,bgptools:vpn;x4b:dc
 54218,downstream,SYSTEM36 L.L.C.,US,Unknown,1.0,,all-upstreams-hosting
-54253,review,Oracle Corporation,US,Unknown,1438.0,via-hosting:AS31898,
+54253,review,Oracle Corporation,US,Unknown,1492.0,via-hosting:AS31898,
 54286,core,TAIPEI101 NETWORK LLC,US,Unknown,6.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
 54290,core,HostPapa,US,Eyeball,1283.0,,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
 54325,downstream,"Hy-Vee, Inc",US,Unknown,3.0,,all-upstreams-hosting
@@ -4268,7 +4268,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 54976,downstream,Convo,US,Unknown,2.0,,all-upstreams-hosting
 54981,downstream,Mandolare LLC,US,Unknown,1.0,via-hosting:AS16509,all-upstreams-hosting
 54990,downstream,1337 Services LLC,KN,Content,1.0,via-hosting:AS42708,all-upstreams-hosting
-54994,core,Meteverse Limited,CA,Unknown,1212.0,transit:CT Global,bgptools:vpn;bgptools:cdn;china:transit:CT Global
+54994,core,Meteverse Limited,CA,Unknown,1214.0,transit:CT Global,bgptools:vpn;bgptools:cdn;china:transit:CT Global
 55017,core,VDC Virtual Data Corp.,CA,Unknown,40.0,,asdb:hosting;name-keyword
 55051,core,EBOUNDHOST.com,US,Unknown,0.0,,x4b:dc;asdb:hosting;name-keyword
 55054,downstream,IPv4 Superhub Limited,US,Unknown,1.0,,all-upstreams-hosting
@@ -4316,7 +4316,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 55786,downstream,1065-A Zhaojiabang Road,CN,Unknown,4.0,,all-upstreams-hosting
 55795,core,Verb Data Centre Pty Ltd,AU,Unknown,0.0,,asdb:hosting;name-keyword
 55799,core,IPTELECOM ASIA,HK,Unknown,46.0,transit:CT Global,x4b:dc;china:transit:CT Global
-55803,core,Hostopia Australia Web Pty Ltd,AU,Unknown,400.0,,bgptools:hosting;name-keyword
+55803,core,Hostopia Australia Web Pty Ltd,AU,Unknown,399.0,,bgptools:hosting;name-keyword
 55818,review,Matrix Cable Internet Exchange,ID,Carrier,9.0,peer:CT Global,
 55821,review,"RADIUS TELECOMS, INC.",PH,Unknown,441.0,peer:CT Global,
 55855,china-adjacent,PLAYPARK PTE. LTD.,SG,Unknown,8.0,peer:CT Global,peeringdb:content
@@ -4328,13 +4328,13 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 55933,core,Cloudie Limited,HK,Unknown,64.0,peer:CT Global,bgptools:hosting;x4b:dc;name-keyword;china:peer:CT Global
 55960,core,Amazon Web Services Beijing (Beijing Sinnet),CN,Content,1829.0,transit:CM Backbone,bgptools:hosting;china:transit:CM Backbone
 55967,core,"Beijing Baidu Netcom Science and Technology Co., Ltd.",CN,Content,189.0,transit:CT Global,bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;china:transit:CT Global
-55990,core,Huawei Cloud Service data center,CN,Content,6398.0,transit:CM Backbone,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CM Backbone
+55990,core,Huawei Cloud Service data center,CN,Content,6397.0,transit:CM Backbone,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CM Backbone
 55991,downstream,"Zhejiang Xuanyun Technology Co., Ltd.",CN,Unknown,39.0,via-hosting:AS58461,all-upstreams-hosting
 56028,core,BTG Networks,NZ,Unknown,20.0,,bgptools:hosting
 56030,mixed,Voyager Internet Ltd.,NZ,Eyeball,441.0,,bgptools:hosting
 56038,core,RackCorp,AU,Unknown,29.0,transit:CM International,bgptools:hosting;asdb:hosting;peeringdb:content;china:transit:CM International
-56040,mixed,China Mobile Group GuangDong Company,CN,Eyeball,9978.0,transit:CM Backbone,bgptools:hosting
-56046,mixed,China Mobile Jiangsu Province Network,CN,Eyeball,31058.0,transit:CM Backbone,bgptools:hosting
+56040,mixed,China Mobile Group GuangDong Company,CN,Eyeball,9980.0,transit:CM Backbone,bgptools:hosting
+56046,mixed,China Mobile Jiangsu Province Network,CN,Eyeball,31080.0,transit:CM Backbone,bgptools:hosting
 56067,downstream,453 Ladplacout Jorakhaebua,TH,Unknown,76.0,,peeringdb:content;all-upstreams-hosting
 56072,downstream,RSPCA Queensland,AU,Unknown,2.0,,all-upstreams-hosting
 56082,review,INTERNET-SOLUTION-HK,HK,Unknown,5.0,via-hosting:AS45102,
@@ -4425,7 +4425,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 57021,review,Netnod AB,SE,Unknown,7.0,via-hosting:AS15576,
 57022,review,HFD DATAVITA LIMITED,GB,Unknown,16.0,via-hosting:AS56595,
 57037,china-adjacent,Manuel Krebs trading as MKQ Internetservice,DE,Unknown,39.0,via-hosting:AS24940,asdb:hosting
-57043,core,HOSTKEY B.V.,NL,Unknown,761.0,via-hosting:AS24940,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS24940
+57043,core,HOSTKEY B.V.,NL,Unknown,755.0,via-hosting:AS24940,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS24940
 57045,downstream,Panin Kirill Evgenyevich,RU,Unknown,4.0,,customers-mostly-hosting
 57050,core,DreamServer S.R.L.,RO,Unknown,8.0,via-hosting:AS51519,bgptools:hosting;name-keyword;china:via-hosting:AS51519
 57066,review,Yleisradio Oy,FI,Unknown,4.0,via-hosting:AS6667,
@@ -4557,14 +4557,14 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 58034,review,AEROPORTUL INTERNATIONAL AVRAM IANCU CLUJ RA,RO,Unknown,2.0,via-hosting:AS39737,
 58045,downstream,Sportivnye Novosti LLC,RU,Unknown,5.0,,asdb:hosting;all-upstreams-hosting
 58057,core,Securebit AG,CH,Unknown,21.0,peer:CT Global,bgptools:hosting;china:peer:CT Global
-58061,core,Scalaxy B.V.,LV,Unknown,396.0,via-hosting:AS29802,bgptools:hosting;bgptools:vpn;asdb:hosting;china:via-hosting:AS29802
+58061,core,Scalaxy B.V.,LV,Unknown,397.0,via-hosting:AS29802,bgptools:hosting;bgptools:vpn;asdb:hosting;china:via-hosting:AS29802
 58065,core,Orion Network Limited,GB,Unknown,422.0,via-hosting:AS62000,bgptools:vpn;x4b:dc;china:via-hosting:AS62000
 58066,downstream,Gutkin Vladyslav,UA,Unknown,2.0,,all-upstreams-hosting
 58072,core,Zenon-Region Ltd.,RU,Unknown,2.0,,bgptools:vpn
 58073,mixed,NovoServe B.V.,NL,Eyeball,5.0,,bgptools:vpn;x4b:dc
 58082,review,Messagenet S.p.A.,IT,Unknown,11.0,via-hosting:AS41327,
 58083,review,Gemeente Zaanstad,NL,Unknown,1.0,via-hosting:AS8455,
-58087,core,Florian Kolb,DE,Unknown,36.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
+58087,core,Florian Kolb,DE,Unknown,37.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
 58088,review,Italo Morellati trading as NETREALITY di Morellati Italo,IT,Unknown,8.0,via-hosting:AS41327,
 58101,downstream,Gladserv Limited,GB,Unknown,4.0,via-hosting:AS44684,all-upstreams-hosting
 58102,downstream,2Dmedia Ltd.,GB,Unknown,2.0,,all-upstreams-hosting
@@ -4765,7 +4765,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 59944,review,Aday SA,FR,Unknown,5.0,via-hosting:AS30781,
 59956,review,S3GROUP LLC,UA,Unknown,9.0,peer:CT Global,
 59959,downstream,SferiaNET.cz s.r.o.,CZ,Unknown,16.0,,all-upstreams-hosting
-59965,downstream,Astralus GmbH,DE,Unknown,1.0,via-hosting:AS24940,peeringdb:content;all-upstreams-hosting
+59965,china-adjacent,Astralus GmbH,DE,Unknown,0.0,via-hosting:AS24940,peeringdb:content
 59979,downstream,Daniel Stjernholm Andersen trading as Klein-Data,DK,Unknown,1.0,,all-upstreams-hosting
 59999,review,WideBits S.R.L.,RO,Unknown,2.0,via-hosting:AS39737,
 60010,downstream,Five Neins Inc,PA,Unknown,1.0,,all-upstreams-hosting
@@ -4778,7 +4778,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 60044,review,EMnify GmbH,DE,Unknown,1.0,via-hosting:AS16509,
 60049,review,CPL CONCORDIA Soc. Coop.,IT,Unknown,8.0,via-hosting:AS41327,
 60064,core,HOSTPALACE DATACENTERS LTD,GB,Unknown,40.0,,bgptools:hosting;name-keyword
-60068,core,Datacamp Limited (CDN77 / DataPacket),GB,Carrier,523.0,peer:CT ChinaNet,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:peer:CT ChinaNet
+60068,core,Datacamp Limited (CDN77 / DataPacket),GB,Carrier,524.0,peer:CT ChinaNet,bgptools:hosting;bgptools:vpn;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:peer:CT ChinaNet
 60077,core,Asre Dadeha Asiatech,IR,Unknown,56.0,,bgptools:hosting;asdb:hosting
 60087,core,Netsons s.r.l.,IT,Unknown,58.0,via-hosting:AS12637,bgptools:vpn;asdb:hosting;china:via-hosting:AS12637
 60117,core,Host Sailor Ltd,AE,Eyeball,63.0,via-hosting:AS37153,bgptools:hosting;x4b:dc;asdb:hosting;name-keyword;china:via-hosting:AS37153
@@ -5027,7 +5027,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 62001,review,Aphelion Consulting AB,SE,Unknown,2.0,via-hosting:AS4455,
 62005,core,BlueVPS OÜ,EE,Content,88.0,via-hosting:AS8849,bgptools:hosting;x4b:dc;name-keyword;china:via-hosting:AS8849
 62009,review,INFORMATICA SYSTEM S.R.L.,IT,Unknown,8.0,via-hosting:AS12779,
-62013,review,Societatea Comerciala Click-COM SRL,MD,Unknown,23.0,via-hosting:AS43289,
+62013,review,Societatea Comerciala Click-COM SRL,MD,Unknown,24.0,via-hosting:AS43289,
 62014,core,Telegram Messenger - Singapore,VG,Content,16.0,peer:CT Global,bgptools:cdn;peeringdb:content;china:peer:CT Global
 62026,core,FINK TELEKOMUNIKASYON HIZMETLERI TICARET LIMITED SIRKETI,TR,Unknown,0.0,,x4b:dc
 62028,review,Freie Netze Suedhessen e.V.,DE,Unknown,1.0,via-hosting:AS47147,
@@ -5118,7 +5118,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 62597,china-adjacent,IBM NS1 Connect,US,Content,31.0,peer:CT Global,asdb:hosting
 62605,core,"Untangled Technology, LLC",US,Unknown,18.0,,x4b:dc
 62606,downstream,"Sector 7, LLC",US,Unknown,2.0,,all-upstreams-hosting
-62610,core,Zenlayer Inc,US,Unknown,351.0,,asdb:hosting;peeringdb:content
+62610,core,Zenlayer Inc,US,Unknown,350.0,,asdb:hosting;peeringdb:content
 62633,core,HostRush,US,Unknown,16.0,,bgptools:hosting;name-keyword
 62651,core,"Strong Technology, LLC.",US,Unknown,99.0,,bgptools:vpn;x4b:dc
 62654,review,"MENLO SECURITY, INC.",US,Unknown,94.0,via-hosting:AS47147,
@@ -5144,14 +5144,14 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 62890,downstream,Dream in Code LLC,US,Unknown,1.0,,all-upstreams-hosting
 62899,core,Clarity Web Hosting Inc.,CA,Unknown,0.0,,x4b:dc;name-keyword
 62900,core,"Kerfuffle, LLC",US,Unknown,0.0,,asdb:hosting;peeringdb:content
-62904,core,Eonix Corporation,US,Eyeball,1899.0,,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content
+62904,core,Eonix Corporation,US,Eyeball,1910.0,,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content
 62943,core,"Missouri Network Alliance, LLC",US,Carrier,302.0,,bgptools:hosting
 62955,review,"eBay, Inc",US,Content,40.0,peer:CT Global,
 62992,downstream,"MBS Textbook Exchange, LLC",US,Unknown,1.0,,all-upstreams-hosting
 62997,core,Abc-Hosters LLC,US,Unknown,2.0,,asdb:hosting;peeringdb:content;name-keyword
 62998,downstream,USAZY INC.,US,Unknown,3.0,,all-upstreams-hosting
 63008,core,SIMPLE CLOUD SOLUTION LLC,US,Eyeball,1.0,via-hosting:AS398465,x4b:dc;asdb:hosting;name-keyword;china:via-hosting:AS398465
-63018,core,Dedicated.com,US,Eyeball,181.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
+63018,core,Dedicated.com,US,Eyeball,186.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
 63023,core,GTHost,US,Content,389.0,peer:CM International,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:peer:CM International
 63025,core,NOHAVPS LLC,US,Content,14.0,,bgptools:hosting;bgptools:vpn;name-keyword
 63040,core,Hostzors Inc.,US,Unknown,8.0,,asdb:hosting;name-keyword
@@ -5188,7 +5188,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 63447,core,Gotekky,CA,Unknown,7.0,,bgptools:hosting
 63452,core,Velocihost Inc.,US,Unknown,9.0,peer:CM International,asdb:hosting;peeringdb:content;name-keyword;china:peer:CM International
 63470,downstream,Datavalet Technologies Inc.,CA,Unknown,2.0,,all-upstreams-hosting
-63473,core,"HostHatch, LLC",US,Content,101.0,via-hosting:AS53587,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS53587
+63473,core,"HostHatch, LLC",US,Content,100.0,via-hosting:AS53587,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:via-hosting:AS53587
 63494,downstream,PT Inovasi Jaringan Nusantara,ID,Unknown,0.0,,customers-mostly-hosting
 63529,china-adjacent,Bangkok Neutral Internet Exchange Route Servers,TH,Unknown,0.0,transit:CT Global,name-keyword
 63555,core,Beijing Beilong Yunhai Network Data Technology Corporation,CN,Unknown,13.0,,bgptools:hosting
@@ -5316,7 +5316,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 131638,review,"ZUSO Generation Co., Ltd.",TW,Unknown,1.0,via-hosting:AS20860,
 131642,core,"Pittqiao Network Information Co.,Ltd.",TW,Unknown,67.0,,bgptools:hosting
 131645,downstream,"KLICKKLACK CO., LTD.",TW,Carrier,10.0,,all-upstreams-hosting
-131657,core,"Hong Da Storage Equipment Co., Ltd.",TW,Content,27.0,,bgptools:hosting
+131657,core,"Hong Da Storage Equipment Co., Ltd.",TW,Content,26.0,,bgptools:hosting
 131662,downstream,Denpa Ltd.,TW,Unknown,1.0,,all-upstreams-hosting
 131667,downstream,"GRONEXT CO., LTD.",TW,Unknown,2.0,,all-upstreams-hosting
 131676,review,GMI Computing International LTD. Taiwan Branch (CAYMAN ISLANDS REPUBLIC),TW,Unknown,1.0,transit:CM International CMIN2,
@@ -5352,7 +5352,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 132157,downstream,AboveNet Communications Taiwan,TW,Unknown,1.0,,all-upstreams-hosting
 132164,china-adjacent,PT Darta Media Indonesia,ID,Content,3.0,peer:CT Global,peeringdb:content
 132198,core,iCore Technology Sdn Bhd,MY,Unknown,8.0,,asdb:hosting;peeringdb:content
-132203,core,Tencent,CN,Content,10988.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;china:transit:CT Global
+132203,core,Tencent,CN,Content,10990.0,transit:CT Global,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content;china:transit:CT Global
 132208,downstream,DYANSA TECHNOLOGIES PRIVATE LIMITED,IN,Unknown,1.0,,all-upstreams-hosting
 132225,core,China Telecom,CN,Unknown,82.0,transit:CT ChinaNet,x4b:dc;china:transit:CT ChinaNet
 132241,core,SKSA TECHNOLOGY SDN BHD,MY,Unknown,8.0,,bgptools:hosting;asdb:hosting
@@ -5515,7 +5515,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 134469,review,Digital Singapore 2 Pte Ltd,SG,Unknown,32.0,peer:CT Global,
 134474,downstream,Micro Cloud Technology Pte. Ltd.,SG,Unknown,2.0,via-hosting:AS132111,name-keyword;all-upstreams-hosting
 134487,downstream,PT Lintas Teknologi Digital,ID,Unknown,2.0,via-hosting:AS133210,all-upstreams-hosting
-134494,core,Code For Host Inc Ltd,BD,Unknown,121.0,,asdb:hosting;name-keyword
+134494,core,Code For Host Inc Ltd,BD,Unknown,119.0,,asdb:hosting;name-keyword
 134496,core,Stelch,AU,Unknown,0.0,,bgptools:hosting;asdb:hosting
 134518,china-adjacent,RETN Hong Kong,HK,Unknown,13.0,transit:CT Global,asdb:hosting
 134520,core,GigsGigs Network Services,HK,Unknown,0.0,,bgptools:vpn;asdb:hosting;peeringdb:content
@@ -5528,7 +5528,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 134648,review,PT Tidar Lintas Nusa,ID,Unknown,4.0,via-hosting:AS58495,
 134672,review,Aquoz Solutions Inc,PH,Unknown,9.0,peer:CT Global,
 134676,downstream,Santonu Talukder t/a Xenial Broadband,BD,Unknown,2.0,,all-upstreams-hosting
-134677,core,Dromatics Systems Pte Ltd,SG,Unknown,29.0,via-hosting:AS53587,bgptools:hosting;china:via-hosting:AS53587
+134677,core,Dromatics Systems Pte Ltd,SG,Unknown,30.0,via-hosting:AS53587,bgptools:hosting;china:via-hosting:AS53587
 134696,downstream,"HENGTIAN NETWORK TECHNOLOGY CO., LIMITED",HK,Unknown,9.0,via-hosting:AS133199,all-upstreams-hosting
 134700,core,Sinoycloud Limited,HK,Unknown,46.0,via-hosting:AS45102,asdb:hosting;name-keyword;china:via-hosting:AS45102
 134721,review,TELSTRA PBS LIMITED,HK,Unknown,2.0,via-hosting:AS53587,
@@ -5612,7 +5612,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 135912,core,VNETWORK Joint Stock Company,VN,Unknown,4.0,,asdb:hosting;peeringdb:content
 135920,core,Ehost software company limited,VN,Unknown,5.0,,asdb:hosting;name-keyword
 135921,core,Maxserver Company Limited,VN,Unknown,12.0,,asdb:hosting;name-keyword
-136038,core,HDTIDC LIMITED,HK,Unknown,20.0,via-hosting:AS139659,asdb:hosting;name-keyword;china:via-hosting:AS139659
+136038,core,HDTIDC LIMITED,HK,Unknown,19.0,via-hosting:AS139659,asdb:hosting;name-keyword;china:via-hosting:AS139659
 136047,core,Info Developers Pvt. Ltd.,NP,Unknown,4.0,,bgptools:hosting
 136050,downstream,SHENLIN (HK) LIMITED,HK,Unknown,7.0,,all-upstreams-hosting
 136052,core,PT Cloud Hosting Indonesia,ID,Content,145.0,,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;name-keyword
@@ -5680,7 +5680,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 136851,core,PT Ardetamedia Global Komputindo,ID,Content,3.0,,bgptools:hosting;asdb:hosting
 136861,mixed,PT Artamedia Citra Telematika Indonesia,ID,Eyeball,4.0,,bgptools:hosting
 136868,core,PT Terasys Virtual,ID,Content,4.0,,bgptools:hosting;name-keyword
-136897,core,Enjoyvc Cloud Group Limited.,HK,Unknown,157.0,transit:CT Global,bgptools:hosting;asdb:hosting;name-keyword;china:transit:CT Global
+136897,core,Enjoyvc Cloud Group Limited.,HK,Unknown,158.0,transit:CT Global,bgptools:hosting;asdb:hosting;name-keyword;china:transit:CT Global
 136899,downstream,PhoenixNAP,US,Unknown,2.0,,asdb:hosting;all-upstreams-hosting
 136907,core,Huawei Cloud,HK,Content,4549.0,transit:CT Global,bgptools:hosting;bgptools:cdn;x4b:dc;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
 136915,downstream,Outer Rim Entertainment,US,Unknown,8.0,,all-upstreams-hosting
@@ -5803,14 +5803,14 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 138708,core,Hosting World Pvt Ltd,IN,Unknown,0.0,,asdb:hosting;name-keyword
 138767,downstream,Laxweb Technologies Pvt. Ltd.,IN,Unknown,4.0,,all-upstreams-hosting
 138810,review,PT Global Media Pratama Solusindo,ID,Unknown,3.0,via-hosting:AS58495,
-138840,review,PT Parsaoran Global Datatrans,ID,Carrier,6.0,transit:CT Global,
+138840,review,PT Parsaoran Global Datatrans,ID,Carrier,5.0,transit:CT Global,
 138865,mixed,PT Prima Nusantara Telekomunikasi,ID,Eyeball,0.0,,bgptools:hosting
 138866,core,PT Mitra Media Data,ID,Content,3.0,,bgptools:hosting;peeringdb:content
 138868,core,CV Rumah Cloud Indonesia,ID,Content,2.0,,bgptools:hosting;name-keyword
 138876,core,CV Saranaindo,ID,Content,4.0,via-hosting:AS140443,bgptools:hosting;china:via-hosting:AS140443
 138889,review,PT Bintang Komunikasi Utama,ID,Unknown,1.0,via-hosting:AS58495,
 138903,downstream,PROMEE INTERNATIONAL,BD,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
-138915,core,Kaopu Cloud HK Limited,HK,Content,454.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;asdb:hosting;name-keyword;china:transit:CT Global
+138915,core,Kaopu Cloud HK Limited,HK,Content,444.0,transit:CT Global,bgptools:hosting;bgptools:vpn;bgptools:cdn;asdb:hosting;name-keyword;china:transit:CT Global
 138950,core,China Telecom Wuxi IDC Network,CN,Unknown,268.0,transit:CT ChinaNet,bgptools:hosting;name-keyword;china:transit:CT ChinaNet
 138954,downstream,Axtro Networks,IN,Unknown,0.0,,customers-mostly-hosting
 138965,review,Streamtech Systems Technologies Inc.,PH,Unknown,55.0,transit:CM International,
@@ -5837,7 +5837,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 139327,core,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,HK,Unknown,2.0,via-hosting:AS45102,asdb:hosting;name-keyword;china:via-hosting:AS45102
 139331,review,DEVELENTCORP PRIVATE LIMITED,IN,Unknown,5.0,via-hosting:AS62000,
 139337,core,Ozhosting.com Pty Ltd,AU,Unknown,7.0,,asdb:hosting;name-keyword
-139341,core,WeChat/QQ CDN,SG,Content,1143.0,transit:CT Global,bgptools:cdn;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
+139341,core,WeChat/QQ CDN,SG,Content,1145.0,transit:CT Global,bgptools:cdn;asdb:hosting;peeringdb:content;name-keyword;china:transit:CT Global
 139345,core,Hyve Managed Hosting Corp Inc,JP,Unknown,7.0,,asdb:hosting;name-keyword
 139385,downstream,PT. LANTIP TEKNOLOGI PRIMA,ID,Unknown,1.0,,all-upstreams-hosting
 139400,core,PT Rak Super Ninja,ID,Content,4.0,,bgptools:hosting;peeringdb:content
@@ -5863,7 +5863,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 139736,core,Apexhost Pty Ltd,AU,Unknown,7.0,,asdb:hosting;name-keyword
 139799,downstream,"Beijing Dajia Internet Information Technology Co., Ltd.",CN,Unknown,1.0,,all-upstreams-hosting
 139803,review,iOVZ Networks Limited,HK,Unknown,32.0,via-hosting:AS47147,
-139880,review,"OWGELS INTERNATIONAL CO., LIMITED",HK,Unknown,630.0,via-hosting:AS53587,
+139880,review,"OWGELS INTERNATIONAL CO., LIMITED",HK,Unknown,631.0,via-hosting:AS53587,
 139884,downstream,Apeiron Global Pvt. Ltd.,IN,Unknown,3.0,,asdb:hosting;all-upstreams-hosting
 139896,review,Kim Chuan Telecommunications Complex,SG,Unknown,7.0,transit:CM International CMIN2,
 139901,core,Apple Communication Ltd.,BD,Carrier,18.0,transit:CM International,bgptools:hosting;china:transit:CM International
@@ -5882,7 +5882,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 140163,downstream,V-Connect Systems And Services Pvt. Ltd.,IN,Unknown,3.0,,all-upstreams-hosting
 140197,downstream,NetConnect Services Private Limited,IN,Unknown,4.0,,all-upstreams-hosting
 140201,mixed,Rtel Internet Services Private Limited,IN,Eyeball,2.0,,bgptools:hosting
-140227,core,"Hong Kong Communications International Co., Limited",HK,Unknown,579.0,transit:CT Global,bgptools:hosting;asdb:hosting;china:transit:CT Global
+140227,core,"Hong Kong Communications International Co., Limited",HK,Unknown,587.0,transit:CT Global,bgptools:hosting;asdb:hosting;china:transit:CT Global
 140344,downstream,Takizo Solutions Sdn Bhd,MY,Unknown,4.0,,all-upstreams-hosting
 140389,core,PT Dewa Bisnis Digital,ID,Content,36.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 140395,core,PT Radnet Digital Indonesia,ID,Content,6.0,,bgptools:hosting
@@ -5988,7 +5988,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 141929,review,PT Daniswara Citra Informatika,ID,Unknown,2.0,via-hosting:AS140443,
 141937,review,PT Aulia Sentral Multidata,ID,Unknown,2.0,via-hosting:AS58495,
 141965,review,Diskominfo Kota Pasuruan,ID,Unknown,1.0,via-hosting:AS58495,
-141968,core,PT Industri Kreatif Digital,ID,Content,47.0,,bgptools:hosting;peeringdb:content
+141968,core,PT Industri Kreatif Digital,ID,Content,50.0,,bgptools:hosting;peeringdb:content
 141988,downstream,Optimus Technologies,BD,Unknown,4.0,,customers-mostly-hosting
 141993,downstream,X LINK ASIA,KH,Unknown,2.0,,all-upstreams-hosting
 141995,core,Contabo Asia Private Limited,SG,Content,312.0,peer:CT Global,bgptools:hosting;x4b:dc;asdb:hosting;peeringdb:content;china:peer:CT Global
@@ -6274,13 +6274,13 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 152390,core,PT Intercloud Digital Inovasi,ID,Content,1.0,,bgptools:hosting;x4b:dc;name-keyword
 152410,review,PT Asterix Inovasi Teknologi,ID,Unknown,2.0,via-hosting:AS58495,
 152439,review,PT Applewifi Selalu Lancar,ID,Unknown,2.0,via-hosting:AS140443,
-152460,core,Greenhost BV,NL,Unknown,7.0,,bgptools:hosting;asdb:hosting;name-keyword
+152460,core,Greenhost BV,NL,Unknown,6.0,,bgptools:hosting;asdb:hosting;name-keyword
 152475,review,IENS TECHNOLOGY PTE. LTD,SG,Unknown,16.0,via-hosting:AS45102,
 152543,downstream,Net2secure Private Limited,IN,Unknown,3.0,,all-upstreams-hosting
 152565,core,JOY SERVICES,IN,Content,40.0,,bgptools:hosting;peeringdb:content
 152583,downstream,TENNDA COMMUNICATION PTE.LTD.,SG,Unknown,2.0,,all-upstreams-hosting
 152586,core,Kuroit,IN,Unknown,34.0,via-hosting:AS37153,bgptools:hosting;china:via-hosting:AS37153
-152610,downstream,"SAELW(TAIWAN) CO., LIMITED",TW,Unknown,1.0,via-hosting:AS20860,all-upstreams-hosting
+152610,downstream,"SAELW(TAIWAN) CO., LIMITED",TW,Unknown,2.0,via-hosting:AS20860,all-upstreams-hosting
 152614,downstream,"IMPROVE SYSTEM TECHNOLOGY CO., LTD.",TW,Unknown,1.0,,all-upstreams-hosting
 152615,downstream,Chummy Technology Ltd.,TW,Unknown,2.0,via-hosting:AS398465,all-upstreams-hosting
 152616,downstream,BHIS Ltd.,TW,Unknown,1.0,via-hosting:AS398465,all-upstreams-hosting
@@ -6339,7 +6339,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 153258,downstream,KAP TECHNOSOFT PVT LTD,IN,Unknown,7.0,,all-upstreams-hosting
 153283,downstream,Softcrop It,IN,Unknown,3.0,,all-upstreams-hosting
 153290,downstream,Emm Software Limited,IN,Unknown,1.0,,all-upstreams-hosting
-153325,downstream,Next Era Pte. Ltd.,SG,Unknown,17.0,,all-upstreams-hosting
+153325,downstream,Next Era Pte. Ltd.,SG,Unknown,18.0,,all-upstreams-hosting
 153334,downstream,Origin TechLab Sdn Bhd,MY,Unknown,1.0,via-hosting:AS206264,all-upstreams-hosting
 153347,review,"Lao Communication Technology Sole Co., Ltd",LA,Unknown,4.0,transit:CU Backbone,
 153357,downstream,"CBSOFT CO., LTD.",TH,Unknown,1.0,via-hosting:AS38001,all-upstreams-hosting
@@ -6642,7 +6642,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 197946,review,Amnpardaz Soft Corporation,IR,Unknown,3.0,via-hosting:AS20495,
 197949,review,DPG Media Group NV,BE,Unknown,31.0,via-hosting:AS39686,
 197957,review,Ker Broadband Communications Ltd,IE,Unknown,6.0,via-hosting:AS47720,
-197959,core,VIRTUA SYSTEMS SAS,FR,Unknown,15.0,,bgptools:hosting
+197959,core,VIRTUA SYSTEMS SAS,FR,Unknown,16.0,,bgptools:hosting
 197961,downstream,Stowarzyszenie e-Poludnie,PL,Unknown,11.0,,customers-mostly-hosting
 197981,review,BSO Network Solutions SAS,FR,Unknown,10.0,via-hosting:AS4455,
 197997,china-adjacent,RegisterBG Ltd,BG,Unknown,5.0,via-hosting:AS47147,asdb:hosting
@@ -6665,7 +6665,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 198130,downstream,Salimov Rustam Khayriddinovich,RU,Unknown,14.0,,all-upstreams-hosting
 198134,downstream,OOO GETWIFI,RU,Unknown,1.0,,all-upstreams-hosting
 198153,core,ALTYONA TOPCO S.A.,ES,Unknown,24.0,,x4b:dc
-198154,core,Pars Abr Toseeh Ertebatat LTD,IR,Unknown,23.0,,bgptools:hosting
+198154,core,Pars Abr Toseeh Ertebatat LTD,IR,Unknown,25.0,,bgptools:hosting
 198156,core,Lukman Multimedia Sp. z o.o,PL,Unknown,1.0,,bgptools:vpn
 198160,core,NUXOA GmbH,DE,Unknown,1.0,,bgptools:hosting
 198167,china-adjacent,Apptc.me s.r.o.,CZ,Unknown,12.0,via-hosting:AS24940,peeringdb:content
@@ -6725,7 +6725,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 198566,review,MAMUT RAHAL SOFTWARE - FZCO,AE,Unknown,165.0,via-hosting:AS8849,
 198571,core,3xK Tech GmbH,DE,Unknown,0.0,,x4b:vpn
 198572,downstream,"Ika, trgovsko podjetje, Ziri, d.o.o.",SI,Unknown,1.0,,all-upstreams-hosting
-198584,core,PIO-Hosting GmbH,DE,Content,76.0,,bgptools:hosting;name-keyword
+198584,core,PIO-Hosting GmbH,DE,Content,75.0,,bgptools:hosting;name-keyword
 198586,core,"HostNow, s.r.o.",CZ,Unknown,0.0,,peeringdb:content;name-keyword
 198590,downstream,Ben Klinke,DE,Content,1.0,via-hosting:AS398465,all-upstreams-hosting
 198605,mixed,AVAST Software s.r.o.,CZ,Eyeball,24.0,,bgptools:vpn;x4b:dc
@@ -6757,7 +6757,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 198810,downstream,AIGC MOBILE LIMITED,HK,Unknown,1.0,,all-upstreams-hosting
 198812,review,Whitelake Communications Limited,IE,Unknown,1.0,via-hosting:AS16509,
 198825,downstream,VERYCLOUD SAS,FR,Content,4.0,via-hosting:AS62000,name-keyword;customers-mostly-hosting;all-upstreams-hosting
-198831,core,GENIUSWEER SAS,FR,Content,58.0,via-hosting:AS399486,bgptools:hosting;china:via-hosting:AS399486
+198831,core,GENIUSWEER SAS,FR,Content,60.0,via-hosting:AS399486,bgptools:hosting;china:via-hosting:AS399486
 198849,core,Virtual Internet Services Limited,GI,Unknown,2.0,,peeringdb:content;name-keyword
 198866,core,Crossnet AB,SE,Unknown,1.0,,bgptools:hosting
 198877,downstream,UTair Aviation JSC,RU,Unknown,1.0,,all-upstreams-hosting
@@ -6772,7 +6772,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 198936,review,Tietotunkki oy,FI,Unknown,8.0,via-hosting:AS6667,
 198938,core,Stone Computers AD,BG,Unknown,3.0,,asdb:hosting;name-keyword
 198944,core,TN HOSTING ApS,DK,Unknown,14.0,,asdb:hosting;name-keyword
-198949,review,Radware,IL,Unknown,473.0,peer:CT Global,
+198949,review,Radware,IL,Unknown,475.0,peer:CT Global,
 198950,review,Telenet Systems GmbH,AT,Unknown,12.0,via-hosting:AS53667,
 198951,review,BLS AG,CH,Unknown,6.0,via-hosting:AS15576,
 198968,core,Cyberneticos Hosting SL,ES,Unknown,13.0,,x4b:dc;asdb:hosting;name-keyword
@@ -6814,7 +6814,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 199218,core,Proton AG,CH,Unknown,9.0,,bgptools:vpn
 199229,downstream,Exonik Sarl,CH,Unknown,8.0,via-hosting:AS15576,asdb:hosting;all-upstreams-hosting
 199231,core,Datalahti Oy,FI,Unknown,8.0,,bgptools:hosting
-199243,review,Alex Smith,NZ,Unknown,2.0,via-hosting:AS20495,
+199243,review,Alex Smith,NZ,Unknown,3.0,via-hosting:AS20495,
 199246,core,team.blue NV,BE,Unknown,0.0,,bgptools:hosting;bgptools:vpn;asdb:hosting
 199254,review,Decens Oy,FI,Unknown,2.0,via-hosting:AS6667,
 199273,core,Anass Aayad trading as BlastVPS Services,BE,Unknown,0.0,,asdb:hosting;name-keyword
@@ -6908,7 +6908,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 199783,downstream,PassThru Technologies LLC,US,Unknown,2.0,,all-upstreams-hosting
 199785,core,,,,0.0,,x4b:dc
 199789,downstream,Route 128 GmbH,DE,Unknown,1.0,,all-upstreams-hosting
-199792,core,ClearStack B.V.,NL,Unknown,8.0,,bgptools:hosting
+199792,core,ClearStack B.V.,NL,Unknown,9.0,,bgptools:hosting
 199794,china-adjacent,EMOCLOUD LTD,GB,Unknown,3.0,via-hosting:AS979,name-keyword
 199796,review,Mediahuis Technology & Product Studio NV,BE,Unknown,9.0,via-hosting:AS39686,
 199797,downstream,Sentreva Internet Hizmetleri Anonim Sirketi,TR,Unknown,1.0,,all-upstreams-hosting
@@ -6916,7 +6916,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 199816,china-adjacent,Ekco B.V.,NL,Unknown,2.0,via-hosting:AS8455,asdb:hosting
 199819,review,"SUISA, Genossenschaft der Urheber und Verleger von Musik",CH,Unknown,1.0,via-hosting:AS15576,
 199821,review,ITsjefen AS,NO,Unknown,1.0,via-hosting:AS42708,
-199834,downstream,IP Solus Inc,SC,Unknown,6.0,,all-upstreams-hosting
+199834,downstream,IP Solus Inc,SC,Unknown,9.0,,all-upstreams-hosting
 199840,downstream,Pieter Berkel,AU,Unknown,4.0,,all-upstreams-hosting
 199847,core,ARIA NET d.o.o.,HR,Unknown,1.0,,x4b:dc
 199848,downstream,SYSTEMATIC A/S,DK,Unknown,2.0,,all-upstreams-hosting
@@ -6992,8 +6992,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 200185,core,Aruba S.p.A.,IT,Eyeball,56.0,,bgptools:vpn;asdb:hosting;peeringdb:content
 200186,review,SEITH IT CONSULTING LIMITED,IE,Unknown,3.0,via-hosting:AS24940,
 200187,downstream,CloudKleyer Frankfurt GmbH,DE,Unknown,8.0,,name-keyword;customers-mostly-hosting
-200193,core,ITM Yazilim Bilgisayar Sistemleri ve Danismanlik Tic. Ltd. Sti,TR,Unknown,8.0,,bgptools:hosting
-200195,core,"Verasel, Inc.",SC,Unknown,2.0,,x4b:dc
+200193,core,ITM Yazilim Bilgisayar Sistemleri ve Danismanlik Tic. Ltd. Sti,TR,Unknown,6.0,,bgptools:hosting
+200195,core,"Verasel, Inc.",SC,Unknown,1.0,,x4b:dc
 200202,downstream,Fuze III SARL,FR,Unknown,1.0,via-hosting:AS62000,all-upstreams-hosting
 200209,review,Axima Networks GmbH,DE,Unknown,2.0,via-hosting:AS34549,
 200223,core,64IP B.V.,NL,Unknown,7.0,,bgptools:hosting
@@ -7049,7 +7049,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 200489,review,Arkya Networks SAS,FR,Unknown,4.0,via-hosting:AS399486,
 200497,downstream,WAVECOM SRL,IT,Unknown,14.0,via-hosting:AS41327,all-upstreams-hosting
 200510,downstream,Kiwazo CommV,BE,Unknown,1.0,,all-upstreams-hosting
-200514,core,KnownSRV Ltd.,GB,Unknown,18.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
+200514,core,KnownSRV Ltd.,GB,Unknown,19.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
 200525,downstream,Hosting Ukraine LTD,UA,Unknown,85.0,,name-keyword;all-upstreams-hosting
 200532,core,"LLP ""Kompaniya Hoster.KZ""",KZ,Unknown,4.0,,x4b:dc;asdb:hosting;name-keyword
 200544,downstream,Swiss Armed Forces - AFCSO,CH,Unknown,256.0,via-hosting:AS15576,all-upstreams-hosting
@@ -7123,7 +7123,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 200999,core,CloudFerro S.A,PL,Unknown,118.0,,peeringdb:content;name-keyword
 201011,core,Core-Backbone GmbH,DE,Eyeball,143.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting
 201017,review,Achmea Interne Diensten N.V.,NL,Unknown,11.0,via-hosting:AS39686,
-201021,core,Ahmet Onur Guney trading as Onur Bilisim Ve Yazilim Hizmetleri,TR,Unknown,65.0,,bgptools:hosting
+201021,core,Ahmet Onur Guney trading as Onur Bilisim Ve Yazilim Hizmetleri,TR,Unknown,64.0,,bgptools:hosting
 201024,downstream,DATAWEB GLOBAL LP.,GB,Unknown,4.0,,all-upstreams-hosting
 201030,downstream,HOSTGEB BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETI,TR,Unknown,1.0,,name-keyword;customers-mostly-hosting
 201057,core,Multim Oy,FI,Content,4.0,via-hosting:AS42708,bgptools:hosting;china:via-hosting:AS42708
@@ -7152,7 +7152,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201188,review,BJT Partners SAS,FR,Unknown,22.0,via-hosting:AS30781,
 201189,review,IRC Engineering NV,BE,Unknown,4.0,via-hosting:AS39686,
 201191,china-adjacent,Cobytes B.V.,NL,Content,5.0,via-hosting:AS8455,peeringdb:content
-201194,core,"Nahor Hadish Design and Architecture Co., Ltd",IR,Unknown,5.0,,bgptools:hosting;asdb:hosting
+201194,core,"Nahor Hadish Design and Architecture Co., Ltd",IR,Unknown,4.0,,bgptools:hosting;asdb:hosting
 201199,review,Box Internet Services Sarl,CH,Unknown,3.0,via-hosting:AS25091,
 201200,core,SuperHosting.BG Ltd.,BG,Content,37.0,,x4b:dc;asdb:hosting;name-keyword
 201201,core,UAB Delska Lithuania,LT,Unknown,20.0,,bgptools:hosting
@@ -7166,7 +7166,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201251,core,Hostzero GmbH,DE,Unknown,1.0,via-hosting:AS47447,peeringdb:content;name-keyword;china:via-hosting:AS47447
 201261,review,The Watershed Arts Trust Ltd,GB,Unknown,4.0,peer:CT Global,
 201264,core,SERVERPLUS LLC,UZ,Unknown,0.0,,peeringdb:content;name-keyword
-201269,china-adjacent,Ivans Lavrentjevs,LV,Unknown,6.0,via-hosting:AS398465,asdb:hosting
+201269,china-adjacent,Ivans Lavrentjevs,LV,Unknown,7.0,via-hosting:AS398465,asdb:hosting
 201273,downstream,cubequadrat OU,EE,Unknown,1.0,,peeringdb:content;all-upstreams-hosting
 201279,core,Loginov Vladislav,RU,Unknown,2.0,,bgptools:hosting
 201281,review,Guillaume Mazoyer,FR,Unknown,1.0,via-hosting:AS25091,
@@ -7220,7 +7220,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201628,core,Cloud Connect Co LLC,SA,Unknown,1.0,,asdb:hosting;name-keyword
 201630,core,,,,0.0,,x4b:dc;asdb:hosting
 201633,downstream,Perfect Sense AB,SE,Unknown,2.0,,all-upstreams-hosting
-201634,core,Mizban Dade Shetaban Co. (Ltd),IR,Unknown,5.0,,x4b:dc
+201634,core,Mizban Dade Shetaban Co. (Ltd),IR,Unknown,6.0,,x4b:dc
 201638,downstream,Belarusian Cloud Technologies LLC,BY,Unknown,1.0,,name-keyword;all-upstreams-hosting
 201640,core,Patryk Kulikowski trading as psHost,PL,Content,1.0,via-hosting:AS20495,bgptools:hosting;peeringdb:content;name-keyword;china:via-hosting:AS20495
 201647,downstream,SI-NERGIE GIE,FR,Unknown,10.0,via-hosting:AS30781,all-upstreams-hosting
@@ -7228,7 +7228,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201670,core,S.C. INFOTECH-GRUP S.R.L.,MD,Content,5.0,via-hosting:AS24940,bgptools:hosting;x4b:dc;china:via-hosting:AS24940
 201675,review,SACLAK NETWORK SAS,FR,Unknown,19.0,via-hosting:AS62000,
 201682,downstream,Liquid Web B.V.,US,Unknown,16.0,via-hosting:AS7979,asdb:hosting;all-upstreams-hosting
-201687,core,Marco Andreas Martin Jahn,DE,Unknown,3.0,,bgptools:hosting;peeringdb:content
+201687,core,Marco Andreas Martin Jahn trading as Darkmatter IT,DE,Unknown,4.0,,bgptools:hosting;peeringdb:content
 201691,china-adjacent,Fannavari Etelaate Samane Kavoshgar Ide Ltd.,IR,Unknown,6.0,via-hosting:AS42708,asdb:hosting
 201692,core,Zoner Oy,FI,Unknown,8.0,via-hosting:AS51468,bgptools:hosting;china:via-hosting:AS51468
 201702,core,skHosting.eu s.r.o.,SK,Unknown,4.0,,x4b:dc;asdb:hosting;peeringdb:content;name-keyword
@@ -7254,7 +7254,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201847,downstream,Elektronica Sistemi Di Muro Mauro E Turcinovic Walter S.n.c.,IT,Unknown,16.0,via-hosting:AS41327,all-upstreams-hosting
 201848,core,Trader soft LLC,RU,Eyeball,36.0,,bgptools:vpn;asdb:hosting
 201854,downstream,Octopus Telecom Ltd,GB,Unknown,1.0,via-hosting:AS16247,all-upstreams-hosting
-201861,review,Aleksejs Pinajevs,LV,Unknown,2.0,via-hosting:AS398465,
+201861,review,Aleksejs Pinajevs,LV,Unknown,1.0,via-hosting:AS398465,
 201862,core,VMhosts Ltd,GB,Unknown,10.0,,x4b:dc;asdb:hosting;name-keyword
 201863,downstream,Star of Bosphorus Bilgi Teknolojiler San ve Tic A.S.,TR,Unknown,16.0,,customers-mostly-hosting
 201864,downstream,MINHOCO 84 LIMITED,GB,Unknown,3.0,peer:CT Global,all-upstreams-hosting
@@ -7266,7 +7266,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201901,downstream,TMP-SYSTEM-SERVICE GmbH,DE,Unknown,1.0,via-hosting:AS398465,all-upstreams-hosting
 201902,review,Bicom Systems Limited,GB,Unknown,10.0,via-hosting:AS47720,
 201903,downstream,Evorio Limited,GB,Unknown,4.0,,all-upstreams-hosting
-201907,review,TOV Bitiora,UA,Unknown,15.0,via-hosting:AS16509,
+201907,review,TOV Bitiora,UA,Unknown,16.0,via-hosting:AS16509,
 201924,core,ENAHOST s.r.o.,SK,Unknown,12.0,,bgptools:vpn;asdb:hosting;name-keyword
 201928,downstream,NETIYI TELEKOMUNIKASYON INTERNET. BILG. HIZ. TIC. SAN. LTD. STI.,TR,Unknown,8.0,,asdb:hosting;all-upstreams-hosting
 201933,review,4net Technologies Ltd,GB,Unknown,8.0,peer:CT Global,
@@ -7279,7 +7279,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201983,core,Ansluten Hosting i Sverige AB,SE,Eyeball,60.0,via-hosting:AS42708,bgptools:hosting;x4b:dc;name-keyword;china:via-hosting:AS42708
 201984,review,E-Solutions BV,BE,Unknown,11.0,via-hosting:AS39686,
 201988,core,VPSPay Networks LTD,GB,Unknown,34.0,via-hosting:AS398465,bgptools:hosting;name-keyword;china:via-hosting:AS398465
-201990,review,Jakub Bartlomiej Osuch trading as Techgroup,PL,Unknown,7.0,via-hosting:AS20495,
+201990,review,Jakub Bartlomiej Osuch trading as Techgroup,PL,Unknown,6.0,via-hosting:AS20495,
 201991,review,Metsäliitto Osuuskunta,FI,Unknown,261.0,via-hosting:AS6667,
 201995,review,EINDHOVEN FIBER EXCHANGE B.V.,NL,Unknown,2.0,via-hosting:AS8455,
 201999,core,Fanavari Serverpars Argham Gostar Company Ltd.,IR,Unknown,8.0,,asdb:hosting;name-keyword
@@ -7307,7 +7307,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 202101,downstream,MTH Retail Services (Austria) GmbH,AT,Unknown,4.0,via-hosting:AS47147,all-upstreams-hosting
 202104,core,Server-plus LLC,RU,Unknown,1.0,,asdb:hosting;name-keyword
 202108,core,united-domains GmbH,DE,Unknown,4.0,via-hosting:AS8560,bgptools:vpn;china:via-hosting:AS8560
-202113,review,plan b. solutions GmbH,DE,Unknown,7.0,via-hosting:AS8560,
+202113,review,plan b. solutions GmbH,DE,Unknown,5.0,via-hosting:AS8560,
 202118,core,Luthfi Quartziosa Sulistiyo,ID,Unknown,1.0,via-hosting:AS8849,x4b:dc;china:via-hosting:AS8849
 202142,china-adjacent,PacketHarbor LLC,US,Unknown,0.0,via-hosting:AS399486,peeringdb:content
 202147,core,VPSUS LTD,GB,Eyeball,7.0,via-hosting:AS42708,bgptools:vpn;name-keyword;china:via-hosting:AS42708
@@ -7648,7 +7648,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 204436,china-adjacent,Kualo Limited,GB,Unknown,8.0,via-hosting:AS60800,peeringdb:content
 204441,review,Getzner Textil Aktiengesellschaft,AT,Unknown,1.0,via-hosting:AS53667,
 204451,core,CloudKleyer Frankfurt GmbH,DE,Unknown,0.0,,asdb:hosting;name-keyword
-204464,core,SharedServ Ltd,GB,Carrier,9.0,via-hosting:AS52041,bgptools:hosting;peeringdb:content;china:via-hosting:AS52041
+204464,core,SharedServ Ltd,GB,Carrier,5.0,via-hosting:AS52041,bgptools:hosting;peeringdb:content;china:via-hosting:AS52041
 204465,downstream,CloudToko B.V.,NL,Unknown,1.0,via-hosting:AS8455,name-keyword;all-upstreams-hosting
 204471,china-adjacent,2S Computers SRL,IT,Unknown,6.0,via-hosting:AS41327,name-keyword
 204472,core,Welcomehost OU,EE,Unknown,0.0,,asdb:hosting;name-keyword
@@ -7711,7 +7711,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 204769,core,"DigiRDP, LLC",US,Unknown,5.0,,bgptools:hosting;asdb:hosting
 204770,core,"UAB ""Cherry Servers""",LT,Unknown,52.0,,bgptools:hosting;peeringdb:content;name-keyword
 204779,mixed,Local Loop Oy,FI,Eyeball,9.0,via-hosting:AS6667,bgptools:hosting;peeringdb:content
-204785,mixed,Raul Ghita trading as 'Ghita Telekom',NO,Eyeball,30.0,,bgptools:vpn
+204785,mixed,Raul Ghita trading as 'Ghita Telekom',NO,Eyeball,31.0,,bgptools:vpn
 204800,core,WHG Hosting Services Ltd,GB,Unknown,68.0,,peeringdb:content;name-keyword
 204805,review,Voiped Wholesale BV,NL,Unknown,58.0,via-hosting:AS41327,
 204809,review,Telecomunicazioni e Impianti Srls,IT,Unknown,12.0,via-hosting:AS41327,
@@ -7737,7 +7737,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 204947,review,SPEED-NET S.R.L,IT,Unknown,16.0,via-hosting:AS41327,
 204949,core,CMIS s.r.o.,CZ,Unknown,10.0,,asdb:hosting;peeringdb:content
 204951,downstream,Ubicum BVBA,BE,Unknown,1.0,via-hosting:AS39686,all-upstreams-hosting
-204957,core,ROUTE 95 LLC,US,Unknown,167.0,via-hosting:AS29222,bgptools:hosting;x4b:dc;asdb:hosting;china:via-hosting:AS29222
+204957,core,ROUTE 95 LLC,US,Unknown,171.0,via-hosting:AS29222,bgptools:hosting;x4b:dc;asdb:hosting;china:via-hosting:AS29222
 204959,review,Ontex Group NV,BE,Unknown,5.0,via-hosting:AS39686,
 204983,core,Cyberfusion B.V.,NL,Unknown,4.0,via-hosting:AS8455,bgptools:hosting;china:via-hosting:AS8455
 204997,core,AI DATACENTER LIMITED,GB,Unknown,65.0,,asdb:hosting;name-keyword
@@ -7765,7 +7765,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 205099,review,DOLOMITES NETWORK S.R.L.,IT,Unknown,6.0,via-hosting:AS41327,
 205100,downstream,F3 Netze e.V.,DE,Unknown,1.0,via-hosting:AS47147,all-upstreams-hosting
 205106,core,Pea Soup Hosting Limited,GB,Unknown,4.0,via-hosting:AS59659,asdb:hosting;name-keyword;china:via-hosting:AS59659
-205111,china-adjacent,ZOHO Corporation B.V,NL,Unknown,58.0,peer:CT Global,asdb:hosting
+205111,china-adjacent,ZOHO Corporation B.V,NL,Unknown,57.0,peer:CT Global,asdb:hosting
 205119,core,TELEKS DOOEL Skopje,MK,Unknown,8.0,,bgptools:vpn
 205125,core,IP MARKET - FZCO,AE,Unknown,1.0,,bgptools:hosting;bgptools:vpn
 205140,downstream,RASH - Rrjeti Akademik Shqiptar,AL,Unknown,1.0,,customers-mostly-hosting
@@ -7820,7 +7820,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 205436,core,Wintermute Technologies EHF,IS,Content,14.0,via-hosting:AS42708,bgptools:hosting;china:via-hosting:AS42708
 205463,downstream,Pembe Gul Isguzar Karagoz,TR,Unknown,1.0,,customers-mostly-hosting;all-upstreams-hosting
 205467,core,Base IP B.V.,NL,Unknown,17.0,,bgptools:vpn
-205489,china-adjacent,CODE ASSET LTD,GB,Unknown,164.0,via-hosting:AS8849,peeringdb:content
+205489,china-adjacent,CODE ASSET LTD,GB,Unknown,154.0,via-hosting:AS8849,peeringdb:content
 205493,review,TRASNA CELLULAR S.P.A.,IT,Unknown,4.0,via-hosting:AS41327,
 205498,review,Farecom S.R.L.,IT,Unknown,8.0,via-hosting:AS41327,
 205502,china-adjacent,Inception Hosting Limited,GB,Unknown,10.0,via-hosting:AS62240,name-keyword
@@ -7883,7 +7883,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 205952,core,"LLC ""ASTRA CLOUD""",RU,Unknown,35.0,,bgptools:vpn;asdb:hosting;name-keyword
 205954,downstream,Data Storage Center JSC,RU,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
 205956,review,Louis Poinsignon,FR,Unknown,1.0,via-hosting:AS25091,
-205960,china-adjacent,HDTIDC LIMITED,HK,Unknown,46.0,via-hosting:AS139659,name-keyword
+205960,china-adjacent,HDTIDC LIMITED,HK,Unknown,50.0,via-hosting:AS139659,name-keyword
 205967,downstream,Sleepless Server Solutions Ltd.,IE,Unknown,1.0,via-hosting:AS47720,name-keyword;all-upstreams-hosting
 205976,core,Arribatec Cloud AS,NO,Unknown,4.0,,peeringdb:content;name-keyword
 205979,downstream,Evida Service A/S,DK,Unknown,1.0,,all-upstreams-hosting
@@ -8015,7 +8015,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 206876,review,MeinSystem GmbH,AT,Unknown,4.0,via-hosting:AS47147,
 206880,review,agilimo Consulting GmbH,DE,Unknown,2.0,via-hosting:AS44066,
 206885,downstream,Tech9 Computer Solutions,US,Unknown,1.0,,name-keyword;all-upstreams-hosting
-206892,core,Rendszerinformatika Zrt.,HU,Unknown,32.0,,bgptools:hosting;asdb:hosting
+206892,core,Rendszerinformatika Zrt.,HU,Unknown,33.0,,bgptools:hosting;asdb:hosting
 206898,core,Oliver Hjort Nielsen,DK,Eyeball,0.0,,x4b:dc;asdb:hosting
 206927,review,Bittium Technologies Oy,FI,Unknown,4.0,via-hosting:AS6667,
 206932,downstream,MIRhosting B.V.,NL,Unknown,1.0,,name-keyword;all-upstreams-hosting
@@ -8067,7 +8067,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 207208,core,MEVSPACE sp. z o.o.,PL,Unknown,19.0,,asdb:hosting;peeringdb:content
 207227,downstream,Bootstrap srl,IT,Unknown,5.0,via-hosting:AS41327,all-upstreams-hosting
 207246,review,NETSAT DV SRL,MD,Unknown,5.0,via-hosting:AS43289,
-207252,core,Felix Gassan,DE,Content,23.0,via-hosting:AS398465,bgptools:hosting;peeringdb:content;china:via-hosting:AS398465
+207252,core,Felix Gassan,DE,Content,24.0,via-hosting:AS398465,bgptools:hosting;peeringdb:content;china:via-hosting:AS398465
 207254,review,AS Postimees Grupp,EE,Unknown,5.0,via-hosting:AS6667,
 207261,core,Luolakallio Oy,FI,Content,1.0,,bgptools:hosting
 207265,review,Remedy Entertainment Oyj,FI,Unknown,4.0,via-hosting:AS6667,
@@ -8278,7 +8278,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 208642,downstream,WI-NET S.R.L.,IT,Unknown,8.0,via-hosting:AS41327,all-upstreams-hosting
 208665,downstream,Gareth Pulham,GB,Unknown,1.0,,all-upstreams-hosting
 208672,downstream,Distribution Casino France SAS,FR,Unknown,1.0,via-hosting:AS30781,all-upstreams-hosting
-208673,downstream,ESTOXY OU,EE,Unknown,20.0,,all-upstreams-hosting
+208673,downstream,ESTOXY OU,EE,Unknown,21.0,,all-upstreams-hosting
 208677,core,"""Cloud Technologies"" LLC trading as Cloud.ru",RU,Unknown,333.0,,bgptools:hosting;asdb:hosting;name-keyword
 208681,review,Idealo Internet GmbH,DE,Unknown,4.0,via-hosting:AS16509,
 208685,core,Serverius Holding B.V.,NL,Content,0.0,,asdb:hosting;name-keyword
@@ -8314,6 +8314,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 208911,core,Alsycon B.V.,NL,Unknown,0.0,,asdb:hosting;peeringdb:content
 208913,core,Kitsune Bilisim Sistemleri Bilgi Teknolojileri Yazilim ve Danismanlik Ticaret Limited Sirketi,TR,Unknown,1.0,,bgptools:hosting
 208917,china-adjacent,Cloudzilla BV,NL,Unknown,3.0,via-hosting:AS49544,name-keyword
+208940,review,Ashraf Rahimi Khorasgani,IR,Unknown,1.0,via-hosting:AS62000,
 208948,china-adjacent,e-Durable SA,CH,Unknown,3.0,via-hosting:AS41666,asdb:hosting
 208949,core,HBING LIMITED,GB,Unknown,11.0,,bgptools:hosting;asdb:hosting
 208957,review,Ingenierie Informatique Systeme Et Reseau SARL,FR,Unknown,4.0,via-hosting:AS62000,
@@ -8379,7 +8380,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 209346,review,UMB AG,CH,Unknown,3.0,via-hosting:AS4455,
 209363,downstream,SKINARK LTD,GB,Unknown,3.0,via-hosting:AS63023,asdb:hosting;all-upstreams-hosting
 209365,core,"Brutalsys, S.L.",ES,Unknown,0.0,,bgptools:hosting
-209372,core,WS Telecom Inc,US,Unknown,513.0,via-hosting:AS63023,bgptools:hosting;china:via-hosting:AS63023
+209372,core,WS Telecom Inc,US,Unknown,515.0,via-hosting:AS63023,bgptools:hosting;china:via-hosting:AS63023
 209373,downstream,SWISSNET LLC,US,Unknown,2.0,,all-upstreams-hosting
 209383,review,Securitas N.V.,BE,Unknown,7.0,via-hosting:AS39686,
 209385,review,VELUMWARE SARL,FR,Unknown,7.0,via-hosting:AS12779,
@@ -8460,7 +8461,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 209837,downstream,Slyde ApS,DK,Unknown,1.0,,all-upstreams-hosting
 209842,review,CybExer Technologies OU,EE,Unknown,4.0,via-hosting:AS6667,
 209845,downstream,Jacob Willem de Vos,NL,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
-209847,core,ERITAP B.V trading as ERITAP Critical Communications,NL,Unknown,24.0,,bgptools:hosting;bgptools:vpn
+209847,core,ERITAP B.V trading as ERITAP Critical Communications,NL,Unknown,22.0,,bgptools:hosting;bgptools:vpn
 209854,mixed,Cyberzone S.A.,PA,Eyeball,371.0,via-hosting:AS20860,bgptools:vpn;x4b:vpn
 209857,downstream,WGC-Systems UG (haftungsbeschraenkt),DE,Content,1.0,,all-upstreams-hosting
 209861,downstream,Christoffer Aasum Unes,NO,Unknown,1.0,,all-upstreams-hosting
@@ -8641,7 +8642,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 210830,downstream,NBI SIA,LV,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
 210832,review,Certigna SASU,FR,Unknown,3.0,via-hosting:AS35625,
 210834,downstream,LU-CIX Management G.I.E.,LU,Unknown,8.0,,customers-mostly-hosting
-210848,downstream,Telkom Internet LTD,SC,Unknown,9.0,,all-upstreams-hosting
+210848,downstream,Telkom Internet LTD,SC,Unknown,10.0,,all-upstreams-hosting
 210850,downstream,SysNet LLC,GE,Unknown,7.0,,all-upstreams-hosting
 210851,review,Nicolas Patouillard,FR,Unknown,1.0,via-hosting:AS62000,
 210855,review,Meetscale SAS,FR,Unknown,3.0,via-hosting:AS35625,
@@ -8674,7 +8675,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 211037,core,1Ago CommV,BE,Content,1.0,,bgptools:hosting;peeringdb:content
 211041,review,Connectra B.V.,NL,Unknown,3.0,via-hosting:AS53667,
 211056,core,Amir Hosein Maaref,IR,Unknown,14.0,via-hosting:AS63023,bgptools:hosting;china:via-hosting:AS63023
-211066,core,Simon Mariacher,AT,Content,6.0,via-hosting:AS398465,bgptools:hosting;asdb:hosting;china:via-hosting:AS398465
+211066,core,Simon Mariacher,AT,Content,5.0,via-hosting:AS398465,bgptools:hosting;asdb:hosting;china:via-hosting:AS398465
 211084,review,RXT Srl,IT,Unknown,2.0,via-hosting:AS41327,
 211085,downstream,mapnet IT services s.r.o.,CZ,Unknown,1.0,,all-upstreams-hosting
 211094,downstream,ADVANCED TECH SOLUTIONS LP,GR,Unknown,1.0,,all-upstreams-hosting
@@ -8725,7 +8726,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 211424,downstream,"SIA ""LSK Studios""",LV,Unknown,1.0,,all-upstreams-hosting
 211435,review,Trustteam Luxembourg S.A.,LU,Unknown,1.0,via-hosting:AS39686,
 211437,downstream,Gareth Woolridge,GB,Unknown,1.0,,all-upstreams-hosting
-211439,review,Jurgita Jurgaitiene trading as LOCOTORPI,IE,Unknown,108.0,via-hosting:AS37153,
+211439,review,Jurgita Jurgaitiene trading as LOCOTORPI,IE,Unknown,107.0,via-hosting:AS37153,
 211440,review,"Karolio IT paslaugos, UAB",LT,Unknown,128.0,via-hosting:AS8849,
 211443,downstream,SINO WORLDWIDE TRADING LIMITED,HK,Unknown,9.0,via-hosting:AS20495,all-upstreams-hosting
 211448,downstream,WEBCONEX SAS,FR,Unknown,5.0,,all-upstreams-hosting
@@ -8733,7 +8734,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 211462,core,Andrei Tiberiu Holt,RO,Content,6.0,,bgptools:hosting
 211465,downstream,Thales Nederland BV,NL,Unknown,2.0,via-hosting:AS39686,all-upstreams-hosting
 211482,review,Namirial spa,IT,Unknown,3.0,via-hosting:AS12637,
-211484,downstream,"YSZ TRADING CO., LIMITED",HK,Content,31.0,,all-upstreams-hosting
+211484,downstream,"YSZ TRADING CO., LIMITED",HK,Content,34.0,,all-upstreams-hosting
 211486,downstream,Alferov Aleksey Aleksandrovich,RU,Unknown,3.0,,all-upstreams-hosting
 211495,downstream,Daniel Agocs,HU,Unknown,1.0,,all-upstreams-hosting
 211499,core,Hosting 2 GO B.V.,NL,Unknown,1.0,,asdb:hosting;name-keyword
@@ -8845,7 +8846,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 212220,downstream,Kepler Technologies AB,SE,Unknown,3.0,via-hosting:AS42708,asdb:hosting;all-upstreams-hosting
 212226,downstream,Jana Steuber,DE,Unknown,1.0,,all-upstreams-hosting
 212228,china-adjacent,servinga GmbH,DE,Unknown,6.0,via-hosting:AS4455,asdb:hosting
-212238,core,Datacamp Limited,GB,Content,4891.0,via-hosting:AS45102,bgptools:hosting;bgptools:vpn;x4b:dc;x4b:vpn;china:via-hosting:AS45102
+212238,core,Datacamp Limited,GB,Content,4903.0,via-hosting:AS45102,bgptools:hosting;bgptools:vpn;x4b:dc;x4b:vpn;china:via-hosting:AS45102
 212240,downstream,RIK Networks Ltd,GB,Unknown,3.0,via-hosting:AS44684,asdb:hosting;all-upstreams-hosting
 212242,downstream,Shyvan Gielissen trading as Solvento,NL,Content,1.0,,all-upstreams-hosting
 212247,downstream,IT Services Ltd,RU,Unknown,2.0,,asdb:hosting;all-upstreams-hosting
@@ -8908,8 +8909,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 212607,core,Saeid Shahrokhi,IR,Unknown,5.0,,bgptools:hosting
 212608,review,SOLUNET GROUP S.P.A.,IT,Unknown,1.0,via-hosting:AS41327,
 212609,review,"Karolio IT paslaugos, UAB",LT,Unknown,93.0,via-hosting:AS62240,
-212618,core,Xentain Solutions Inc.,CA,Eyeball,1.0,via-hosting:AS20495,bgptools:hosting;asdb:hosting;china:via-hosting:AS20495
-212628,china-adjacent,ARTRUBY PTE. LTD.,SG,Unknown,13.0,peer:CM International,peeringdb:content
+212618,core,Xentain Solutions Inc.,CA,Eyeball,0.0,via-hosting:AS20495,bgptools:hosting;asdb:hosting;china:via-hosting:AS20495
+212628,china-adjacent,ARTRUBY PTE. LTD.,SG,Unknown,14.0,peer:CM International,peeringdb:content
 212629,review,Sankt Galler Stadtwerke,CH,Unknown,4.0,via-hosting:AS4455,
 212633,review,EE Mobile Telecom Ltd,GB,Unknown,12.0,via-hosting:AS4455,
 212635,china-adjacent,Jurrian van Iersel,NL,Unknown,4.0,peer:CT Global,peeringdb:content
@@ -9046,7 +9047,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 213426,core,Danny Lotz,DE,Unknown,2.0,,bgptools:hosting
 213427,downstream,Lettermint B.V.,NL,Content,2.0,via-hosting:AS202053,peeringdb:content;all-upstreams-hosting
 213428,review,CHIEH SHENG LIN,TW,Unknown,1.0,via-hosting:AS398465,
-213438,core,ColocaTel Inc.,SC,Content,23.0,via-hosting:AS20495,peeringdb:content;name-keyword;china:via-hosting:AS20495
+213438,core,ColocaTel Inc.,SC,Content,21.0,via-hosting:AS20495,peeringdb:content;name-keyword;china:via-hosting:AS20495
 213444,review,BRUNELLO CUCINELLI SPA,IT,Unknown,1.0,via-hosting:AS12637,
 213456,review,TAWSIE TECHNOLOGY,AE,Unknown,1.0,via-hosting:AS29802,
 213459,downstream,Snowd Security OU,EE,Unknown,107.0,via-hosting:AS24940,all-upstreams-hosting
@@ -9132,7 +9133,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 213896,core,"UAB ""Cherry Servers""",LT,Unknown,49.0,,peeringdb:content;name-keyword
 213900,downstream,RS Computers L.L.C,AL,Unknown,9.0,,name-keyword;customers-mostly-hosting
 213905,core,ISPLABS LIMITED,GB,Content,6.0,via-hosting:AS20495,bgptools:hosting;peeringdb:content;china:via-hosting:AS20495
-213915,downstream,HOSTES LTD,GB,Unknown,98.0,,name-keyword;all-upstreams-hosting
+213915,downstream,HOSTES LTD,GB,Unknown,99.0,,name-keyword;all-upstreams-hosting
 213920,core,FONSECA ALVES TECNOLOGIA LTDA,BR,Unknown,6.0,,bgptools:hosting
 213921,downstream,DAVID ASCOTT MOTORS LTD,GB,Unknown,2.0,,all-upstreams-hosting
 213922,core,Volta LLC,RU,Unknown,266.0,,bgptools:hosting;peeringdb:content
@@ -9200,7 +9201,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 214227,review,Zoho Software Trading LLC,AE,Unknown,6.0,via-hosting:AS49544,
 214232,downstream,IP-STAR SAS,FR,Unknown,7.0,via-hosting:AS30781,all-upstreams-hosting
 214237,downstream,setaiga GmbH,CH,Unknown,1.0,via-hosting:AS8298,all-upstreams-hosting
-214238,china-adjacent,HOST TELECOM LTD,GB,Unknown,387.0,via-hosting:AS63023,name-keyword
+214238,china-adjacent,HOST TELECOM LTD,GB,Unknown,381.0,via-hosting:AS63023,name-keyword
 214243,core,Marc Fischer,DE,Unknown,2.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
 214259,core,Reversed Hosting vof,NL,Unknown,1.0,,bgptools:hosting;name-keyword
 214260,china-adjacent,I.T Communications Limited,GB,Unknown,2.0,via-hosting:AS62000,peeringdb:content
@@ -9278,7 +9279,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 214679,review,Spliethoff's Bevrachtingskantoor B.V.,NL,Unknown,1.0,via-hosting:AS8455,
 214693,core,Fusiora OU,EE,Unknown,10.0,,bgptools:hosting;peeringdb:content
 214708,china-adjacent,Cloud Telecom SAS,FR,Unknown,5.0,via-hosting:AS62000,name-keyword
-214716,core,WEYRO LTD,GB,Content,49.0,,bgptools:hosting
+214716,core,WEYRO LTD,GB,Content,47.0,,bgptools:hosting
 214730,downstream,Kedrov Andrii,UA,Unknown,1.0,via-hosting:AS63023,all-upstreams-hosting
 214732,downstream,RATATOSKR LLC,US,Unknown,1.0,via-hosting:AS53587,all-upstreams-hosting
 214735,downstream,Pishro Fannavaran-e Hooshmand Ravesh JSC,IR,Unknown,2.0,,all-upstreams-hosting
@@ -9358,12 +9359,12 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 215172,core,JIANYUELAB LTD,GB,Carrier,0.0,via-hosting:AS216211,bgptools:hosting;china:via-hosting:AS216211
 215187,downstream,God Promised Me Networks LTD,GB,Unknown,1.0,,all-upstreams-hosting
 215189,review,ELYSIUM SECURITY SAS,FR,Unknown,2.0,via-hosting:AS25091,
-215197,review,Zero Services GmbH,DE,Unknown,58.0,via-hosting:AS34549,
+215197,review,Zero Services GmbH,DE,Unknown,59.0,via-hosting:AS34549,
 215206,downstream,KHOMUTOV ARTEM SERGEEVICH,RU,Unknown,2.0,,all-upstreams-hosting
 215212,review,Sander Jeurissen,NL,Unknown,1.0,via-hosting:AS62000,
 215217,review,Vadian.Net AG,CH,Unknown,3.0,via-hosting:AS15576,
 215218,downstream,Terrera AG,DE,Unknown,1.0,,all-upstreams-hosting
-215224,downstream,NovoServe BYOIP Customers,NL,Unknown,61.0,,all-upstreams-hosting
+215224,downstream,NovoServe BYOIP Customers,NL,Unknown,60.0,,all-upstreams-hosting
 215234,review,UBIZWAN SAS,FR,Unknown,3.0,via-hosting:AS25091,
 215238,downstream,IRFAN TUGRA ONEM,TR,Unknown,25.0,,peeringdb:content;all-upstreams-hosting
 215248,review,Bastiaan Mathijs Brink,NL,Unknown,5.0,peer:CT Global,
@@ -9612,13 +9613,12 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 218135,downstream,TAKEHOST SOLUTIONS SRL,RO,Unknown,18.0,via-hosting:AS63023,name-keyword;all-upstreams-hosting
 218137,downstream,National Assembly of Bulgaria,BG,Unknown,2.0,,all-upstreams-hosting
 218143,downstream,Nexus Partners Limited,BZ,Unknown,3.0,via-hosting:AS24940,all-upstreams-hosting
-218148,review,Intars Petersons,LV,Unknown,3.0,via-hosting:AS398465,
+218148,review,Intars Petersons,LV,Unknown,4.0,via-hosting:AS398465,
 218149,downstream,Kristine Dubrovska,LV,Unknown,2.0,,all-upstreams-hosting
 218151,downstream,NetzLiving GmbH,DE,Unknown,3.0,via-hosting:AS48314,all-upstreams-hosting
 218160,review,Jonas Korene Novak,SI,Unknown,1.0,via-hosting:AS20495,
 218163,china-adjacent,encircle360 GmbH,DE,Unknown,1.0,via-hosting:AS62000,peeringdb:content
 218170,review,ChrisTokFYI LLC,US,Unknown,1.0,via-hosting:AS212396,
-218174,downstream,Hio Global Limited,HK,Unknown,1.0,,all-upstreams-hosting
 218184,review,GAM STUDIO TOO,KZ,Unknown,4.0,via-hosting:AS52041,
 218192,downstream,CableHosting B.V.,NL,Content,2.0,via-hosting:AS8455,name-keyword;all-upstreams-hosting
 218197,downstream,ESCAPE CLOUD LTD,GB,Unknown,6.0,,name-keyword;all-upstreams-hosting
@@ -9634,13 +9634,13 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 218231,downstream,Fehmi Bora Simsek,TR,Unknown,1.0,,all-upstreams-hosting
 218241,review,Dawid Kulas,PL,Unknown,1.0,via-hosting:AS62000,
 218244,downstream,MasterVM Europe L.L.C,AL,Unknown,1.0,,all-upstreams-hosting
-218259,downstream,Ella Alexandrovna Shakhnazarova,RU,Unknown,2.0,,all-upstreams-hosting
+218259,downstream,Ella Alexandrovna Shakhnazarova,RU,Unknown,3.0,,all-upstreams-hosting
 218268,core,UnioHost Association declaree,FR,Unknown,1.0,via-hosting:AS62000,bgptools:hosting;name-keyword;china:via-hosting:AS62000
 218276,downstream,Trukhin Sergey Vladimirovich,RU,Unknown,3.0,via-hosting:AS398465,all-upstreams-hosting
 218280,downstream,Stephen Hildrey,GB,Unknown,1.0,,all-upstreams-hosting
 218283,core,LLC KETRIX PARK,UA,Content,1.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
 218293,review,Kendall Powell,US,Unknown,1.0,via-hosting:AS62000,
-218302,downstream,Dadeh Gostar Mizban Web LTD,IR,Unknown,1.0,,all-upstreams-hosting
+218302,downstream,Dadeh Gostar Mizban Web LTD,IR,Unknown,2.0,,all-upstreams-hosting
 218310,downstream,OPENTECH LTD,CY,Unknown,1.0,,all-upstreams-hosting
 218314,review,CYRIL BELIN,FR,Unknown,1.0,via-hosting:AS62000,
 218316,downstream,SPACECORE SOLUTION LTD,GB,Unknown,2.0,,peeringdb:content;all-upstreams-hosting
@@ -9723,7 +9723,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 218688,downstream,WULDI LLC,GE,Unknown,5.0,,all-upstreams-hosting
 218698,downstream,XeniaGroup SRL,IT,Unknown,1.0,via-hosting:AS41327,all-upstreams-hosting
 218701,review,HATAM AM SHOP LLC,US,Unknown,14.0,transit:CM International,
-218702,review,DoLifeBetter LLC,AM,Unknown,2.0,via-hosting:AS63023,
+218702,review,DoLifeBetter LLC,AM,Unknown,4.0,via-hosting:AS63023,
 218703,downstream,TEMPEST OPERATIONS UK LTD,GB,Unknown,1.0,via-hosting:AS36231,all-upstreams-hosting
 218713,downstream,NETCENSUS LTD,GB,Unknown,1.0,via-hosting:AS20495,all-upstreams-hosting
 218720,downstream,Marcin Hornik trading as ActivHost,PL,Unknown,1.0,via-hosting:AS20495,name-keyword;all-upstreams-hosting
@@ -9753,7 +9753,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 218795,review,AIRSHARP LTD,CY,Unknown,2.0,via-hosting:AS52041,
 218802,downstream,Northshield LLC,US,Unknown,1.0,via-hosting:AS398465,customers-mostly-hosting;all-upstreams-hosting
 218803,downstream,Techlexity Myroslav Koval,PL,Unknown,1.0,,all-upstreams-hosting
-218805,core,Stacklayer Communications Limited,GB,Content,2.0,via-hosting:AS212396,bgptools:hosting;peeringdb:content;china:via-hosting:AS212396
+218805,core,VANTAL GROUP LTD,GB,Content,2.0,via-hosting:AS212396,bgptools:hosting;peeringdb:content;china:via-hosting:AS212396
 218810,review,Space Web LLC,KN,Unknown,5.0,via-hosting:AS37153,
 218813,core,CDN Internet Hizmetleri Anonim Sirketi,TR,Unknown,0.0,,peeringdb:content;name-keyword
 218819,downstream,Hypefox AB,SE,Unknown,1.0,,all-upstreams-hosting
@@ -9793,7 +9793,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 218977,core,Bart Wouter Nieman trading as EliteStarHosting V.O.F.,NL,Unknown,1.0,,bgptools:hosting;name-keyword
 218986,downstream,Snowcore Inc,US,Unknown,3.0,via-hosting:AS20495,all-upstreams-hosting
 218991,china-adjacent,MayaCraft LLC,US,Unknown,2.0,via-hosting:AS20495,peeringdb:content
-219001,downstream,E-LARGE (HONG KONG) LIMITED,HK,Unknown,12.0,,all-upstreams-hosting
+219001,downstream,E-LARGE (HONG KONG) LIMITED,HK,Unknown,11.0,,all-upstreams-hosting
 219008,core,Magnohost Provedora de Servicos Web LTDA,BR,Unknown,4.0,,peeringdb:content;name-keyword
 219022,core,FREE VPN GLOBAL LTD,GB,Unknown,0.0,,x4b:vpn;name-keyword
 219031,core,RoxyCloud Datacenter e Tecnologia LTDA,BR,Unknown,1.0,,peeringdb:content;name-keyword
@@ -9815,9 +9815,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 219106,review,"Voximplant, Inc.",US,Unknown,1.0,via-hosting:AS16509,
 219115,china-adjacent,TROPICAL HOSTING LTD,GB,Unknown,1.0,via-hosting:AS212396,name-keyword
 219117,review,TA Consulting & Services GmbH,DE,Unknown,7.0,via-hosting:AS52041,
-219123,review,Oleg Mironov,RU,Unknown,1.0,via-hosting:AS20495,
 219133,review,Lukas Schleuniger trading as Schleuniger Management,CH,Content,1.0,via-hosting:AS62000,
-219141,downstream,ROCKET & MARINICA LTD,GB,Unknown,6.0,via-hosting:AS42708,all-upstreams-hosting
+219141,downstream,ROCKET & MARINICA LTD,GB,Unknown,7.0,via-hosting:AS42708,all-upstreams-hosting
 219147,review,Moskalev Georgiy,RU,Unknown,21.0,via-hosting:AS63023,
 219155,review,Yassine El Fahmi trading as CodeSprinter,NL,Unknown,1.0,via-hosting:AS398465,
 219158,review,Benjamin Meadows,US,Content,1.0,via-hosting:AS62000,
@@ -9833,7 +9832,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 219209,downstream,ALTAIR LLC,AM,Unknown,1.0,,all-upstreams-hosting
 219217,downstream,Netly LLC,US,Unknown,3.0,,all-upstreams-hosting
 219224,core,Neonhost Datacenter LTDA,BR,Unknown,1.0,,peeringdb:content;name-keyword
-219229,china-adjacent,ImpCom International Ltd.,SC,Unknown,9.0,via-hosting:AS43289,peeringdb:content
+219229,china-adjacent,ImpCom International Ltd.,SC,Unknown,8.0,via-hosting:AS43289,peeringdb:content
 219230,downstream,Gritmo Prosta S.A.,PL,Unknown,1.0,,all-upstreams-hosting
 219231,downstream,ORETRA INTERNET VE BILISIM HIZMETLERI LIMITED SIRKETI,TR,Unknown,1.0,,all-upstreams-hosting
 219239,downstream,Mateo Gomez-Plana Galiana,ES,Unknown,1.0,,all-upstreams-hosting
@@ -9852,7 +9851,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 219329,core,FLASH EDGE INFORMATION TECHNOLOGY LLC,AE,Unknown,72.0,,x4b:vpn
 219330,downstream,ADTELLIGENT INC.,US,Unknown,2.0,,all-upstreams-hosting
 219335,downstream,COREVANCE LTD,GB,Unknown,2.0,,all-upstreams-hosting
-219337,core,PLAY2GO - FZCO,AE,Unknown,112.0,,bgptools:hosting
+219337,core,PLAY2GO - FZCO,AE,Unknown,116.0,,bgptools:hosting
 219339,core,Konrad Moson trading as OpenHades Cloud Services,PL,Content,1.0,via-hosting:AS20495,peeringdb:content;name-keyword;china:via-hosting:AS20495
 219347,downstream,Anderson Vulczak,BR,Unknown,1.0,,all-upstreams-hosting
 219357,core,Kochedykov Egor Aleksandrovich,RU,Unknown,10.0,via-hosting:AS398465,bgptools:hosting;china:via-hosting:AS398465
@@ -9863,7 +9862,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 219375,downstream,DEEP KNOWLEDGE SAS,FR,Unknown,1.0,,all-upstreams-hosting
 219380,review,Adnaan Siddiqi,GB,Unknown,1.0,via-hosting:AS212396,
 219384,downstream,Satcore LLC,US,Carrier,1.0,,customers-mostly-hosting
-219393,downstream,Deep Blue Edge Limited,HK,Unknown,34.0,,all-upstreams-hosting
+219393,downstream,Deep Blue Edge Limited,HK,Unknown,35.0,,all-upstreams-hosting
 219394,downstream,Red Seek Limited,HK,Unknown,3.0,,all-upstreams-hosting
 219401,review,Yeah Tech LLC,US,Unknown,11.0,via-hosting:AS216211,
 219410,downstream,Kingstar(HK)Technology Limited,HK,Unknown,8.0,,all-upstreams-hosting
@@ -9889,7 +9888,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 219501,core,Illia Kravtsov,UA,Content,3.0,,bgptools:hosting
 219502,review,Storm Industries LLC,US,Unknown,4.0,via-hosting:AS206264,
 219505,review,Michael Gernoth,DE,Unknown,1.0,via-hosting:AS62000,
-219506,review,Vladislav Doniy,RU,Unknown,27.0,via-hosting:AS398465,
+219506,review,Vladislav Doniy,RU,Unknown,28.0,via-hosting:AS398465,
 219512,downstream,BEWOLK Teknoloji Iletisim Hizmetleri Ticaret Limited Sirketi,TR,Unknown,1.0,,all-upstreams-hosting
 219514,downstream,Cennso Technologies GmbH,DE,Unknown,3.0,via-hosting:AS36351,all-upstreams-hosting
 219517,review,Stephane Gutzwiller trading as E. Gutzwiller & Cie. Banquiers,CH,Unknown,1.0,via-hosting:AS15576,
@@ -9950,7 +9949,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 263735,core,"SOCIEDAD BUENA HOSTING, S.A.",HN,Unknown,80.0,,asdb:hosting;name-keyword
 263740,core,Corporacion Laceibanetsociety,HN,Unknown,64.0,,bgptools:hosting
 263753,downstream,SERVICIOS DE DATACENTER DATANETWORKS LIMITADA,CL,Unknown,8.0,,name-keyword;all-upstreams-hosting
-263798,core,"UFINET COLOMBIA, S. A.",CO,Unknown,0.0,,asdb:hosting;name-keyword
+263798,core,"UFINET COLOMBIA, S. A.",CO,Unknown,1.0,,asdb:hosting;name-keyword
 263807,core,MEDIASTREAM SPA,CL,Unknown,5.0,,bgptools:cdn;peeringdb:content
 263812,core,SONDATECH S.A.S.,AR,Unknown,104.0,peer:CM International,bgptools:hosting;bgptools:vpn;china:peer:CM International
 263829,core,HOST PARA TU VIDA S.A.,HN,Unknown,16.0,,asdb:hosting;name-keyword
@@ -10146,7 +10145,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 269559,review,J J T SANTOS - SERVICOS WEB E SOLUCOES PARA INTERN,BR,Unknown,8.0,via-hosting:AS52041,
 269561,review,M.M. Brito da Silva - Multimidia,BR,Unknown,6.0,via-hosting:AS33182,
 269587,review,OMEGA PROVEDOR E SERVIÇOS DE INTERNET EIRELI-ME,BR,Unknown,6.0,via-hosting:AS45102,
-269597,review,STALKER ENGENHARIA EIRELI,BR,Unknown,24.0,transit:CT Global,
+269597,review,STALKER ENGENHARIA EIRELI,BR,Unknown,25.0,transit:CT Global,
 269623,review,VIA CONNECT,BR,Unknown,8.0,via-hosting:AS33182,
 269673,review,LIBERCOM TECNOLOGIA EM COMUNICACAO LTDA - ME,BR,Unknown,12.0,transit:CT Global,
 269704,review,GL FIBRA,BR,Unknown,8.0,via-hosting:AS45102,
@@ -10213,7 +10212,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 271437,downstream,JMV Technology Eireli - EPP,BR,Unknown,5.0,,peeringdb:content;all-upstreams-hosting
 271473,review,NewFibra Telecomunicacoes - ME,BR,Unknown,9.0,via-hosting:AS45102,
 271490,review,L. BARBOSA SERVICOS DE COMUNICACAO LTDA,BR,Unknown,10.0,via-hosting:AS33182,
-271493,review,SPEED NET PEDRA,BR,Unknown,134.0,via-hosting:AS33182,
+271493,review,SPEED NET PEDRA,BR,Unknown,135.0,via-hosting:AS33182,
 271560,review,PHXNET PROVEDOR DE INTERNET,BR,Unknown,8.0,via-hosting:AS45102,
 271667,downstream,OPERADORA JRC TELECOMUNICAÇÕES LTDA,BR,Unknown,1.0,,all-upstreams-hosting
 271680,review,STAFF DIGITAL INTERNET BANDA LARGA EIRELI,BR,Unknown,6.0,via-hosting:AS33182,
@@ -10280,7 +10279,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 273132,review,VALLE ISP S.A.S.,CO,Unknown,1.0,via-hosting:AS263237,
 273134,china-adjacent,HOLA TELECOMUNICACINES COLOMBIA S.A.S,CO,Unknown,17.0,via-hosting:AS263237,name-keyword
 273143,downstream,SIGNAL PERU S.A.C.,PE,Unknown,4.0,,all-upstreams-hosting
-273174,review,NOVACOM TIC S.A.S,CO,Unknown,1.0,via-hosting:AS263237,
+273174,review,NOVACOM TIC S.A.S,CO,Unknown,2.0,via-hosting:AS263237,
 273223,review,INGENIERÍA EN INFORMÁTICA MADENET SPA,CL,Unknown,2.0,via-hosting:AS263237,
 273236,review,CAPITAL NET COMUNICACIONES LIMITADA,CL,Unknown,2.0,via-hosting:AS263237,
 273478,core,Sage Networks,BR,Unknown,10.0,,bgptools:hosting;peeringdb:content
@@ -10579,7 +10578,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 394625,china-adjacent,WhiteLabel IT Solutions Corp,US,Unknown,29.0,peer:CT Global,asdb:hosting
 394643,downstream,PhoenixNAP LLC,US,Unknown,3.0,,asdb:hosting;all-upstreams-hosting
 394684,review,GOLD DATA USA INC,US,Unknown,97.0,peer:CM International,
-394695,core,PDR,US,Unknown,233.0,via-hosting:AS31898,bgptools:vpn;asdb:hosting;peeringdb:content;china:via-hosting:AS31898
+394695,core,PDR,US,Unknown,231.0,via-hosting:AS31898,bgptools:vpn;asdb:hosting;peeringdb:content;china:via-hosting:AS31898
 394727,downstream,"Nodisto IT, LLC",US,Unknown,39.0,via-hosting:AS29802,asdb:hosting;all-upstreams-hosting
 394738,downstream,HostPapa,US,Unknown,8.0,,name-keyword;all-upstreams-hosting
 394760,downstream,Sauce Servers LLC,US,Unknown,10.0,,name-keyword;all-upstreams-hosting
@@ -10629,7 +10628,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 395747,core,"Cloudflare, Inc.",US,Unknown,19.0,,asdb:hosting;name-keyword
 395753,review,KKR,US,Unknown,33.0,via-hosting:AS35625,
 395760,downstream,"MAPCO Express, Inc.",US,Unknown,3.0,,all-upstreams-hosting
-395839,core,HOSTKEY,US,Unknown,54.0,,asdb:hosting;peeringdb:content;name-keyword
+395839,core,HOSTKEY,US,Unknown,55.0,,asdb:hosting;peeringdb:content;name-keyword
 395841,downstream,"tamCloud, Incorporated",US,Unknown,1.0,,name-keyword;all-upstreams-hosting
 395881,core,Ennwise,US,Unknown,0.0,,bgptools:hosting
 395898,downstream,"TND, LLC",US,Unknown,7.0,,all-upstreams-hosting
@@ -10658,7 +10657,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 396284,downstream,QSR GROUP LLC.,US,Unknown,8.0,,all-upstreams-hosting
 396288,downstream,"Compunet, Inc.",US,Unknown,1.0,,asdb:hosting;all-upstreams-hosting
 396319,downstream,Oxylabs,US,Unknown,61.0,,customers-mostly-hosting
-396356,core,Latitude.sh,US,Content,975.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
+396356,core,Latitude.sh,US,Content,976.0,,bgptools:hosting;bgptools:vpn;x4b:dc;asdb:hosting;peeringdb:content
 396362,core,"Leaseweb USA, Inc.",US,Unknown,264.0,,x4b:dc;asdb:hosting;peeringdb:content
 396476,downstream,Ameliorate Laboratories Incorporated,CA,Unknown,1.0,,all-upstreams-hosting
 396479,core,Mailgun Technologies Inc.,US,Unknown,120.0,via-hosting:AS12200,asdb:hosting;peeringdb:content;china:via-hosting:AS12200
@@ -10684,8 +10683,8 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 396931,core,HostRoyale LLC,US,Unknown,0.0,,x4b:dc;name-keyword
 396962,downstream,Performance Cloud LLC,US,Unknown,1.0,,name-keyword;all-upstreams-hosting
 396982,core,Google Cloud Platform,US,Content,202303.0,via-hosting:AS15169,bgptools:hosting;x4b:dc;name-keyword;china:via-hosting:AS15169
-396986,core,"Bytedance, Inc. (TikTok)",US,Content,277.0,transit:CT Global,bgptools:cdn;peeringdb:content;china:transit:CT Global
-396993,core,Soraxus Networks Inc.,CA,Unknown,8.0,,bgptools:hosting;peeringdb:content
+396986,core,"Bytedance, Inc. (TikTok)",US,Content,278.0,transit:CT Global,bgptools:cdn;peeringdb:content;china:transit:CT Global
+396993,core,Soraxus Networks Inc.,CA,Unknown,9.0,,bgptools:hosting;peeringdb:content
 396998,core,"Path Network, Inc.",US,Carrier,16.0,,bgptools:hosting;bgptools:vpn;bgptools:cdn
 396999,downstream,TURNEL LLC,US,Unknown,1.0,,all-upstreams-hosting
 397006,core,Mullcloud LLC,US,Unknown,13.0,,peeringdb:content;name-keyword
@@ -10693,7 +10692,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 397018,core,Cloud Propeller,US,Unknown,4.0,,bgptools:hosting;name-keyword
 397031,core,"GALAXYGATE, LLC",US,Content,23.0,,bgptools:hosting
 397032,core,SPARKED HOST LLC,US,Unknown,16.0,via-hosting:AS979,bgptools:hosting;peeringdb:content;name-keyword;china:via-hosting:AS979
-397077,review,Sony Interactive Entertainment LLC.,US,Unknown,2.0,via-hosting:AS33353,
+397077,review,Sony Interactive Entertainment LLC.,US,Unknown,4.0,via-hosting:AS33353,
 397081,downstream,Valkyrie Hosting LLC,US,Unknown,2.0,via-hosting:AS63023,name-keyword;all-upstreams-hosting
 397086,core,Vault Host,US,Unknown,0.0,,asdb:hosting;name-keyword
 397123,downstream,"Cox Media Group, LLC",US,Unknown,1.0,,all-upstreams-hosting
@@ -10843,6 +10842,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 399163,downstream,"Vercara, LLC",US,Unknown,4.0,,all-upstreams-hosting
 399164,downstream,"Vercara, LLC",US,Unknown,6.0,,all-upstreams-hosting
 399165,downstream,"Vercara, LLC",US,Unknown,4.0,,all-upstreams-hosting
+399166,downstream,"Vercara, LLC",US,Unknown,4.0,,all-upstreams-hosting
 399169,downstream,"Vercara, LLC",US,Unknown,10.0,,all-upstreams-hosting
 399182,downstream,FICTIONPRESS INC.,US,Unknown,1.0,,all-upstreams-hosting
 399195,downstream,PEG TECH INC,US,Unknown,86.0,,asdb:hosting;all-upstreams-hosting
@@ -10961,7 +10961,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 400598,downstream,CANIX Ottawa Services,CA,Content,1.0,,all-upstreams-hosting
 400612,china-adjacent,Qingye Cloud,US,Unknown,0.0,via-hosting:AS55933,name-keyword
 400618,review,Prime Security Corp.,US,Unknown,105.0,transit:CT Global,
-400619,china-adjacent,AROSSCLOUD INC.,US,Unknown,964.0,peer:CU Global,name-keyword
+400619,china-adjacent,AROSSCLOUD INC.,US,Unknown,933.0,peer:CU Global,name-keyword
 400642,downstream,NX Edge Network LLC,US,Content,1.0,,asdb:hosting;all-upstreams-hosting
 400644,downstream,BGPKIT LLC,US,Unknown,1.0,,all-upstreams-hosting
 400655,mixed,NixLabs Networks,US,Eyeball,0.0,,bgptools:hosting
@@ -10998,7 +10998,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 400942,downstream,617A Corporation,US,Unknown,1.0,via-hosting:AS29802,all-upstreams-hosting
 400944,review,PopUp WiFi LLC,US,Unknown,4.0,via-hosting:AS16509,
 400945,review,Countryside Broadband LLC,US,Unknown,1.0,via-hosting:AS53667,
-400951,review,Akari Networks LLC,US,Unknown,62.0,peer:CM International,
+400951,review,Akari Networks LLC,US,Unknown,61.0,peer:CM International,
 400956,core,"OpenMetal, Inc.",US,Unknown,58.0,,bgptools:hosting
 400958,core,Syniac,US,Content,2.0,,bgptools:hosting
 400961,downstream,"LogistiVIEW, Inc.",US,Unknown,2.0,,all-upstreams-hosting
@@ -11130,7 +11130,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 402061,downstream,NVRS LINE inc.,US,Unknown,1.0,,all-upstreams-hosting
 402065,downstream,QVQNETWORK LLC,US,Unknown,1.0,,all-upstreams-hosting
 402070,downstream,Lone Star Data Ranch LLC,US,Unknown,1.0,,all-upstreams-hosting
-402072,downstream,OZONTI NETWORK LLC,US,Unknown,18.0,via-hosting:AS60439,all-upstreams-hosting
+402072,downstream,OZONTI NETWORK LLC,US,Unknown,22.0,via-hosting:AS60439,all-upstreams-hosting
 402074,downstream,SoftIron,US,Unknown,1.0,,all-upstreams-hosting
 402092,downstream,WEBSEC,US,Unknown,1.0,,all-upstreams-hosting
 402107,downstream,Bitfissure LLC,US,Unknown,2.0,,all-upstreams-hosting
@@ -11158,8 +11158,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 402230,review,Strato Labs Inc,US,Unknown,2.0,via-hosting:AS8849,
 402238,downstream,Van Oss Telegraph and Telephone LLC,US,Unknown,1.0,,all-upstreams-hosting
 402256,downstream,"Sean Johns, Sole Proprietorship",US,Unknown,1.0,,all-upstreams-hosting
-402257,downstream,Hubsfera LLC,US,Unknown,1.0,,all-upstreams-hosting
-402265,downstream,Mutanet LLC,US,Unknown,68.0,,all-upstreams-hosting
+402265,downstream,Mutanet LLC,US,Unknown,67.0,,all-upstreams-hosting
 402267,downstream,Hadoopsky LLC,US,Unknown,7.0,,all-upstreams-hosting
 402273,review,Instantly.ai,US,Unknown,6.0,via-hosting:AS29802,
 402274,downstream,ZenNet LLC,US,Unknown,1.0,,all-upstreams-hosting
@@ -11197,7 +11196,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 402475,downstream,Delta Constructors LLC,PH,Unknown,5.0,via-hosting:AS45102,all-upstreams-hosting
 402479,core,Decentra Cloud,US,Unknown,1.0,,peeringdb:content;name-keyword
 402485,review,Adam Maloney Consulting,US,Unknown,1.0,via-hosting:AS16509,
-402487,downstream,HostCram LLC,US,Unknown,3.0,,name-keyword;all-upstreams-hosting
+402487,downstream,HostCram LLC,US,Unknown,2.0,,name-keyword;all-upstreams-hosting
 402495,downstream,BSH Enterprises LLC,US,Unknown,2.0,,all-upstreams-hosting
 402500,downstream,Gecko Consulting LLC,US,Unknown,1.0,via-hosting:AS62240,all-upstreams-hosting
 402509,downstream,Erobaw Inc,US,Unknown,5.0,,all-upstreams-hosting
@@ -11231,7 +11230,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 402629,downstream,TAIPEI101 NETWORK LLC,US,Unknown,1.0,via-hosting:AS398465,all-upstreams-hosting
 402630,downstream,Vigilbase,US,Unknown,1.0,,all-upstreams-hosting
 402631,downstream,FlipTheory LLC,US,Unknown,12.0,,all-upstreams-hosting
-402654,review,LHS Networks,CA,Unknown,1.0,via-hosting:AS20495,
+402654,review,LHS Networks,CA,Unknown,2.0,via-hosting:AS20495,
 402663,review,PhoenixNet-Labs,US,Content,1.0,via-hosting:AS16509,
 402664,downstream,Evergreen Horizon Outdoor Camping Gear LLC,US,Unknown,1.0,,all-upstreams-hosting
 402665,review,SLA Network LLC,US,Unknown,7.0,peer:CU Global,
@@ -11277,7 +11276,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 402866,downstream,Pioneer Travel Gear Group LLC,US,Unknown,1.0,,all-upstreams-hosting
 402898,core,PPFlight Digital LLC,US,Unknown,25.0,,bgptools:hosting
 402902,china-adjacent,"Jason Couture, Sole Proprietorship",US,Unknown,2.0,via-hosting:AS62000,peeringdb:content
-402904,downstream,Prime Voyage Suitcase Supply LLC,US,Unknown,2.0,,all-upstreams-hosting
+402904,downstream,Prime Voyage Suitcase Supply LLC,US,Unknown,1.0,,all-upstreams-hosting
 402908,downstream,RackWorks LLC,US,Unknown,1.0,,all-upstreams-hosting
 402913,downstream,S Anstey Tech LLC,US,Unknown,1.0,,all-upstreams-hosting
 402919,china-adjacent,Nyallo Informatique,CA,Unknown,0.0,via-hosting:AS62000,peeringdb:content

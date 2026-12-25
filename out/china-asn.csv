@@ -2127,7 +2127,7 @@ asn,name,reason,dc_tier
 136742,"SU LINK NETWORK CO., LIMITED",rir-registered:HK,
 136743,"Internet Keeper Global (Group) Co., Limited",rir-registered:HK,
 136744,Dream Power Technology Limited,rir-registered:HK,mixed
-136746,XRCLOUD.NET INC.,rir-registered:HK,
+136746,,rir-registered:HK,
 136750,CMI Cloud Service,rir-registered:HK,china-adjacent
 136755,Qinghai Mobile Communication Company Limited,rir-registered:CN,
 136758,HONGKONG CENTURY-ONE LIMITED,rir-registered:HK,
@@ -2313,7 +2313,7 @@ asn,name,reason,dc_tier
 137877,LIGHT CLOUD (HK) LIMITED,rir-registered:HK,core
 137882,Ju Link Tech Limited,rir-registered:HK,
 137887,The Hang Seng University of Hong Kong,rir-registered:HK,
-137894,,rir-registered:HK,
+137894,China Mobile International Limited,rir-registered:HK,
 137897,"PAN-LIAN TECHNOLOGY CO., LIMITED",rir-registered:HK,
 137899,I LAYER LIMITED,rir-registered:HK,
 137901,"COMEZOLO INTERNET SERVICE (HONGKONG) CO., LIMITED",rir-registered:HK,
@@ -8021,7 +8021,7 @@ asn,name,reason,dc_tier
 218130,"HONG KONG ORIENTAL SCIENCE AND TECHNOLOGY CO., LIMITED",rir-registered:HK,
 218158,Leihua Chen,rir-registered:HK,
 218167,Qiyu Huang,rir-registered:CN,
-218174,Hio Global Limited,rir-registered:HK,downstream
+218174,Hio Global Limited,rir-registered:HK,
 218175,BILINGUAL INSIGHTS CONSULTING LIMITED,rir-registered:HK,
 218195,AIARKS TECHNOLOGY LIMITED,rir-registered:HK,
 218200,HONGKONG APPMAX LIMITED,rir-registered:HK,

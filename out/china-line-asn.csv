@@ -50,7 +50,7 @@ asn,name,why,dc_tier,v4_24s
 2715,,customer-of:AS1916,,1386.0
 2716,,customer-of:AS1916,,480.0
 2721,,customer-of:AS11164,,36.0
-2818,BBC,small-direct:CM+CT,core,323.0
+2818,BBC,small-direct:CM+CT,core,322.0
 2912,,small-direct:CT,,14.0
 3067,,small-direct:CM,,119.0
 3213,Bogons Ltd,small-direct:CM+CT,core,56.0
@@ -71,7 +71,7 @@ asn,name,why,dc_tier,v4_24s
 3851,,customer-of:AS11164,,640.0
 3918,,customer-of:AS2687,,23.0
 4058,,small-direct:CM+CT+CU,,2389.0
-4158,,customer-of:AS3662,,324.0
+4158,,customer-of:AS3662,,325.0
 4258,Accretive Networks,small-direct:CM,review,6.0
 4310,,customer-of:AS11096,,23.0
 4434,PT Rahajasa Media Internet,customer-of:AS134654,mixed,59.0
@@ -81,7 +81,7 @@ asn,name,why,dc_tier,v4_24s
 4605,,customer-of:AS3662,,293.0
 4616,,customer-of:AS3662,,326.0
 4618,Internet Thailand Company Limited,small-direct:CU,mixed,2976.0
-4621,,small-direct:CU,,886.0
+4621,,small-direct:CU,,758.0
 4628,Pacific Internet Pte Ltd,small-direct:CT+CU,review,812.0
 4641,,small-direct:CM,,49.0
 4645,,customer-of:AS9293,,1.0
@@ -154,7 +154,7 @@ asn,name,why,dc_tier,v4_24s
 7479,,small-direct:CM,,33.0
 7483,"Skycloud Computing co., Ltd.",small-direct:CU,core,28.0
 7485,,customer-of:AS38794,,2.0
-7488,CNServer LLC,small-direct:CU,china-adjacent,90.0
+7488,CNServer LLC,small-direct:CU,china-adjacent,94.0
 7497,,small-direct:CM+CT+CU,,4372.0
 7505,,customer-of:AS9607,,84.0
 7511,,customer-of:AS9607,,308.0
@@ -432,7 +432,7 @@ asn,name,why,dc_tier,v4_24s
 16554,"Cloud Source, Inc.",customer-of:AS8849,downstream,1.0
 16568,,customer-of:AS41695,,4.0
 16570,AgniCorp Inc.,customer-of:AS46475,downstream,61.0
-16740,DOXX.NET CORPORATION,small-direct:CM+CT,china-adjacent,43.0
+16740,DOXX.NET CORPORATION,small-direct:CM+CT,china-adjacent,44.0
 16800,,small-direct:CM,,22.0
 16839,"SERVICENOW, INC.",small-direct:CT,core,840.0
 16968,,customer-of:AS400618,,5.0
@@ -594,7 +594,7 @@ asn,name,why,dc_tier,v4_24s
 21713,,customer-of:AS26744,,266.0
 21779,,customer-of:AS25645,,24.0
 21856,Nokia of America Corporation,small-direct:CU,review,6.0
-21859,Zenlayer Inc,transit-all-groups,core,3771.0
+21859,Zenlayer Inc,transit-all-groups,core,3774.0
 21887,Fiber Logic Inc.,customer-of:AS8126,china-adjacent,53.0
 21944,,customer-of:AS21559,,2.0
 22080,,customer-of:AS52444,,57.0
@@ -633,7 +633,7 @@ asn,name,why,dc_tier,v4_24s
 23648,,customer-of:AS10103,,8.0
 23650,China Telecom Jiangsu Province IDC Network,small-direct:CT,core,441.0
 23673,,transit-all-groups,,264.0
-23679,,customer-of:AS147168,,120.0
+23679,,customer-of:AS147168,,121.0
 23683,,customer-of:AS7693,,2.0
 23687,,customer-of:AS4621,,1.0
 23760,,customer-of:AS2687,,9.0
@@ -716,7 +716,7 @@ asn,name,why,dc_tier,v4_24s
 24529,,customer-of:AS147168,,5.0
 24538,PT Digital Satelite Indonesia,small-direct:CM+CT,review,5.0
 24540,,customer-of:AS45458,,1.0
-24544,Law's Cloud Infrastructure Limited,customer-of:AS55933,china-adjacent,201.0
+24544,Law's Cloud Infrastructure Limited,customer-of:AS55933,china-adjacent,200.0
 24545,,customer-of:AS45250,,12.0
 24559,,customer-of:AS139089,,12.0
 24568,,small-direct:CT,,6.0
@@ -882,7 +882,7 @@ asn,name,why,dc_tier,v4_24s
 33640,,customer-of:AS10674,,1.0
 33670,,customer-of:AS11096,,269.0
 33680,,small-direct:CT,,30.0
-33724,VOLICO,small-direct:CM,core,326.0
+33724,VOLICO,small-direct:CM,core,333.0
 33878,,customer-of:AS35104,,1.0
 33920,AQL (AQ Networks Limited),small-direct:CM+CT,review,160.0
 33968,EASYSPACE LIMITED,customer-of:AS20860,downstream,4.0
@@ -1134,7 +1134,7 @@ asn,name,why,dc_tier,v4_24s
 39537,SysGroup plc,small-direct:CM+CT,core,119.0
 39568,,customer-of:AS28910,,10.0
 39576,Prostack Hosting,customer-of:AS60800,downstream,1.0
-39600,BUNNY TECHNOLOGY LLC,customer-of:AS135377,review,36.0
+39600,BUNNY TECHNOLOGY LLC,customer-of:AS135377,review,32.0
 39602,The Cent.re Group Limited,small-direct:CM+CT,mixed,5.0
 39620,NG BAILEY IT SERVICES LIMITED,customer-of:AS31727,downstream,16.0
 39621,,customer-of:AS29611,,5.0
@@ -1199,7 +1199,7 @@ asn,name,why,dc_tier,v4_24s
 42447,EQU Technologies LLP,customer-of:AS35104,core,6.0
 42568,DIGITAL PROJECT SRL,customer-of:AS12310,review,28.0
 42786,,customer-of:AS12310,,1.0
-42831,UK Dedicated Servers Limited,customer-of:AS35200,core,421.0
+42831,UK Dedicated Servers Limited,customer-of:AS35200,core,423.0
 42909,Community DNS Limited,small-direct:CT,china-adjacent,5.0
 42953,,customer-of:AS47720,,2.0
 42960,,customer-of:AS932,,119.0
@@ -1214,7 +1214,7 @@ asn,name,why,dc_tier,v4_24s
 43442,ProVu Communications Ltd,customer-of:AS56595,review,4.0
 43500,Warner Bros. Discovery,small-direct:CM,core,8.0
 43525,,customer-of:AS201933,,3.0
-43606,,customer-of:AS35104,,9.0
+43606,,customer-of:AS35104,,8.0
 43706,,customer-of:AS57187,,1.0
 43848,Gamsjaeger Kabel-TV & ISP Betriebs GmbH,customer-of:AS28889,review,38.0
 43852,,small-direct:CM,,35.0
@@ -1267,7 +1267,7 @@ asn,name,why,dc_tier,v4_24s
 45259,Bruhaas (B) Sdn Bhd,small-direct:CT,review,2.0
 45296,PT Rabik Bangun Nusantara,small-direct:CM,review,5.0
 45302,,customer-of:AS7632,,34.0
-45318,,customer-of:AS56258,,1.0
+45318,,customer-of:AS56258,,2.0
 45323,,customer-of:AS17497,,3.0
 45325,PT PC24 Telekomunikasi Indonesia,customer-of:AS134654,core,21.0
 45349,,customer-of:AS4648,,10.0
@@ -1336,9 +1336,9 @@ asn,name,why,dc_tier,v4_24s
 46365,CYANSYN CO.,customer-of:AS979,review,1.0
 46413,,customer-of:AS19754,,10.0
 46435,,customer-of:AS11164,,16.0
-46475,"Limestone Networks, Inc.",small-direct:CT,core,680.0
+46475,"Limestone Networks, Inc.",small-direct:CT,core,681.0
 46559,ZGX US LLC,customer-of:AS138997,review,3.0
-46606,Unified Layer,small-direct:CU,core,3564.0
+46606,Unified Layer,small-direct:CU,core,3563.0
 46685,,customer-of:AS26744,,18.0
 46745,,customer-of:AS11686,,4.0
 46783,EASY LINK LLC,small-direct:CU,review,60.0
@@ -1376,7 +1376,7 @@ asn,name,why,dc_tier,v4_24s
 48305,Noraina Ltd,small-direct:CM+CT,china-adjacent,20.0
 48450,,customer-of:AS35104,,12.0
 48460,ServerHouse Ltd,customer-of:AS21472,core,1.0
-48529,Quantumbeam Communications Limited,customer-of:AS135377,review,50.0
+48529,Quantumbeam Communications Limited,customer-of:AS135377,review,54.0
 48549,,customer-of:AS39175,,9.0
 48589,,customer-of:AS64050,,62.0
 48628,CoreISP Group Limited,customer-of:AS8282,review,1.0
@@ -1515,7 +1515,7 @@ asn,name,why,dc_tier,v4_24s
 54261,,customer-of:AS11096,,1.0
 54286,TAIPEI101 NETWORK LLC,customer-of:AS46475,core,6.0
 54491,,customer-of:AS36086,,4.0
-54523,,customer-of:AS25645,,13.0
+54523,,customer-of:AS25645,,15.0
 54600,PEG TECH INC,small-direct:CM+CT,core,2547.0
 54617,,customer-of:AS11164,,3.0
 54702,QuickMeg Inc,customer-of:AS52041,review,17.0
@@ -1524,7 +1524,7 @@ asn,name,why,dc_tier,v4_24s
 54835,,customer-of:AS21559,,1.0
 54905,,customer-of:AS394625,,8.0
 54911,SMR Communications Inc.,customer-of:AS46475,review,32.0
-54994,Meteverse Limited,transit-all-groups,core,1212.0
+54994,Meteverse Limited,transit-all-groups,core,1214.0
 55025,,customer-of:AS394684,,5.0
 55068,,customer-of:AS6208,,4.0
 55081,24 SHELLS,small-direct:CT+CU,core,153.0
@@ -1579,7 +1579,7 @@ asn,name,why,dc_tier,v4_24s
 55936,,customer-of:AS4648,,13.0
 55938,,customer-of:AS38794,,2.0
 55960,Amazon Web Services Beijing (Beijing Sinnet),small-direct:CM,core,1829.0
-55990,Huawei Cloud Service data center,small-direct:CM+CU,core,6398.0
+55990,Huawei Cloud Service data center,small-direct:CM+CU,core,6397.0
 55991,"Zhejiang Xuanyun Technology Co., Ltd.",customer-of:AS58461,downstream,39.0
 55992,,small-direct:CT,,335.0
 55999,,customer-of:AS49304,,96.0
@@ -1643,7 +1643,7 @@ asn,name,why,dc_tier,v4_24s
 58051,,customer-of:AS35200,,5.0
 58117,,customer-of:AS39175,,1.0
 58141,IP-ONE B.V.,customer-of:AS46475,review,32.0
-58172,,customer-of:AS35104,,81.0
+58172,,customer-of:AS35104,,80.0
 58188,Sharpstream Ltd,small-direct:CM+CT,china-adjacent,12.0
 58193,,customer-of:AS60486,,9.0
 58202,NoPKT LLC,customer-of:AS53667,downstream,1.0
@@ -2001,7 +2001,7 @@ asn,name,why,dc_tier,v4_24s
 132281,China Unicom (Singapore) Operations Pte Ltd,small-direct:CU,review,4.0
 132304,MIND CLOUD (HK)LIMITED,customer-of:AS135391,core,1.0
 132369,,customer-of:AS135391,,33.0
-132384,,customer-of:AS2687,,43.0
+132384,,customer-of:AS2687,,41.0
 132385,,customer-of:AS10103,,1.0
 132389,China Mobile International Limited,small-direct:CM,review,1.0
 132398,,customer-of:AS23855,,1.0
@@ -2313,7 +2313,7 @@ asn,name,why,dc_tier,v4_24s
 136014,,customer-of:AS132602,,10.0
 136023,,customer-of:AS56067,,4.0
 136035,,customer-of:AS9931,,3.0
-136038,HDTIDC LIMITED,customer-of:AS17476,core,20.0
+136038,HDTIDC LIMITED,customer-of:AS17476,core,19.0
 136040,,customer-of:AS45458,,3.0
 136090,,customer-of:AS56258,,1.0
 136117,,customer-of:AS38757,,3.0
@@ -2375,7 +2375,7 @@ asn,name,why,dc_tier,v4_24s
 136826,,customer-of:AS932,,22.0
 136838,PT Bit Technology Nusantara,small-direct:CT,review,2.0
 136880,,customer-of:AS24198,,4.0
-136897,Enjoyvc Cloud Group Limited.,small-direct:CT,core,157.0
+136897,Enjoyvc Cloud Group Limited.,small-direct:CT,core,158.0
 136906,,customer-of:AS55423,,1.0
 136929,,customer-of:AS136515,,4.0
 136940,,customer-of:AS17828,,2.0
@@ -2470,7 +2470,7 @@ asn,name,why,dc_tier,v4_24s
 137927,,customer-of:AS10103,,7.0
 137933,CyberForest LLC.,customer-of:AS53587,china-adjacent,14.0
 137946,PT SINERGI BERKAH TEKNOLOGI BERSAUDARA,customer-of:AS135636,review,1.0
-137951,,customer-of:AS18013,,731.0
+137951,,customer-of:AS18013,,730.0
 137955,Myanmar Internet Exchange,customer-of:AS136168,downstream,2.0
 137969,HONG KONG BRIDGE INFO-TECH LIMITED,small-direct:CT,china-adjacent,10.0
 137982,,customer-of:AS45204,,1.0
@@ -2573,7 +2573,7 @@ asn,name,why,dc_tier,v4_24s
 139030,,customer-of:AS149765,,4.0
 139056,,customer-of:AS38235,,20.0
 139065,,customer-of:AS133847,,17.0
-139080,,small-direct:CM,,299.0
+139080,,small-direct:CM,,301.0
 139089,MT Networks LLC,small-direct:CU,review,2.0
 139090,Wuxi Education Information Management Service Center,customer-of:AS138950,downstream,2.0
 139099,,small-direct:CU,,35.0
@@ -2630,7 +2630,7 @@ asn,name,why,dc_tier,v4_24s
 139837,,customer-of:AS58439,,2.0
 139870,,customer-of:AS149765,,9.0
 139871,,customer-of:AS38235,,4.0
-139880,"OWGELS INTERNATIONAL CO., LIMITED",customer-of:AS135097,review,630.0
+139880,"OWGELS INTERNATIONAL CO., LIMITED",customer-of:AS135097,review,631.0
 139883,,customer-of:AS23856,,7.0
 139887,,small-direct:CT,,26.0
 139889,,customer-of:AS131293,,1.0
@@ -2657,7 +2657,7 @@ asn,name,why,dc_tier,v4_24s
 140105,,small-direct:CM,,105.0
 140107,,customer-of:AS149765,,4.0
 140216,,customer-of:AS150748,,1.0
-140227,"Hong Kong Communications International Co., Limited",small-direct:CT,core,579.0
+140227,"Hong Kong Communications International Co., Limited",small-direct:CT,core,587.0
 140229,,customer-of:AS132602,,4.0
 140293,,small-direct:CT,,1696.0
 140305,,customer-of:AS45458,,1.0
@@ -2779,7 +2779,7 @@ asn,name,why,dc_tier,v4_24s
 141715,,customer-of:AS38794,,1.0
 141730,,customer-of:AS55423,,2.0
 141736,,customer-of:AS38794,,1.0
-141739,,small-direct:CT,,584.0
+141739,,small-direct:CT,,676.0
 141768,,customer-of:AS137969,,12.0
 141771,,small-direct:CT,,236.0
 141773,Bangladesh Data Center Company Limited,customer-of:AS132602,core,2.0
@@ -2864,7 +2864,7 @@ asn,name,why,dc_tier,v4_24s
 147180,,customer-of:AS149765,,5.0
 147187,,customer-of:AS45458,,2.0
 147188,,customer-of:AS56308,,14.0
-147281,,customer-of:AS17497,,37.0
+147281,,customer-of:AS17497,,33.0
 147293,Nearoute Limited.,customer-of:AS51847,downstream,16.0
 147296,TY Software Engineering,customer-of:AS53587,downstream,2.0
 147300,,customer-of:AS9931,,1.0
@@ -3009,8 +3009,7 @@ asn,name,why,dc_tier,v4_24s
 151185,China Telecom Xiangyang IDC Network,small-direct:CT,core,395.0
 151206,,customer-of:AS140570,,12.0
 151210,,customer-of:AS137557,,2.0
-151232,,customer-of:AS139080,,3.0
-151263,,small-direct:CM,,2.0
+151232,,customer-of:AS139080,,5.0
 151277,"China Broadcast Network International Co.,Ltd",small-direct:CM,review,2.0
 151295,,small-direct:CU,,8.0
 151302,,small-direct:CU,,6.0
@@ -3088,7 +3087,6 @@ asn,name,why,dc_tier,v4_24s
 152165,IoT Innovation Technologies Company Limited,small-direct:CM,review,2.0
 152172,,small-direct:CM,,2.0
 152186,Mintel Holding Limited,customer-of:AS138997,downstream,2.0
-152191,,customer-of:AS133385,,2.0
 152194,CTG Server Limited,small-direct:CT,core,1140.0
 152202,,customer-of:AS9848,,2.0
 152220,,customer-of:AS9848,,1.0
@@ -3120,7 +3118,7 @@ asn,name,why,dc_tier,v4_24s
 152481,,customer-of:AS149765,,1.0
 152482,,customer-of:AS150748,,2.0
 152583,TENNDA COMMUNICATION PTE.LTD.,customer-of:AS136897,downstream,2.0
-152610,"SAELW(TAIWAN) CO., LIMITED",customer-of:AS9678,downstream,1.0
+152610,"SAELW(TAIWAN) CO., LIMITED",customer-of:AS9678,downstream,2.0
 152613,,customer-of:AS134823,,1.0
 152619,Very Fast Network LTD,customer-of:AS17408,review,2.0
 152622,,customer-of:AS134823,,4.0
@@ -3232,6 +3230,7 @@ asn,name,why,dc_tier,v4_24s
 153966,,customer-of:AS10226,,1.0
 153969,,customer-of:AS151354,,4.0
 153989,,customer-of:AS153174,,4.0
+153994,,customer-of:AS18187,,2.0
 153995,,customer-of:AS983,,16.0
 153996,"VP InfoTech Co., Ltd.",customer-of:AS58955,core,9.0
 153998,,customer-of:AS133385,,4.0
@@ -3248,7 +3247,7 @@ asn,name,why,dc_tier,v4_24s
 154088,,customer-of:AS45458,,3.0
 154101,,customer-of:AS24538,,3.0
 154114,APEXLINK TECHNOLOGIES LIMITED,customer-of:AS51847,core,2.0
-154117,,small-direct:CU,,4.0
+154117,,small-direct:CU,,5.0
 154128,PT Elviana Jaringan Nusantara,customer-of:AS135636,review,1.0
 154156,,customer-of:AS18019,,2.0
 154164,PT Idx Solusi Teknologi Informasi,customer-of:AS18059,downstream,1.0
@@ -3301,7 +3300,7 @@ asn,name,why,dc_tier,v4_24s
 154715,,customer-of:AS151354,,2.0
 154721,,customer-of:AS24198,,4.0
 154749,,customer-of:AS132602,,8.0
-154751,,customer-of:AS151354,,1.0
+154751,,customer-of:AS151354,,2.0
 154761,,customer-of:AS56258,,1.0
 154801,DAKOTA TECH (M) SDN BHD,customer-of:AS132111,downstream,4.0
 154803,,customer-of:AS9931,,3.0
@@ -3433,7 +3432,7 @@ asn,name,why,dc_tier,v4_24s
 202067,Advantex Network Solutions Ltd,customer-of:AS34119,downstream,2.0
 202069,,customer-of:AS49304,,294.0
 202118,Luthfi Quartziosa Sulistiyo,customer-of:AS8849,core,1.0
-202175,,customer-of:AS28910,,7.0
+202175,,customer-of:AS28910,,8.0
 202178,,customer-of:AS134823,,1.0
 202196,Booking.com BV,small-direct:CM+CT,review,35.0
 202206,,customer-of:AS25460,,8.0
@@ -3498,7 +3497,7 @@ asn,name,why,dc_tier,v4_24s
 205072,,customer-of:AS35200,,36.0
 205098,Cloud Gateway Limited,small-direct:CM+CT,china-adjacent,19.0
 205106,Pea Soup Hosting Limited,customer-of:AS13009,core,4.0
-205111,ZOHO Corporation B.V,small-direct:CM+CT,china-adjacent,58.0
+205111,ZOHO Corporation B.V,small-direct:CM+CT,china-adjacent,57.0
 205152,,customer-of:AS53667,,1.0
 205168,,customer-of:AS49559,,6.0
 205182,RAWSRV LTD,customer-of:AS52041,downstream,1.0
@@ -3525,7 +3524,7 @@ asn,name,why,dc_tier,v4_24s
 205885,Cloudnet IT Solutions Ltd,customer-of:AS56595,downstream,1.0
 205892,,small-direct:CM+CT,,32.0
 205900,,customer-of:AS203851,,3.0
-205960,HDTIDC LIMITED,customer-of:AS138195,china-adjacent,46.0
+205960,HDTIDC LIMITED,customer-of:AS138195,china-adjacent,50.0
 205967,Sleepless Server Solutions Ltd.,customer-of:AS47720,downstream,1.0
 206069,Cornseed Limited,customer-of:AS216211,review,19.0
 206078,UltraNetworks Limited,customer-of:AS20860,downstream,4.0
@@ -3568,7 +3567,7 @@ asn,name,why,dc_tier,v4_24s
 207456,Pangea Connected Limited,small-direct:CM+CT,review,75.0
 207477,PEACHY SERVERS LIMITED,customer-of:AS60439,downstream,1.0
 207535,SONEXTIS GmbH,customer-of:AS12886,review,3.0
-207550,,customer-of:AS17497,,76.0
+207550,,customer-of:AS17497,,79.0
 207552,Cambridge Consultants Limited,customer-of:AS13009,review,1.0
 207636,ALEXHOST S.R.L.,customer-of:AS200019,core,1.0
 207638,TOP-IX OpenEdge,customer-of:AS41364,china-adjacent,2.0
@@ -3702,7 +3701,7 @@ asn,name,why,dc_tier,v4_24s
 212565,,customer-of:AS3300,,11.0
 212601,Calastone Limited,customer-of:AS20860,downstream,2.0
 212605,Dim commerce Ltd.,customer-of:AS53667,downstream,1.0
-212628,ARTRUBY PTE. LTD.,small-direct:CM,china-adjacent,13.0
+212628,ARTRUBY PTE. LTD.,small-direct:CM,china-adjacent,14.0
 212694,Applied Satellite Technology Ltd,small-direct:CM+CT,review,12.0
 212772,,customer-of:AS58010,,23.0
 212784,,customer-of:AS39522,,1.0
@@ -3776,7 +3775,7 @@ asn,name,why,dc_tier,v4_24s
 215039,Nodesty LLC,customer-of:AS23470,core,6.0
 215047,,customer-of:AS61231,,6.0
 215162,Trooli Ltd.,customer-of:AS21472,review,2.0
-215197,Zero Services GmbH,customer-of:AS58010,review,58.0
+215197,Zero Services GmbH,customer-of:AS58010,review,59.0
 215252,,customer-of:AS39602,,1.0
 215294,Lumina broadband UAB,customer-of:AS9678,core,349.0
 215300,,small-direct:CM,,2.0
@@ -3825,7 +3824,7 @@ asn,name,why,dc_tier,v4_24s
 218701,HATAM AM SHOP LLC,small-direct:CM,review,14.0
 218703,TEMPEST OPERATIONS UK LTD,customer-of:AS36231,downstream,1.0
 218737,"SP NETWORKING, LLC",customer-of:AS216211,review,8.0
-218805,Stacklayer Communications Limited,customer-of:AS212396,core,2.0
+218805,VANTAL GROUP LTD,customer-of:AS212396,core,2.0
 218828,,customer-of:AS955,,1.0
 218829,Digital IT Creations Ltd,customer-of:AS50049,review,25.0
 218862,DIGITAL ZERO ONE LTD,customer-of:AS50049,review,31.0
@@ -3833,7 +3832,7 @@ asn,name,why,dc_tier,v4_24s
 218908,"SSS VPN TECHNICAL CO., LTD.",customer-of:AS134823,core,1.0
 218912,,customer-of:AS154635,,1.0
 218936,ATLANTIC TELECOM LLC,customer-of:AS46475,downstream,16.0
-218956,,customer-of:AS56258,,6.0
+218956,,customer-of:AS56258,,7.0
 218965,VANDRIQ LTD,customer-of:AS50049,review,10.0
 218981,,customer-of:AS983,,2.0
 219040,Breezenodes Ltd,customer-of:AS212396,china-adjacent,1.0
@@ -3991,7 +3990,7 @@ asn,name,why,dc_tier,v4_24s
 269517,SPACENET PROVEDOR TELECOM LTDA,small-direct:CT,review,10.0
 269556,,customer-of:AS61573,,7.0
 269581,,customer-of:AS264997,,8.0
-269597,STALKER ENGENHARIA EIRELI,small-direct:CT,review,24.0
+269597,STALKER ENGENHARIA EIRELI,small-direct:CT,review,25.0
 269615,,customer-of:AS264598,,8.0
 269670,,customer-of:AS270635,,12.0
 269673,LIBERCOM TECNOLOGIA EM COMUNICACAO LTDA - ME,small-direct:CT,review,12.0
@@ -4273,7 +4272,7 @@ asn,name,why,dc_tier,v4_24s
 328839,,small-direct:CM,,6.0
 328846,,customer-of:AS15808,,1.0
 328847,,customer-of:AS329014,,6.0
-328848,,small-direct:CM,,6.0
+328848,,small-direct:CM,,8.0
 328855,,small-direct:CM,,8.0
 328856,VIJIJI CONNECT LIMITED,small-direct:CM,review,12.0
 328858,Express Data Networks Limited,small-direct:CM,review,15.0
@@ -4591,7 +4590,7 @@ asn,name,why,dc_tier,v4_24s
 400514,ESpace Networks,small-direct:CM,review,16.0
 400556,"Elcro Digital Services, LLC",customer-of:AS46475,core,6.0
 400618,Prime Security Corp.,small-direct:CT+CU,review,105.0
-400619,AROSSCLOUD INC.,small-direct:CT+CU,china-adjacent,964.0
+400619,AROSSCLOUD INC.,small-direct:CT+CU,china-adjacent,933.0
 400679,,customer-of:AS6233,,1.0
 400692,,customer-of:AS2647,,128.0
 400731,,customer-of:AS26141,,2.0
@@ -4599,7 +4598,7 @@ asn,name,why,dc_tier,v4_24s
 400851,,customer-of:AS25645,,1.0
 400906,,customer-of:AS17476,,2.0
 400926,KIWI TELECOM,small-direct:CM,review,2.0
-400951,Akari Networks LLC,small-direct:CM,review,62.0
+400951,Akari Networks LLC,small-direct:CM,review,61.0
 401013,,customer-of:AS6208,,1.0
 401022,,customer-of:AS6208,,1.0
 401075,Skyspark Hosting LLC,customer-of:AS149513,downstream,2.0
@@ -4637,7 +4636,7 @@ asn,name,why,dc_tier,v4_24s
 401990,,customer-of:AS49304,,5.0
 402020,Planisys Corp,small-direct:CM,core,20.0
 402061,NVRS LINE inc.,customer-of:AS23470,downstream,1.0
-402072,OZONTI NETWORK LLC,customer-of:AS60439,downstream,18.0
+402072,OZONTI NETWORK LLC,customer-of:AS60439,downstream,22.0
 402075,,customer-of:AS17476,,4.0
 402122,SSS.OOO LLC,customer-of:AS23470,downstream,1.0
 402139,,customer-of:AS17476,,6.0
@@ -4666,7 +4665,7 @@ asn,name,why,dc_tier,v4_24s
 402573,GAIA Telecom LLC,customer-of:AS33724,downstream,1.0
 402628,IDC Cube,customer-of:AS36530,downstream,36.0
 402631,FlipTheory LLC,customer-of:AS23470,downstream,12.0
-402654,LHS Networks,customer-of:AS53667,review,1.0
+402654,LHS Networks,customer-of:AS53667,review,2.0
 402665,SLA Network LLC,small-direct:CU,review,7.0
 402673,AtomRoute Global Network (US) LLC,customer-of:AS53667,downstream,1.0
 402697,"IMTX Holdings, LLC",customer-of:AS53667,downstream,1.0
