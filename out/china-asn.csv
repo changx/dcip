@@ -2127,7 +2127,6 @@ asn,name,reason,dc_tier
 136742,"SU LINK NETWORK CO., LIMITED",rir-registered:HK,
 136743,"Internet Keeper Global (Group) Co., Limited",rir-registered:HK,
 136744,Dream Power Technology Limited,rir-registered:HK,mixed
-136746,,rir-registered:HK,
 136750,CMI Cloud Service,rir-registered:HK,china-adjacent
 136755,Qinghai Mobile Communication Company Limited,rir-registered:CN,
 136758,HONGKONG CENTURY-ONE LIMITED,rir-registered:HK,
@@ -7997,6 +7996,9 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217694,HAIXUAN GAO,rir-registered:CN,
+217705,FREE LOGIC NETWORK LIMITED,rir-registered:HK,
+217708,MANTELEY LIMITED,rir-registered:HK,
 217728,Changxu Fang,rir-registered:CN,
 217739,Lingang Yu,rir-registered:CN,
 217748,XINLIN ZHANG,rir-registered:CN,
