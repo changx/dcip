@@ -7517,7 +7517,7 @@ asn,name,reason,dc_tier
 151466,WENWANG INFORMATION TECHNOLOGY LIMITED,rir-registered:HK,
 151468,SHANGXING TECH LIMITED,rir-registered:HK,
 151487,Awesomecloud Limited,rir-registered:HK,downstream
-151490,GaonIT,rir-registered:CN,downstream
+151490,GaonIT,rir-registered:CN,
 151492,E-LINK CLOUD LIMITED,rir-registered:HK,downstream
 151493,"Beijing Kouding Technology Co., Ltd",rir-registered:CN,
 151610,HUAWEI INTERNATIONAL PTE. LTD.,chinese-group-name,
@@ -7959,7 +7959,7 @@ asn,name,reason,dc_tier
 214704,Xin Zhao,rir-registered:CN,
 214740,WENTAO FEI,rir-registered:CN,
 214743,Cogento Backbone Limited,rir-registered:HK,
-214759,LEKAI ZHAO,rir-registered:CN,
+214759,xTom OU,rir-registered:CN,
 214760,LS4KDC LIMITED,rir-registered:HK,downstream
 214785,369 IntoNet Limited,rir-registered:HK,
 214871,Jiping Yu,rir-registered:CN,
