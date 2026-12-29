@@ -7959,7 +7959,7 @@ asn,name,reason,dc_tier
 214704,Xin Zhao,rir-registered:CN,
 214740,WENTAO FEI,rir-registered:CN,
 214743,Cogento Backbone Limited,rir-registered:HK,
-214759,xTom OU,rir-registered:CN,
+214759,xTom OU,bgptools-cc:CN,
 214760,LS4KDC LIMITED,rir-registered:HK,downstream
 214785,369 IntoNet Limited,rir-registered:HK,
 214871,Jiping Yu,rir-registered:CN,
@@ -7996,6 +7996,8 @@ asn,name,reason,dc_tier
 216411,GZ REMITTANCE (CHINA) INDUSTRY LIMITED,rir-registered:HK,
 216412,YANG FANG,rir-registered:CN,
 216458,"Hardcore Communication Co., Limited",rir-registered:HK,review
+217679,DAOSONG LI,rir-registered:CN,
+217688,"Shanghai Yunai Technology Co, Ltd",rir-registered:CN,
 217694,HAIXUAN GAO,rir-registered:CN,
 217705,FREE LOGIC NETWORK LIMITED,rir-registered:HK,
 217708,MANTELEY LIMITED,rir-registered:HK,
