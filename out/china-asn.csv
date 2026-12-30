@@ -2580,7 +2580,7 @@ asn,name,reason,dc_tier
 139586,China Telecom Henan Zhengzhou MAN network combined wi...,rir-registered:CN,
 139587,China Telecom Henan Zhengzhou Shujugang IDC network,rir-registered:CN,
 139594,IPv4 Superhub Limited,rir-registered:HK,
-139596,"FINROT INTERNATIONAL CO., LIMITED",rir-registered:HK,
+139596,,rir-registered:HK,
 139606,Internet Service Provider - Speedy Group Cloud Limited,rir-registered:HK,core
 139613,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",rir-registered:HK,
 139618,Zhu Hai Shi Fu Yuan Le Yu Technology Limited,rir-registered:CN,
@@ -8040,7 +8040,7 @@ asn,name,reason,dc_tier
 218437,SHENLIN (HK) LIMITED,rir-registered:HK,downstream
 218438,Trialcade Limited,rir-registered:HK,
 218451,Chameleon Interactive Technology Limited,rir-registered:HK,
-218515,Shenfeng Chen,rir-registered:CN,downstream
+218515,Shenfeng Chen,rir-registered:CN,
 218552,AI MOBI TECHNOLOGY LIMITED,rir-registered:HK,
 218573,LITIAN CENTURY LIMITED,rir-registered:HK,
 218659,"Free VPN One Co., Limited",rir-registered:HK,core
