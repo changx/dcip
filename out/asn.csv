@@ -3625,7 +3625,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 48611,downstream,Cablestreet Ltd,GB,Unknown,3.0,,all-upstreams-hosting
 48613,china-adjacent,Ctre Informatique Recouvrement Sud Ouest,FR,Unknown,2.0,via-hosting:AS35625,asdb:hosting
 48618,core,Glesys Sweden AB,SE,Unknown,0.0,,bgptools:hosting;asdb:hosting
-48628,review,CoreISP Group Limited,GB,Unknown,1.0,via-hosting:AS34555,
+48628,review,COREISP NETWORK SERVICES LIMITED,GB,Unknown,1.0,via-hosting:AS34555,
 48631,review,Odine Solutions FZ-LLC,AE,Unknown,16.0,via-hosting:AS51945,
 48635,core,CLDIN B.V.,NL,Content,361.0,,bgptools:hosting;bgptools:vpn;asdb:hosting;peeringdb:content
 48645,china-adjacent,Solvinity B.V.,NL,Unknown,25.0,via-hosting:AS8455,asdb:hosting
@@ -6069,6 +6069,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 147196,downstream,FIBMESH PRIVATE LIMITED,IN,Unknown,2.0,,all-upstreams-hosting
 147207,downstream,Block Edge Technologies Private Limited,IN,Unknown,2.0,,all-upstreams-hosting
 147229,downstream,Shimla Broadband Private Limited,IN,Unknown,1.0,,all-upstreams-hosting
+147237,core,CLOUDMINISTER TECHNOLOGIES PRIVATE LIMITED,IN,Unknown,6.0,,peeringdb:content;name-keyword
 147245,downstream,Satellite Cable Network,IN,Unknown,1.0,,all-upstreams-hosting
 147251,downstream,PRAGYASOFT TECHNOLOGIES,IN,Unknown,2.0,,all-upstreams-hosting
 147293,downstream,Nearoute Limited.,HK,Unknown,16.0,,all-upstreams-hosting
@@ -6672,7 +6673,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 198171,core,"Webglobe, s.r.o.",CZ,Unknown,4.0,,x4b:dc
 198173,review,Paragon Customer Communications Romania S.R.L.,RO,Unknown,1.0,via-hosting:AS39737,
 198178,review,365.partners INC,US,Unknown,13.0,via-hosting:AS24940,
-198189,downstream,Throttle Limited,GB,Content,3.0,via-hosting:AS52041,asdb:hosting;all-upstreams-hosting
+198189,core,Throttle Limited,GB,Content,3.0,via-hosting:AS52041,asdb:hosting;peeringdb:content;china:via-hosting:AS52041
 198220,core,Rackspace Ltd.,GB,Content,40.0,via-hosting:AS12200,bgptools:hosting;asdb:hosting;china:via-hosting:AS12200
 198231,downstream,Sixnet Operation Ltd,GB,Unknown,1.0,,all-upstreams-hosting
 198233,downstream,42tech.solutions B.V.,NL,Unknown,1.0,,all-upstreams-hosting
@@ -7634,7 +7635,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 204333,core,Witalij Koweschnikow,CH,Content,1.0,,bgptools:hosting
 204339,core,"FIRST SERVER, SOCIEDAD LIMITADA",ES,Unknown,14.0,,asdb:hosting;name-keyword
 204342,review,vestra ICT Ltd.,LI,Unknown,10.0,via-hosting:AS15576,
-204343,core,Compubyte Limited,CY,Unknown,7.0,,bgptools:vpn;asdb:hosting
+204343,core,UCOZ LTD,CY,Unknown,7.0,,bgptools:vpn;asdb:hosting
 204371,review,FLANDRIN TECHNOLOGIES SAS,FR,Unknown,6.0,via-hosting:AS30781,
 204382,downstream,Annatel Telecom SARL,FR,Unknown,4.0,via-hosting:AS30781,all-upstreams-hosting
 204385,downstream,"MAXNET TELECOM, LTD",UA,Unknown,2.0,,all-upstreams-hosting
@@ -7797,7 +7798,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 205284,downstream,AirLink Srls,IT,Unknown,4.0,via-hosting:AS12779,all-upstreams-hosting
 205290,review,NAOBOROT LLP,GB,Unknown,17.0,via-hosting:AS47328,
 205299,downstream,MEVSPACE sp. z o.o.,PL,Unknown,3.0,,all-upstreams-hosting
-205305,china-adjacent,Gabriel Peron,FR,Content,1.0,via-hosting:AS62000,asdb:hosting;customers-mostly-hosting
+205305,china-adjacent,PANDEM NETWORK,FR,Content,1.0,via-hosting:AS62000,asdb:hosting;customers-mostly-hosting
 205308,downstream,ITI NEOVISION SPOLKA AKCYJNA,PL,Content,2.0,,all-upstreams-hosting
 205309,downstream,Prodec Networks Ltd,GB,Unknown,8.0,,all-upstreams-hosting
 205315,downstream,Jean-Remy Buchs,CH,Unknown,1.0,,all-upstreams-hosting
@@ -8173,7 +8174,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 207934,core,WNB A/S,DK,Content,4.0,,bgptools:hosting
 207937,review,Devis Tognoni trading as DBS Elettronica S.N.C,IT,Unknown,6.0,via-hosting:AS12779,
 207942,core,NiceCloud B.V.,NL,Unknown,1.0,via-hosting:AS8455,asdb:hosting;name-keyword;china:via-hosting:AS8455
-207957,core,SERV.HOST GROUP LTD,GB,Unknown,220.0,,bgptools:hosting;x4b:vpn;name-keyword
+207957,core,Serv.Host GROUP LLC,GB,Unknown,220.0,,bgptools:hosting;x4b:vpn;name-keyword
 207989,downstream,Golden - Data S.R.L.,IT,Unknown,1.0,,all-upstreams-hosting
 207990,core,HostRoyale Technologies Pvt Ltd,IN,Unknown,1144.0,,bgptools:hosting;bgptools:vpn;x4b:dc;name-keyword
 207992,downstream,FEELB SARL,FR,Unknown,24.0,via-hosting:AS62000,asdb:hosting;all-upstreams-hosting

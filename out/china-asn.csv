@@ -2312,7 +2312,7 @@ asn,name,reason,dc_tier
 137877,LIGHT CLOUD (HK) LIMITED,rir-registered:HK,core
 137882,Ju Link Tech Limited,rir-registered:HK,
 137887,The Hang Seng University of Hong Kong,rir-registered:HK,
-137894,China Mobile International Limited,rir-registered:HK,
+137894,China Mobile International Limited - Mobile Network,rir-registered:HK,
 137897,"PAN-LIAN TECHNOLOGY CO., LIMITED",rir-registered:HK,
 137899,I LAYER LIMITED,rir-registered:HK,
 137901,"COMEZOLO INTERNET SERVICE (HONGKONG) CO., LIMITED",rir-registered:HK,
@@ -2580,7 +2580,6 @@ asn,name,reason,dc_tier
 139586,China Telecom Henan Zhengzhou MAN network combined wi...,rir-registered:CN,
 139587,China Telecom Henan Zhengzhou Shujugang IDC network,rir-registered:CN,
 139594,IPv4 Superhub Limited,rir-registered:HK,
-139596,,rir-registered:HK,
 139606,Internet Service Provider - Speedy Group Cloud Limited,rir-registered:HK,core
 139613,"HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",rir-registered:HK,
 139618,Zhu Hai Shi Fu Yuan Le Yu Technology Limited,rir-registered:CN,
