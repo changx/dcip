@@ -7150,7 +7150,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 201146,downstream,Internet.se Svenska AB,SE,Unknown,2.0,via-hosting:AS42708,all-upstreams-hosting
 201176,china-adjacent,DUND MC2 B.V.,NL,Unknown,7.0,via-hosting:AS6667,asdb:hosting
 201178,mixed,Euronet Telekomunikasyon A.S.,TR,Unknown,130.0,,bgptools:hosting
-201182,downstream,IT Uoga MB,LT,Content,2.0,via-hosting:AS4455,peeringdb:content;all-upstreams-hosting
+201182,downstream,IT Uoga MB,LT,Content,2.0,via-hosting:AS4455,all-upstreams-hosting
 201188,review,BJT Partners SAS,FR,Unknown,22.0,via-hosting:AS30781,
 201189,review,IRC Engineering NV,BE,Unknown,4.0,via-hosting:AS39686,
 201191,china-adjacent,Cobytes B.V.,NL,Content,5.0,via-hosting:AS8455,peeringdb:content
@@ -8854,7 +8854,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 212248,core,Abolfazl-Shirdel,IR,Unknown,0.0,,bgptools:vpn
 212256,review,JUMYK SRL,IT,Unknown,4.0,via-hosting:AS41327,
 212259,downstream,"Astrix Co., Ltd.",JP,Unknown,14.0,via-hosting:AS216211,all-upstreams-hosting
-212271,core,Cinzia Tocci trading as Lumanex Srl,IT,Content,16.0,,bgptools:hosting;asdb:hosting;peeringdb:content
+212271,core,Lumanex Srl,IT,Content,16.0,,bgptools:hosting;asdb:hosting;peeringdb:content
 212289,downstream,NODE BILISIM SANAYI VE TICARET LIMITED SIRKETI,TR,Unknown,1.0,,all-upstreams-hosting
 212292,core,Mallory Caldera,FR,Content,2.0,,bgptools:hosting
 212302,review,Codamic AG,DE,Unknown,1.0,via-hosting:AS44066,
@@ -9146,7 +9146,7 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 213959,review,ObSimRef Diensten B.V. trading as AltStack,NL,Unknown,2.0,via-hosting:AS62000,
 213961,downstream,Foraprom LLC,RU,Unknown,1.0,,all-upstreams-hosting
 213962,review,Middle East Services LLC,LB,Unknown,3.0,via-hosting:AS41327,
-213967,downstream,LUMANEX SRL,IT,Unknown,1.0,,all-upstreams-hosting
+213967,downstream,Lumanex Srl,IT,Unknown,1.0,,all-upstreams-hosting
 213968,downstream,Netwerkplek IT B.V.,NL,Unknown,4.0,via-hosting:AS8455,all-upstreams-hosting
 213985,downstream,Rhein-Medial GmbH,DE,Unknown,1.0,via-hosting:AS20495,all-upstreams-hosting
 213995,downstream,Belenkii Ivan Alexandrovich,RU,Unknown,1.0,,all-upstreams-hosting
@@ -11322,3 +11322,4 @@ asn,tier,name,cc,class,v4_24s,china_path,reasons
 403244,downstream,Modern Infrastructure Automation Labs LLC,US,Unknown,2.0,via-hosting:AS63023,all-upstreams-hosting
 403251,downstream,Metrahit,US,Unknown,1.0,,peeringdb:content;all-upstreams-hosting
 403280,downstream,TONY 509 LLC,US,Unknown,1.0,,all-upstreams-hosting
+403309,core,ZanHosting Corporation,US,Unknown,1.0,,peeringdb:content;name-keyword
