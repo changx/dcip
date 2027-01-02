@@ -7702,6 +7702,7 @@ asn,name,reason,dc_tier
 155173,"Yunmix Information Technology (Hong Kong) Co., Limited",rir-registered:HK,
 155213,IO Global Net Services Limited,rir-registered:HK,
 155231,258HK LIMITED,rir-registered:HK,
+155247,,rir-registered:HK,
 197176,Chen Yulin,rir-registered:CN,
 197196,PANSTAR CLOUD LIMITED,rir-registered:HK,china-adjacent
 197200,Key Proxy Limited,rir-registered:HK,
@@ -7844,7 +7845,6 @@ asn,name,reason,dc_tier
 207566,Chang Way Technologies Co. Limited,rir-registered:HK,
 207615,XINYU ZHANG,rir-registered:CN,
 208259,"AVENSTORE ASSETS CO., LIMITED",rir-registered:HK,
-208304,Finstek Limited,bgptools-cc:HK,
 208525,Airu Limited,rir-registered:HK,review
 208588,Tou Ci Ltd,rir-registered:HK,
 208618,Yangyu Chen,rir-registered:CN,
